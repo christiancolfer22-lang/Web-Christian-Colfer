@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deja tu testimonio — Christian Colfer</title>
+<meta name="description" content="¿Trabajaste con Christian Colfer, asististe a una conferencia o leíste el libro? Deja tu testimonio.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/config.js"></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/testimonios.js" defer></script>
+</head>
+<body>
+
+<nav class="nav" aria-label="Principal">
+<div class="wrap" style="max-width:1100px">
+<a href="index.html" class="brand"><span class="brand-mark">CC</span>Christian Colfer</a>
+<a href="index.html" style="color:var(--tinta);font-weight:700;padding:10px 0">← Volver a la web</a>
+</div>
+</nav>
+
+<header class="page-head">
+<div class="wrap stack g14" style="max-width:1100px">
+<p class="eyebrow">Testimonios</p>
+<h1>¿Trabajaste conmigo? Cuéntalo con tus palabras</h1>
+<p class="lead" style="max-width:720px">Tu experiencia ayuda a otros equipos a decidir. Toma unos cinco minutos. Al enviarlo se abre tu correo o tu WhatsApp con el texto listo: nada se guarda en esta página.</p>
+</div>
+</header>
+
+<section style="padding:8px 24px 88px">
+<div class="wrap row" style="max-width:1100px;gap:28px;align-items:flex-start">
+<form id="form" class="box" style="flex:999 1 520px;min-width:0;padding:32px;gap:18px" novalidate>
+<div class="row g16">
+<div class="field" style="flex:1 1 240px"><label for="nombre">Nombre y apellido</label><input class="input" id="nombre" type="text" placeholder="María López" autocomplete="name"></div>
+<div class="field" style="flex:1 1 240px"><label for="cargo">Cargo y empresa</label><input class="input" id="cargo" type="text" placeholder="Jefa de Sala · Hotel…"></div>
+<div class="field" style="flex:1 1 240px"><label for="ciudad">Ciudad y país</label><input class="input" id="ciudad" type="text" placeholder="Lima, Perú"></div>
+<div class="field" style="flex:1 1 240px"><label for="frase">Tu frase en una línea</label><input class="input" id="frase" type="text" placeholder="Volví a disfrutar mi trabajo"></div>
+</div>
+<fieldset style="border:none;padding:0;margin:0" class="stack g8">
+<legend style="font-weight:700;padding:0;margin-bottom:8px">¿Cómo me conociste?</legend>
+<div class="row g8" id="rel"></div>
+</fieldset>
+<div class="field"><label for="testimonio">Tu testimonio</label><p class="muted" style="font-size:14px">Antes, qué pasó y después.</p><textarea class="input" id="testimonio" rows="6" placeholder="Cuando empecé a trabajar con Christian…"></textarea></div>
+<div class="field"><label for="cambio">¿Qué cambió en ti o en tu equipo?</label><p class="muted" style="font-size:14px">Un resultado concreto, si lo tienes.</p><textarea class="input" id="cambio" rows="3" placeholder="Bajamos la rotación, nos hablamos mejor…"></textarea></div>
+<div class="field"><label for="extra">¿Algo más que quieras contar? (opcional)</label><p class="muted" style="font-size:14px">Una anécdota, una frase que te quedó…</p><textarea class="input" id="extra" rows="2"></textarea></div>
+<label style="display:flex;gap:12px;align-items:flex-start;background:var(--ambar-suave);border-radius:14px;padding:16px;cursor:pointer">
+<input type="checkbox" id="consent" style="width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--azul)">
+<span>Autorizo a Christian Colfer a publicar este testimonio con mi nombre y cargo<span id="photoText"></span> en su web, redes y materiales de conferencias. Puedo pedir que lo retire cuando quiera escribiendo a <span data-email-plain>christian.colfer22@gmail.com</span>.</span>
+</label>
+<label style="display:flex;gap:12px;align-items:center;cursor:pointer">
+<input type="checkbox" id="photo" style="width:22px;height:22px;flex:none;accent-color:var(--azul)">
+<span>Voy a adjuntar una foto o un video corto</span>
+</label>
+<p id="missing" role="status" style="font-size:15px;color:#9A3412;font-weight:700"></p>
+<div class="row g12">
+<a class="btn btn-primary" id="sendMail" href="#">Enviar por correo</a>
+<a class="btn btn-wa" id="sendWa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+</div>
+<p id="photoHelp" class="small muted" hidden>Adjunta la foto o el video en el correo o el chat que se abre (horizontal, buena luz, menos de 1 minuto).</p>
+</form>
+
+<aside class="stack" style="flex:1 1 320px;min-width:0;gap:20px">
+<div class="box" style="background:var(--azul-suave);gap:12px">
+<h2 style="font-size:26px;color:var(--azul)">Así se ve un buen testimonio</h2>
+<ul style="padding-left:20px" class="stack g8">
+<li><strong>Antes:</strong> cómo estaban tú o tu equipo.</li>
+<li><strong>Qué pasó:</strong> una idea, una conversación o una práctica concreta.</li>
+<li><strong>Después:</strong> qué cambió, con un dato si lo tienes.</li>
+<li>Escribe como hablas. Tres o cuatro frases bastan.</li>
+</ul>
+</div>
+<div class="box" style="gap:12px;border-top:6px solid var(--oro)">
+<p class="label" style="color:var(--ambar)">Vista previa</p>
+<p style="font-family:var(--display);font-style:italic;font-size:22px;line-height:1.35">«<span id="pvFrase"></span>»</p>
+<p class="muted" id="pvTexto" style="white-space:pre-line"></p>
+<p style="font-weight:700" id="pvNombre"></p>
+<p class="small muted"><span id="pvCargo"></span> · <span id="pvRel"></span></p>
+</div>
+</aside>
+</div>
+</section>
+
+<footer class="footer">
+<div class="wrap" style="max-width:1100px">
+<p>Solo publicaré testimonios con tu autorización. © <span id="year">2026</span> Christian A. Colfer Saavedra · Ávila, España</p>
+</div>
+</footer>
+</body>
+</html>
