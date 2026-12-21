@@ -15,7 +15,7 @@ Todas las páginas tienen un botón flotante de WhatsApp.
 
 ## Cambiar datos de contacto y enlaces
 
-Todo está en **`assets/js/config.js`**: número de WhatsApp, correo, enlace de la newsletter, enlace de pago del libro y enlace de Amazon. Cambias un valor y se actualiza en todas las páginas.
+Todo está en **`assets/js/config.js`**: número de WhatsApp, correo, enlace de la newsletter, enlace de pago del libro y enlaces de Amazon (España, y Perú y EE. UU.). Cambias un valor y se actualiza en todas las páginas.
 
 - `libroPagoUrl`: si lo dejas vacío, «Comprar el libro» abre WhatsApp con un mensaje listo. Si pegas un enlace de pago (Stripe Payment Link, PayPal, Hotmart, Gumroad…), el botón lleva directamente al pago.
 

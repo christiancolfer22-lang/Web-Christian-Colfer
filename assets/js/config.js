@@ -23,6 +23,7 @@ window.SITE_CONFIG = {
   // Mientras esté vacío, el botón "Comprar el libro" abre WhatsApp con un mensaje listo.
   libroPagoUrl: '',
 
-  // PENDIENTE: enlace exacto del libro en Amazon. Ahora apunta a una búsqueda en amazon.es.
-  libroAmazonUrl: 'https://www.amazon.es/s?k=Alma%20coraz%C3%B3n%20y%20vida%20Colfer%20Saavedra'
+  // Enlaces del libro en Amazon.
+  libroAmazonEsUrl: 'https://amzn.eu/d/04kxYvPh',            // España
+  libroAmazonUsUrl: 'https://www.amazon.com/dp/B0HWVYCPC4'   // Perú y Estados Unidos
 };

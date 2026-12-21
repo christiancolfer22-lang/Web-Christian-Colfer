@@ -32,10 +32,11 @@
       if (C.libroPagoUrl) { a.href = C.libroPagoUrl; a.target = '_blank'; a.rel = 'noopener'; }
       else { a.href = wa(BOOK_MSG); }
     });
-    root.querySelectorAll('[data-amazon]').forEach(function (a) { a.href = C.libroAmazonUrl; });
+    root.querySelectorAll('[data-amazon="es"]').forEach(function (a) { a.href = C.libroAmazonEsUrl; });
+    root.querySelectorAll('[data-amazon="us"]').forEach(function (a) { a.href = C.libroAmazonUsUrl; });
     root.querySelectorAll('[data-email-text]').forEach(function (a) { a.textContent = C.email; a.href = 'mailto:' + C.email; });
     root.querySelectorAll('[data-tel]').forEach(function (a) { a.textContent = C.telefonoVisible; a.href = 'tel:+' + C.whatsapp; });
-    root.querySelectorAll('a[href^="https://wa.me"], a[href^="https://www.linkedin"], a[href^="https://www.amazon"]').forEach(function (a) {
+    root.querySelectorAll('a[href^="https://wa.me"], a[href^="https://www.linkedin"], a[href^="https://www.amazon"], a[href^="https://amzn"]').forEach(function (a) {
       a.target = '_blank'; a.rel = 'noopener';
     });
   }
