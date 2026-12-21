@@ -20,7 +20,7 @@ window.SITE_CONFIG = {
   newsletterUrl: 'https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7536561764042440704',
 
   // PENDIENTE: enlace de pago directo del libro (Stripe Payment Link, PayPal, Hotmart, Gumroad...).
-  // Mientras esté vacío, el botón "Comprar el libro" abre WhatsApp con un mensaje listo.
+  // Mientras esté vacío, el botón "Pedir ejemplar firmado" abre WhatsApp con un mensaje listo.
   libroPagoUrl: '',
 
   // Enlaces del libro en Amazon.

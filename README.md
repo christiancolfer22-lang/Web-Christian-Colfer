@@ -17,7 +17,7 @@ Todas las páginas tienen un botón flotante de WhatsApp.
 
 Todo está en **`assets/js/config.js`**: número de WhatsApp, correo, enlace de la newsletter, enlace de pago del libro y enlaces de Amazon (España, y Perú y EE. UU.). Cambias un valor y se actualiza en todas las páginas.
 
-- `libroPagoUrl`: si lo dejas vacío, «Comprar el libro» abre WhatsApp con un mensaje listo. Si pegas un enlace de pago (Stripe Payment Link, PayPal, Hotmart, Gumroad…), el botón lleva directamente al pago.
+- `libroPagoUrl`: si lo dejas vacío, «Pedir ejemplar firmado» abre WhatsApp con un mensaje listo. Si pegas un enlace de pago (Stripe Payment Link, PayPal, Hotmart, Gumroad…), el botón lleva directamente al pago.
 
 Lo que falta por completar está marcado en el HTML con comentarios `PENDIENTE` (video de conferencia, foto dando una conferencia, próximos artículos y testimonios reales).
 

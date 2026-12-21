@@ -14,7 +14,7 @@
   function quoteBody(what) {
     return 'Hola Christian:\n\nMe interesa «' + what + '».\nEmpresa:\nNúmero de personas:\nFecha y ciudad:\nReto principal del equipo:\n\nGracias.';
   }
-  var BOOK_MSG = 'Hola Christian, quiero comprar el libro Alma, corazón y vida. ¿Cómo lo hago?';
+  var BOOK_MSG = 'Hola Christian, quiero un ejemplar firmado del libro Alma, corazón y vida. ¿Cómo lo hago?';
 
   window.SITE = { wa: wa, mail: mail, config: C };
 
