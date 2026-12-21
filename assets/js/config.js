@@ -1,0 +1,29 @@
+/*
+ * CONFIGURACIÓN DEL SITIO
+ * ------------------------------------------------------------------
+ * Todos los datos de contacto y enlaces externos viven aquí.
+ * Cambia un valor en este archivo y se actualiza en todas las páginas.
+ *
+ * Valores marcados con "PENDIENTE" están por confirmar.
+ */
+window.SITE_CONFIG = {
+  // Número de WhatsApp en formato internacional, solo dígitos (sin +, espacios ni guiones).
+  whatsapp: '34641649305',
+
+  // Teléfono tal como se muestra en la web.
+  telefonoVisible: '+34 641 649 305',
+
+  // Correo de contacto.
+  email: 'christian.colfer22@gmail.com',
+
+  // Botón "Suscríbete" de la newsletter de LinkedIn "Teams with Soul".
+  newsletterUrl: 'https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7536561764042440704',
+
+  // PENDIENTE: enlace de pago directo del libro (Stripe Payment Link, PayPal, Hotmart, Gumroad...).
+  // Mientras esté vacío, el botón "Pedir ejemplar firmado" abre WhatsApp con un mensaje listo.
+  libroPagoUrl: '',
+
+  // Enlaces del libro en Amazon.
+  libroAmazonEsUrl: 'https://amzn.eu/d/04kxYvPh',            // España
+  libroAmazonUsUrl: 'https://www.amazon.com/dp/B0HWVYCPC4'   // Perú y Estados Unidos
+};
