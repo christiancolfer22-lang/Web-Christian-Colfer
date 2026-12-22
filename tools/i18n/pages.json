@@ -1,0 +1,1859 @@
+{
+ "_info": "Traducciones de las páginas HTML. 'es' es el texto original; 'keep' son textos que no se traducen. Tras cambiar un texto en español, añade aquí su traducción y ejecuta: python3 tools/i18n/build.py",
+ "keep": [
+  "CC",
+  "Christian Colfer",
+  "Hilton",
+  "DoubleTree by Hilton",
+  "Sheraton",
+  "Aqua Expeditions",
+  "Le Cordon Bleu Perú",
+  "Alma, corazón y vida",
+  "Teams with Soul",
+  "Subscribe on LinkedIn →",
+  "Issue #1 · Team culture",
+  "The Day I Stopped Giving My Team Talks",
+  "How a five-year-old boy helped turn a divided banquet team into the best-rated team in a Hilton hotel.",
+  "Read on LinkedIn →",
+  "Soul, Heart and Life",
+  "How to Live with Purpose, Passion and Action, Even When Life Hurts",
+  "christian.colfer22@gmail.com",
+  "Christian A. Colfer Saavedra",
+  "website",
+  "es_ES",
+  "noindex",
+  "60 + 15 min"
+ ],
+ "strings": [
+  {
+   "es": "Christian Colfer — Conferencista, coach y autor",
+   "en": "Christian Colfer — Speaker, coach and author",
+   "fr": "Christian Colfer — Conférencier, coach et auteur",
+   "pt": "Christian Colfer — Palestrante, coach e autor"
+  },
+  {
+   "es": "Menú",
+   "en": "Menu",
+   "fr": "Menu",
+   "pt": "Menu"
+  },
+  {
+   "es": "Conferencias",
+   "en": "Keynotes",
+   "fr": "Conférences",
+   "pt": "Palestras"
+  },
+  {
+   "es": "Coaching",
+   "en": "Coaching",
+   "fr": "Coaching",
+   "pt": "Coaching"
+  },
+  {
+   "es": "El libro",
+   "en": "The book",
+   "fr": "Le livre",
+   "pt": "O livro"
+  },
+  {
+   "es": "Sobre mí",
+   "en": "About me",
+   "fr": "À propos",
+   "pt": "Sobre mim"
+  },
+  {
+   "es": "Newsletter",
+   "en": "Newsletter",
+   "fr": "Newsletter",
+   "pt": "Newsletter"
+  },
+  {
+   "es": "Curso gratis",
+   "en": "Free course",
+   "fr": "Cours gratuit",
+   "pt": "Curso grátis"
+  },
+  {
+   "es": "Contratar",
+   "en": "Book me",
+   "fr": "Me contacter",
+   "pt": "Contratar"
+  },
+  {
+   "es": "Conferencista · Coach · Autor",
+   "en": "Speaker · Coach · Author",
+   "fr": "Conférencier · Coach · Auteur",
+   "pt": "Palestrante · Coach · Autor"
+  },
+  {
+   "es": "Equipos que sirven",
+   "en": "Teams that serve",
+   "fr": "Des équipes qui servent",
+   "pt": "Equipes que servem"
+  },
+  {
+   "es": "con alma.",
+   "en": "with soul.",
+   "fr": "avec âme.",
+   "pt": "com alma."
+  },
+  {
+   "es": "Personas que viven con todo.",
+   "en": "People who live all in.",
+   "fr": "Des personnes qui vivent pleinement.",
+   "pt": "Pessoas que vivem por inteiro."
+  },
+  {
+   "es": "Soy Christian Colfer. Llevo más de diez años liderando equipos en hoteles de lujo y cruceros. Hoy acompaño a empresas y personas a trabajar y vivir con propósito, pasión y acción.",
+   "en": "I'm Christian Colfer. For more than ten years I have led teams in luxury hotels and cruises. Today I help companies and people work and live with purpose, passion and action.",
+   "fr": "Je suis Christian Colfer. Depuis plus de dix ans, je dirige des équipes dans l'hôtellerie de luxe et les croisières. Aujourd'hui, j'accompagne entreprises et personnes pour travailler et vivre avec sens, passion et action.",
+   "pt": "Sou Christian Colfer. Há mais de dez anos lidero equipes em hotéis de luxo e cruzeiros. Hoje ajudo empresas e pessoas a trabalhar e viver com propósito, paixão e ação."
+  },
+  {
+   "es": "Ver conferencias →",
+   "en": "See keynotes →",
+   "fr": "Voir les conférences →",
+   "pt": "Ver palestras →"
+  },
+  {
+   "es": "Empieza el curso gratis",
+   "en": "Start the free course",
+   "fr": "Commencer le cours gratuit",
+   "pt": "Comece o curso grátis"
+  },
+  {
+   "es": "+10 años",
+   "en": "10+ years",
+   "fr": "+10 ans",
+   "pt": "+10 anos"
+  },
+  {
+   "es": "liderando equipos",
+   "en": "leading teams",
+   "fr": "à diriger des équipes",
+   "pt": "liderando equipes"
+  },
+  {
+   "es": "conferencias",
+   "en": "keynotes",
+   "fr": "conférences",
+   "pt": "palestras"
+  },
+  {
+   "es": "1 método",
+   "en": "1 method",
+   "fr": "1 méthode",
+   "pt": "1 método"
+  },
+  {
+   "es": "alma, corazón y vida",
+   "en": "soul, heart and life",
+   "fr": "âme, cœur et vie",
+   "pt": "alma, coração e vida"
+  },
+  {
+   "es": "Experiencia en",
+   "en": "Experience at",
+   "fr": "Expérience chez",
+   "pt": "Experiência em"
+  },
+  {
+   "es": "00 / Cómo puedo ayudarte",
+   "en": "00 / How I can help",
+   "fr": "00 / Comment je peux vous aider",
+   "pt": "00 / Como posso ajudar"
+  },
+  {
+   "es": "Cuatro formas de trabajar juntos",
+   "en": "Four ways to work together",
+   "fr": "Quatre façons de travailler ensemble",
+   "pt": "Quatro formas de trabalharmos juntos"
+  },
+  {
+   "es": "01 · Empresas y eventos",
+   "en": "01 · Companies and events",
+   "fr": "01 · Entreprises et événements",
+   "pt": "01 · Empresas e eventos"
+  },
+  {
+   "es": "Tres conferencias de 60 minutos basadas en el libro, presenciales u online, adaptadas a tu sector.",
+   "en": "Three 60-minute keynotes based on the book, in person or online, tailored to your industry.",
+   "fr": "Trois conférences de 60 minutes inspirées du livre, en présentiel ou en ligne, adaptées à votre secteur.",
+   "pt": "Três palestras de 60 minutos baseadas no livro, presenciais ou online, adaptadas ao seu setor."
+  },
+  {
+   "es": "03 · Líderes y equipos",
+   "en": "03 · Leaders and teams",
+   "fr": "03 · Dirigeants et équipes",
+   "pt": "03 · Líderes e equipes"
+  },
+  {
+   "es": "Coaching y talleres",
+   "en": "Coaching and workshops",
+   "fr": "Coaching et ateliers",
+   "pt": "Coaching e workshops"
+  },
+  {
+   "es": "Acompañamiento para que el cambio no se quede en una charla.",
+   "en": "Ongoing support so change doesn't stay in a talk.",
+   "fr": "Un accompagnement pour que le changement ne reste pas une simple conférence.",
+   "pt": "Acompanhamento para que a mudança não fique só em uma palestra."
+  },
+  {
+   "es": "Ver programas →",
+   "en": "See programs →",
+   "fr": "Voir les programmes →",
+   "pt": "Ver programas →"
+  },
+  {
+   "es": "04 · Para ti · gratis",
+   "en": "04 · For you · free",
+   "fr": "04 · Pour vous · gratuit",
+   "pt": "04 · Para você · grátis"
+  },
+  {
+   "es": "Curso gratuito",
+   "en": "Free course",
+   "fr": "Cours gratuit",
+   "pt": "Curso gratuito"
+  },
+  {
+   "es": "Seis lecciones breves y un reto de 30 días, a tu ritmo.",
+   "en": "Six short lessons and a 30-day challenge, at your own pace.",
+   "fr": "Six courtes leçons et un défi de 30 jours, à votre rythme.",
+   "pt": "Seis lições curtas e um desafio de 30 dias, no seu ritmo."
+  },
+  {
+   "es": "Empezar gratis →",
+   "en": "Start free →",
+   "fr": "Commencer gratuitement →",
+   "pt": "Começar grátis →"
+  },
+  {
+   "es": "05 · Lectores",
+   "en": "05 · Readers",
+   "fr": "05 · Lecteurs",
+   "pt": "05 · Leitores"
+  },
+  {
+   "es": "Alma, corazón y vida: de vivir a medias a vivir con todo.",
+   "en": "Soul, Heart and Life: from living halfway to living all in.",
+   "fr": "Alma, corazón y vida : passer d'une vie à moitié à une vie pleinement vécue.",
+   "pt": "Alma, corazón y vida: de viver pela metade a viver por inteiro."
+  },
+  {
+   "es": "Conseguir el libro →",
+   "en": "Get the book →",
+   "fr": "Obtenir le livre →",
+   "pt": "Garantir o livro →"
+  },
+  {
+   "es": "02 / Conferencias · basadas en el libro",
+   "en": "02 / Keynotes · based on the book",
+   "fr": "02 / Conférences · inspirées du livre",
+   "pt": "02 / Palestras · baseadas no livro"
+  },
+  {
+   "es": "Ideas que tu equipo aplica al día siguiente",
+   "en": "Ideas your team applies the very next day",
+   "fr": "Des idées que votre équipe applique dès le lendemain",
+   "pt": "Ideias que sua equipe aplica no dia seguinte"
+  },
+  {
+   "es": "Presenciales en España y Latinoamérica, u online. 60 minutos más 15 de preguntas, adaptadas a tu sector.",
+   "en": "In person in Spain and Latin America, or online. 60 minutes plus 15 of Q&A, tailored to your industry.",
+   "fr": "En présentiel en Espagne et en Amérique latine, ou en ligne. 60 minutes plus 15 de questions, adaptées à votre secteur.",
+   "pt": "Presenciais na Espanha e na América Latina, ou online. 60 minutos mais 15 de perguntas, adaptadas ao seu setor."
+  },
+  {
+   "es": "Consultar disponibilidad",
+   "en": "Check availability",
+   "fr": "Vérifier les disponibilités",
+   "pt": "Consultar disponibilidade"
+  },
+  {
+   "es": "Propósito",
+   "en": "Purpose",
+   "fr": "Sens",
+   "pt": "Propósito"
+  },
+  {
+   "es": "La conferencia del libro: dejar de vivir a medias en el trabajo y en la vida.",
+   "en": "The book's keynote: stop living halfway at work and in life.",
+   "fr": "La conférence du livre : cesser de vivre à moitié, au travail comme dans la vie.",
+   "pt": "A palestra do livro: parar de viver pela metade no trabalho e na vida."
+  },
+  {
+   "es": "Tu equipo se lleva",
+   "en": "Your team takes away",
+   "fr": "Votre équipe repart avec",
+   "pt": "Sua equipe leva"
+  },
+  {
+   "es": "Encontrar el para qué personal y del equipo",
+   "en": "Finding a personal and team why",
+   "fr": "Trouver le « pourquoi » personnel et collectif",
+   "pt": "Encontrar o propósito pessoal e da equipe"
+  },
+  {
+   "es": "Recuperar la pasión en la rutina",
+   "en": "Rekindling passion in the daily routine",
+   "fr": "Retrouver la passion dans la routine",
+   "pt": "Recuperar a paixão na rotina"
+  },
+  {
+   "es": "Convertir intenciones en hábitos medibles",
+   "en": "Turning intentions into measurable habits",
+   "fr": "Transformer les intentions en habitudes mesurables",
+   "pt": "Transformar intenções em hábitos mensuráveis"
+  },
+  {
+   "es": "Ideal para:",
+   "en": "Ideal for:",
+   "fr": "Idéal pour :",
+   "pt": "Ideal para:"
+  },
+  {
+   "es": "convenciones, kick-offs y encuentros de liderazgo.",
+   "en": "conventions, kick-offs and leadership meetings.",
+   "fr": "congrès, kick-offs et séminaires de direction.",
+   "pt": "convenções, kick-offs e encontros de liderança."
+  },
+  {
+   "es": "Solicitar cotización",
+   "en": "Request a quote",
+   "fr": "Demander un devis",
+   "pt": "Solicitar orçamento"
+  },
+  {
+   "es": "Experiencia de cliente",
+   "en": "Customer experience",
+   "fr": "Expérience client",
+   "pt": "Experiência do cliente"
+  },
+  {
+   "es": "Servir con alma",
+   "en": "Serving with Soul",
+   "fr": "Servir avec âme",
+   "pt": "Servir com alma"
+  },
+  {
+   "es": "Lo que aprendí de mesero a gerente en hoteles y cruceros de lujo: el huésped siente lo que el equipo vive por dentro.",
+   "en": "What I learned, from waiter to manager, in luxury hotels and cruises: guests feel what the team lives on the inside.",
+   "fr": "Ce que j'ai appris, de serveur à directeur, dans l'hôtellerie de luxe et les croisières : le client ressent ce que l'équipe vit de l'intérieur.",
+   "pt": "O que aprendi, de garçom a gerente, em hotéis e cruzeiros de luxo: o hóspede sente o que a equipe vive por dentro."
+  },
+  {
+   "es": "Pasar de atender a servir",
+   "en": "Moving from attending to serving",
+   "fr": "Passer de l'accueil au véritable service",
+   "pt": "Passar de atender a servir"
+  },
+  {
+   "es": "Cuidar el clima interno para cuidar al cliente",
+   "en": "Caring for the team climate to care for the customer",
+   "fr": "Prendre soin du climat interne pour prendre soin du client",
+   "pt": "Cuidar do clima interno para cuidar do cliente"
+  },
+  {
+   "es": "Gestos concretos que el huésped recuerda",
+   "en": "Concrete gestures guests remember",
+   "fr": "Des gestes concrets dont le client se souvient",
+   "pt": "Gestos concretos que o hóspede lembra"
+  },
+  {
+   "es": "hoteles, restaurantes, cruceros, retail y atención al cliente.",
+   "en": "hotels, restaurants, cruises, retail and customer service.",
+   "fr": "hôtels, restaurants, croisières, commerce et service client.",
+   "pt": "hotéis, restaurantes, cruzeiros, varejo e atendimento ao cliente."
+  },
+  {
+   "es": "Resiliencia",
+   "en": "Resilience",
+   "fr": "Résilience",
+   "pt": "Resiliência"
+  },
+  {
+   "es": "Cuando la vida duele",
+   "en": "When Life Hurts",
+   "fr": "Quand la vie fait mal",
+   "pt": "Quando a vida dói"
+  },
+  {
+   "es": "Cinco pasos para levantarse después de una pérdida, un despido o un fracaso, como personas y como equipos.",
+   "en": "Five steps to get back up after a loss, a layoff or a failure, as people and as teams.",
+   "fr": "Cinq étapes pour se relever après une perte, un licenciement ou un échec, en tant que personnes et en tant qu'équipes.",
+   "pt": "Cinco passos para se levantar depois de uma perda, uma demissão ou um fracasso, como pessoas e como equipes."
+  },
+  {
+   "es": "Dar permiso al dolor sin quedarse en él",
+   "en": "Allowing pain without staying stuck in it",
+   "fr": "Accueillir la douleur sans s'y enfermer",
+   "pt": "Dar permissão à dor sem ficar presa nela"
+  },
+  {
+   "es": "Sostener al equipo en tiempos de crisis",
+   "en": "Holding the team together in times of crisis",
+   "fr": "Soutenir l'équipe en temps de crise",
+   "pt": "Sustentar a equipe em tempos de crise"
+  },
+  {
+   "es": "Dar el primer paso concreto",
+   "en": "Taking the first concrete step",
+   "fr": "Faire le premier pas concret",
+   "pt": "Dar o primeiro passo concreto"
+  },
+  {
+   "es": "empresas en cambio, sanidad, educación y equipos bajo presión.",
+   "en": "companies going through change, healthcare, education and teams under pressure.",
+   "fr": "entreprises en transformation, santé, éducation et équipes sous pression.",
+   "pt": "empresas em mudança, saúde, educação e equipes sob pressão."
+  },
+  {
+   "es": "Cómo funciona · 4 pasos",
+   "en": "How it works · 4 steps",
+   "fr": "Comment ça marche · 4 étapes",
+   "pt": "Como funciona · 4 passos"
+  },
+  {
+   "es": "Me cuentas el reto",
+   "en": "You tell me the challenge",
+   "fr": "Vous me présentez le défi",
+   "pt": "Você me conta o desafio"
+  },
+  {
+   "es": "Público, fecha, ciudad y qué quieres que cambie.",
+   "en": "Audience, date, city and what you want to change.",
+   "fr": "Public, date, ville et ce que vous voulez voir changer.",
+   "pt": "Público, data, cidade e o que você quer que mude."
+  },
+  {
+   "es": "Llamada previa",
+   "en": "Prep call",
+   "fr": "Appel préalable",
+   "pt": "Chamada prévia"
+  },
+  {
+   "es": "Adapto la conferencia a tu sector y a tu equipo.",
+   "en": "I tailor the keynote to your industry and your team.",
+   "fr": "J'adapte la conférence à votre secteur et à votre équipe.",
+   "pt": "Adapto a palestra ao seu setor e à sua equipe."
+  },
+  {
+   "es": "La conferencia",
+   "en": "The keynote",
+   "fr": "La conférence",
+   "pt": "A palestra"
+  },
+  {
+   "es": "60 minutos de ideas prácticas y 15 de preguntas.",
+   "en": "60 minutes of practical ideas and 15 of Q&A.",
+   "fr": "60 minutes d'idées pratiques et 15 de questions.",
+   "pt": "60 minutos de ideias práticas e 15 de perguntas."
+  },
+  {
+   "es": "Después",
+   "en": "Afterwards",
+   "fr": "Après",
+   "pt": "Depois"
+  },
+  {
+   "es": "Curso gratuito y reto de 30 días para los asistentes.",
+   "en": "Free course and 30-day challenge for attendees.",
+   "fr": "Cours gratuit et défi de 30 jours pour les participants.",
+   "pt": "Curso gratuito e desafio de 30 dias para os participantes."
+  },
+  {
+   "es": "Video de conferencia (2–3 min)",
+   "en": "Keynote video (2–3 min)",
+   "fr": "Vidéo de conférence (2–3 min)",
+   "pt": "Vídeo de palestra (2–3 min)"
+  },
+  {
+   "es": "Para organizadores",
+   "en": "For event organizers",
+   "fr": "Pour les organisateurs",
+   "pt": "Para organizadores"
+  },
+  {
+   "es": "Ficha técnica",
+   "en": "Technical sheet",
+   "fr": "Fiche technique",
+   "pt": "Ficha técnica"
+  },
+  {
+   "es": "Formato",
+   "en": "Format",
+   "fr": "Format",
+   "pt": "Formato"
+  },
+  {
+   "es": "Presencial u online",
+   "en": "In person or online",
+   "fr": "En présentiel ou en ligne",
+   "pt": "Presencial ou online"
+  },
+  {
+   "es": "Idiomas",
+   "en": "Languages",
+   "fr": "Langues",
+   "pt": "Idiomas"
+  },
+  {
+   "es": "Español e inglés",
+   "en": "Spanish and English",
+   "fr": "Espagnol et anglais",
+   "pt": "Espanhol e inglês"
+  },
+  {
+   "es": "Técnica",
+   "en": "Tech",
+   "fr": "Technique",
+   "pt": "Técnica"
+  },
+  {
+   "es": "Pantalla HDMI y micrófono",
+   "en": "HDMI screen and microphone",
+   "fr": "Écran HDMI et micro",
+   "pt": "Tela HDMI e microfone"
+  },
+  {
+   "es": "Extras",
+   "en": "Extras",
+   "fr": "Extras",
+   "pt": "Extras"
+  },
+  {
+   "es": "Curso gratis y firma de libros",
+   "en": "Free course and book signing",
+   "fr": "Cours gratuit et séance de dédicaces",
+   "pt": "Curso grátis e sessão de autógrafos"
+  },
+  {
+   "es": "Solicitar dossier",
+   "en": "Request speaker kit",
+   "fr": "Demander le dossier",
+   "pt": "Solicitar portfólio"
+  },
+  {
+   "es": "03 / Caso real · Hilton Lima, eventos y banquetes",
+   "en": "03 / Real case · Hilton Lima, events and banquets",
+   "fr": "03 / Cas réel · Hilton Lima, événements et banquets",
+   "pt": "03 / Caso real · Hilton Lima, eventos e banquetes"
+  },
+  {
+   "es": "Un equipo que no está bien por dentro no puede hacer sentir bien a quien llega de fuera",
+   "en": "A team that isn't well on the inside can't make guests feel well",
+   "fr": "Une équipe qui ne va pas bien de l'intérieur ne peut pas faire du bien à ceux qui arrivent de l'extérieur",
+   "pt": "Uma equipe que não está bem por dentro não consegue fazer bem a quem chega de fora"
+  },
+  {
+   "es": "2018 · Partida",
+   "en": "2018 · Starting point",
+   "fr": "2018 · Point de départ",
+   "pt": "2018 · Ponto de partida"
+  },
+  {
+   "es": "Encuestas de clima por los suelos, roces y grupos. Se notaba en el servicio.",
+   "en": "Rock-bottom climate surveys, friction and cliques. It showed in the service.",
+   "fr": "Des enquêtes de climat au plus bas, des tensions et des clans. Cela se voyait dans le service.",
+   "pt": "Pesquisas de clima no chão, atritos e panelinhas. Dava para notar no serviço."
+  },
+  {
+   "es": "Alma",
+   "en": "Soul",
+   "fr": "Âme",
+   "pt": "Alma"
+  },
+  {
+   "es": "En vez de otra charla, una visita al albergue Inspira: ver qué importa de verdad.",
+   "en": "Instead of another talk, a visit to the Inspira shelter: seeing what truly matters.",
+   "fr": "Au lieu d'une énième réunion, une visite au foyer Inspira : voir ce qui compte vraiment.",
+   "pt": "Em vez de mais uma palestra, uma visita ao abrigo Inspira: ver o que importa de verdade."
+  },
+  {
+   "es": "Corazón",
+   "en": "Heart",
+   "fr": "Cœur",
+   "pt": "Coração"
+  },
+  {
+   "es": "Rodrigo, de cinco años, sonreía en su lucha. Las diferencias tontas perdieron peso.",
+   "en": "Five-year-old Rodrigo kept smiling through his fight. Petty differences lost their weight.",
+   "fr": "Rodrigo, cinq ans, souriait dans son combat. Les différends futiles ont perdu leur poids.",
+   "pt": "Rodrigo, de cinco anos, sorria em sua luta. As diferenças bobas perderam peso."
+  },
+  {
+   "es": "Vida",
+   "en": "Life",
+   "fr": "Vie",
+   "pt": "Vida"
+  },
+  {
+   "es": "Correr juntos, concursos de ceviche, cine y descansos repartidos con justicia.",
+   "en": "Running together, ceviche contests, movie nights and fairly shared days off.",
+   "fr": "Courir ensemble, concours de ceviche, cinéma et repos répartis équitablement.",
+   "pt": "Correr juntos, concursos de ceviche, cinema e folgas distribuídas com justiça."
+  },
+  {
+   "es": "2019 · Resultado",
+   "en": "2019 · Result",
+   "fr": "2019 · Résultat",
+   "pt": "2019 · Resultado"
+  },
+  {
+   "es": "La mejor satisfacción del personal de todo el hotel.",
+   "en": "The highest staff satisfaction in the entire hotel.",
+   "fr": "La meilleure satisfaction du personnel de tout l'hôtel.",
+   "pt": "A maior satisfação dos colaboradores de todo o hotel."
+  },
+  {
+   "es": "«El alma no se vigila con una cámara. Se contagia estando presente.»",
+   "en": "“You can't monitor soul with a camera. It spreads by being present.”",
+   "fr": "« L'âme ne se surveille pas avec une caméra. Elle se transmet par la présence. »",
+   "pt": "“A alma não se vigia com uma câmera. Ela contagia quando você está presente.”"
+  },
+  {
+   "es": "04 / Coaching y talleres",
+   "en": "04 / Coaching and workshops",
+   "fr": "04 / Coaching et ateliers",
+   "pt": "04 / Coaching e workshops"
+  },
+  {
+   "es": "Para que el cambio se quede",
+   "en": "So that change sticks",
+   "fr": "Pour que le changement dure",
+   "pt": "Para que a mudança fique"
+  },
+  {
+   "es": "Una conferencia enciende. El acompañamiento convierte esa chispa en hábitos de equipo.",
+   "en": "A keynote sparks. Coaching turns that spark into team habits.",
+   "fr": "Une conférence allume l'étincelle. L'accompagnement la transforme en habitudes d'équipe.",
+   "pt": "Uma palestra acende. O acompanhamento transforma essa faísca em hábitos de equipe."
+  },
+  {
+   "es": "Taller para equipos · 3 sesiones",
+   "en": "Team workshop · 3 sessions",
+   "fr": "Atelier d'équipe · 3 séances",
+   "pt": "Workshop para equipes · 3 sessões"
+  },
+  {
+   "es": "La mesa larga",
+   "en": "The Long Table",
+   "fr": "La grande table",
+   "pt": "A mesa longa"
+  },
+  {
+   "es": "Clima, para qué compartido y rituales de equipo, con el ritmo del cajón.",
+   "en": "Team climate, a shared why and team rituals, to the beat of the Peruvian cajón.",
+   "fr": "Climat, « pourquoi » partagé et rituels d'équipe, au rythme du cajón péruvien.",
+   "pt": "Clima, propósito compartilhado e rituais de equipe, no ritmo do cajón peruano."
+  },
+  {
+   "es": "Diagnóstico de clima previo (encuesta y 60 min con el líder)",
+   "en": "Prior climate assessment (survey and 60 min with the leader)",
+   "fr": "Diagnostic préalable du climat (questionnaire et 60 min avec le responsable)",
+   "pt": "Diagnóstico prévio de clima (pesquisa e 60 min com o líder)"
+  },
+  {
+   "es": "Jornada vivencial de 6 h: Alma, Corazón y Vida",
+   "en": "6-hour experiential day: Soul, Heart and Life",
+   "fr": "Journée expérientielle de 6 h : Âme, Cœur et Vie",
+   "pt": "Jornada vivencial de 6 h: Alma, Coração e Vida"
+  },
+  {
+   "es": "Seguimiento a los 30 días (90 min)",
+   "en": "30-day follow-up (90 min)",
+   "fr": "Suivi à 30 jours (90 min)",
+   "pt": "Acompanhamento após 30 dias (90 min)"
+  },
+  {
+   "es": "Coaching ejecutivo · 5 sesiones",
+   "en": "Executive coaching · 5 sessions",
+   "fr": "Coaching de dirigeants · 5 séances",
+   "pt": "Coaching executivo · 5 sessões"
+  },
+  {
+   "es": "Plan de 30 días",
+   "en": "30-Day Plan",
+   "fr": "Plan de 30 jours",
+   "pt": "Plano de 30 dias"
+  },
+  {
+   "es": "Acompañamiento individual para líderes que quieren llevar su compromiso a la práctica.",
+   "en": "One-to-one coaching for leaders who want to put their commitment into practice.",
+   "fr": "Un accompagnement individuel pour les dirigeants qui veulent mettre leur engagement en pratique.",
+   "pt": "Acompanhamento individual para líderes que querem colocar seu compromisso em prática."
+  },
+  {
+   "es": "Diagnóstico y compromiso (90 min)",
+   "en": "Assessment and commitment (90 min)",
+   "fr": "Diagnostic et engagement (90 min)",
+   "pt": "Diagnóstico e compromisso (90 min)"
+  },
+  {
+   "es": "Alma, Corazón y Vida: una sesión semanal de 60 min cada una",
+   "en": "Soul, Heart and Life: one 60-minute session per week for each",
+   "fr": "Âme, Cœur et Vie : une séance hebdomadaire de 60 min pour chacun",
+   "pt": "Alma, Coração e Vida: uma sessão semanal de 60 min para cada um"
+  },
+  {
+   "es": "Cierre en el día 30 (60 min)",
+   "en": "Closing session on day 30 (60 min)",
+   "fr": "Clôture au 30e jour (60 min)",
+   "pt": "Encerramento no dia 30 (60 min)"
+  },
+  {
+   "es": "05 / Curso gratuito · para ti",
+   "en": "05 / Free course · for you",
+   "fr": "05 / Cours gratuit · pour vous",
+   "pt": "05 / Curso gratuito · para você"
+  },
+  {
+   "es": "Vivir con todo: empieza hoy, sin coste",
+   "en": "Live all in: start today, free of charge",
+   "fr": "Vivre pleinement : commencez aujourd'hui, gratuitement",
+   "pt": "Viver por inteiro: comece hoje, sem custo"
+  },
+  {
+   "es": "Un curso breve basado en el libro para pasar de vivir a medias a vivir con alma, corazón y vida. Unos 10 minutos por lección, a tu ritmo, y un reto de 30 días para que no se quede en buenas intenciones.",
+   "en": "A short course based on the book to go from living halfway to living with soul, heart and life. About 10 minutes per lesson, at your own pace, plus a 30-day challenge so it doesn't stay a good intention.",
+   "fr": "Un cours court inspiré du livre pour passer d'une vie à moitié à une vie avec âme, cœur et vie. Environ 10 minutes par leçon, à votre rythme, et un défi de 30 jours pour ne pas en rester aux bonnes intentions.",
+   "pt": "Um curso curto baseado no livro para passar de viver pela metade a viver com alma, coração e vida. Cerca de 10 minutos por lição, no seu ritmo, e um desafio de 30 dias para não ficar só nas boas intenções."
+  },
+  {
+   "es": "Empezar el curso gratis →",
+   "en": "Start the free course →",
+   "fr": "Commencer le cours gratuit →",
+   "pt": "Começar o curso grátis →"
+  },
+  {
+   "es": "Ver el reto de 30 días",
+   "en": "See the 30-day challenge",
+   "fr": "Voir le défi de 30 jours",
+   "pt": "Ver o desafio de 30 dias"
+  },
+  {
+   "es": "Tu ruta",
+   "en": "Your path",
+   "fr": "Votre parcours",
+   "pt": "Sua trilha"
+  },
+  {
+   "es": "6 lecciones + reto",
+   "en": "6 lessons + challenge",
+   "fr": "6 leçons + défi",
+   "pt": "6 lições + desafio"
+  },
+  {
+   "es": "Antes de empezar",
+   "en": "Before you start",
+   "fr": "Avant de commencer",
+   "pt": "Antes de começar"
+  },
+  {
+   "es": "Vivir a medias",
+   "en": "Living halfway",
+   "fr": "Vivre à moitié",
+   "pt": "Viver pela metade"
+  },
+  {
+   "es": "Tu para qué, volver a sentir, actuar hoy",
+   "en": "Your why, feeling again, acting today",
+   "fr": "Votre pourquoi, ressentir à nouveau, agir aujourd'hui",
+   "pt": "Seu propósito, voltar a sentir, agir hoje"
+  },
+  {
+   "es": "Cuando duele",
+   "en": "When it hurts",
+   "fr": "Quand ça fait mal",
+   "pt": "Quando dói"
+  },
+  {
+   "es": "Y las manos que nos sostienen",
+   "en": "And the hands that hold us up",
+   "fr": "Et les mains qui nous soutiennent",
+   "pt": "E as mãos que nos sustentam"
+  },
+  {
+   "es": "Reto de 30 días",
+   "en": "30-day challenge",
+   "fr": "Défi de 30 jours",
+   "pt": "Desafio de 30 dias"
+  },
+  {
+   "es": "Una acción pequeña cada día",
+   "en": "One small action every day",
+   "fr": "Une petite action chaque jour",
+   "pt": "Uma pequena ação por dia"
+  },
+  {
+   "es": "07 / El libro · primera edición, diciembre de 2026",
+   "en": "07 / The book · first edition, December 2026",
+   "fr": "07 / Le livre · première édition, décembre 2026",
+   "pt": "07 / O livro · primeira edição, dezembro de 2026"
+  },
+  {
+   "es": "Cinco capítulos para pasar de vivir a medias a vivir con todo, con historias peruanas reales, ejercicios semanales y un plan de treinta días.",
+   "en": "Five chapters to go from living halfway to living all in, with true Peruvian stories, weekly exercises and a thirty-day plan.",
+   "fr": "Cinq chapitres pour passer d'une vie à moitié à une vie pleinement vécue, avec des histoires péruviennes vraies, des exercices hebdomadaires et un plan de trente jours.",
+   "pt": "Cinco capítulos para passar de viver pela metade a viver por inteiro, com histórias peruanas reais, exercícios semanais e um plano de trinta dias."
+  },
+  {
+   "es": "La brújula: el porqué",
+   "en": "The compass: the why",
+   "fr": "La boussole : le pourquoi",
+   "pt": "A bússola: o porquê"
+  },
+  {
+   "es": "El fuego: el cómo",
+   "en": "The fire: the how",
+   "fr": "Le feu : le comment",
+   "pt": "O fogo: o como"
+  },
+  {
+   "es": "El camino: el qué",
+   "en": "The path: the what",
+   "fr": "Le chemin : le quoi",
+   "pt": "O caminho: o quê"
+  },
+  {
+   "es": "Pedir ejemplar firmado",
+   "en": "Order a signed copy",
+   "fr": "Commander un exemplaire dédicacé",
+   "pt": "Pedir exemplar autografado"
+  },
+  {
+   "es": "Amazon España",
+   "en": "Amazon Spain",
+   "fr": "Amazon Espagne",
+   "pt": "Amazon Espanha"
+  },
+  {
+   "es": "Amazon Perú y EE. UU.",
+   "en": "Amazon Peru & USA",
+   "fr": "Amazon Pérou et États-Unis",
+   "pt": "Amazon Peru e EUA"
+  },
+  {
+   "es": "Ejemplares para equipos",
+   "en": "Copies for teams",
+   "fr": "Exemplaires pour les équipes",
+   "pt": "Exemplares para equipes"
+  },
+  {
+   "es": "Cómpralo en Amazon en tu país o, si lo quieres firmado y dedicado, pídemelo por WhatsApp.",
+   "en": "Buy it on Amazon in your country or, if you want it signed and dedicated, ask me on WhatsApp.",
+   "fr": "Achetez-le sur Amazon dans votre pays ou, si vous le voulez signé et dédicacé, demandez-le-moi sur WhatsApp.",
+   "pt": "Compre na Amazon do seu país ou, se quiser autografado e com dedicatória, peça pelo WhatsApp."
+  },
+  {
+   "es": "También en inglés",
+   "en": "English edition",
+   "fr": "Aussi en anglais",
+   "pt": "Também em inglês"
+  },
+  {
+   "es": "Amazon EE. UU. y resto del mundo",
+   "en": "Amazon USA & worldwide",
+   "fr": "Amazon États-Unis et reste du monde",
+   "pt": "Amazon EUA e resto do mundo"
+  },
+  {
+   "es": "Explora el libro",
+   "en": "Explore the book",
+   "fr": "Explorer le livre",
+   "pt": "Explore o livro"
+  },
+  {
+   "es": "El método, capítulo por capítulo →",
+   "en": "The method, chapter by chapter →",
+   "fr": "La méthode, chapitre par chapitre →",
+   "pt": "O método, capítulo por capítulo →"
+  },
+  {
+   "es": "Autodiagnóstico: ¿estoy viviendo a medias? →",
+   "en": "Self-check: am I living halfway? →",
+   "fr": "Autodiagnostic : est-ce que je vis à moitié ? →",
+   "pt": "Autodiagnóstico: estou vivendo pela metade? →"
+  },
+  {
+   "es": "Cinco pasos cuando la vida duele →",
+   "en": "Five steps when life hurts →",
+   "fr": "Cinq étapes quand la vie fait mal →",
+   "pt": "Cinco passos quando a vida dói →"
+  },
+  {
+   "es": "Foto dando una conferencia o formando a un equipo",
+   "en": "Photo giving a keynote or training a team",
+   "fr": "Photo en conférence ou en formation d'équipe",
+   "pt": "Foto dando uma palestra ou treinando uma equipe"
+  },
+  {
+   "es": "08 / Sobre mí",
+   "en": "08 / About me",
+   "fr": "08 / À propos",
+   "pt": "08 / Sobre mim"
+  },
+  {
+   "es": "De mesero a gerente, de gerente a coach",
+   "en": "From waiter to manager, from manager to coach",
+   "fr": "De serveur à directeur, de directeur à coach",
+   "pt": "De garçom a gerente, de gerente a coach"
+  },
+  {
+   "es": "Soy Christian A. Colfer Saavedra, peruano, con raíces afroperuanas y más de veinte años dedicado al arte de servir. Empecé como mesero y llegué a liderar equipos en hoteles de lujo y cruceros. Ahí aprendí que lo que de verdad transforma a las personas es cómo las haces sentir.",
+   "en": "I'm Christian A. Colfer Saavedra, Peruvian, with Afro-Peruvian roots and more than twenty years devoted to the art of serving. I started as a waiter and went on to lead teams in luxury hotels and cruises. There I learned that what truly transforms people is how you make them feel.",
+   "fr": "Je suis Christian A. Colfer Saavedra, Péruvien aux racines afro-péruviennes, et je me consacre depuis plus de vingt ans à l'art de servir. J'ai commencé comme serveur et j'ai fini par diriger des équipes dans l'hôtellerie de luxe et les croisières. J'y ai appris que ce qui transforme vraiment les gens, c'est ce que vous leur faites ressentir.",
+   "pt": "Sou Christian A. Colfer Saavedra, peruano, com raízes afro-peruanas e mais de vinte anos dedicados à arte de servir. Comecei como garçom e cheguei a liderar equipes em hotéis de luxo e cruzeiros. Ali aprendi que o que realmente transforma as pessoas é como você as faz sentir."
+  },
+  {
+   "es": "Inicio",
+   "en": "Beginnings",
+   "fr": "Débuts",
+   "pt": "Início"
+  },
+  {
+   "es": "Mesero y docente de gastronomía y hotelería",
+   "en": "Waiter and hospitality and culinary teacher",
+   "fr": "Serveur et enseignant en gastronomie et hôtellerie",
+   "pt": "Garçom e professor de gastronomia e hotelaria"
+  },
+  {
+   "es": "Liderazgo",
+   "en": "Leadership",
+   "fr": "Leadership",
+   "pt": "Liderança"
+  },
+  {
+   "es": "Hilton, Aqua Expeditions y la fundación de HACEDORES en pandemia",
+   "en": "Hilton, Aqua Expeditions and founding HACEDORES during the pandemic",
+   "fr": "Hilton, Aqua Expeditions et la création de HACEDORES pendant la pandémie",
+   "pt": "Hilton, Aqua Expeditions e a fundação da HACEDORES na pandemia"
+  },
+  {
+   "es": "Hoy",
+   "en": "Today",
+   "fr": "Aujourd'hui",
+   "pt": "Hoje"
+  },
+  {
+   "es": "Coach ejecutivo, conferencista y autor de",
+   "en": "Executive coach, speaker and author of",
+   "fr": "Coach de dirigeants, conférencier et auteur de",
+   "pt": "Coach executivo, palestrante e autor de"
+  },
+  {
+   "es": "Profesor de Hotelería y Gestión del Talento Humano en Le Cordon Bleu Perú",
+   "en": "Lecturer in Hospitality and Talent Management at Le Cordon Bleu Peru",
+   "fr": "Professeur d'hôtellerie et de gestion des talents au Cordon Bleu Pérou",
+   "pt": "Professor de Hotelaria e Gestão de Talentos no Le Cordon Bleu Peru"
+  },
+  {
+   "es": "Máster en Gestión del Talento Humano",
+   "en": "Master's in Talent Management",
+   "fr": "Master en gestion des talents",
+   "pt": "Mestrado em Gestão de Talentos"
+  },
+  {
+   "es": "Licenciado en Traducción e Interpretación",
+   "en": "Degree in Translation and Interpreting",
+   "fr": "Licence en traduction et interprétation",
+   "pt": "Graduado em Tradução e Interpretação"
+  },
+  {
+   "es": "Estudia Revenue Management",
+   "en": "Studying Revenue Management",
+   "fr": "Étudie le Revenue Management",
+   "pt": "Estuda Revenue Management"
+  },
+  {
+   "es": "10 / Newsletter en inglés · LinkedIn",
+   "en": "10 / Newsletter · LinkedIn",
+   "fr": "10 / Newsletter en anglais · LinkedIn",
+   "pt": "10 / Newsletter em inglês · LinkedIn"
+  },
+  {
+   "es": "Equipos con alma · ideas para equipos de alto rendimiento",
+   "en": "Ideas for high-performing teams",
+   "fr": "Des équipes avec âme · idées pour des équipes performantes",
+   "pt": "Equipes com alma · ideias para equipes de alto desempenho"
+  },
+  {
+   "es": "Lo que aprendí en más de veinte años formando equipos en hoteles, cruceros y aulas: cómo entreno, qué mido y por qué creo que un equipo rinde más cuando se siente cuidado.",
+   "en": "What I learned in more than twenty years building teams in hotels, cruises and classrooms: how I train, what I measure and why I believe a team performs better when it feels cared for.",
+   "fr": "Ce que j'ai appris en plus de vingt ans à former des équipes dans les hôtels, les croisières et les salles de cours : comment j'entraîne, ce que je mesure et pourquoi je crois qu'une équipe performe mieux quand elle se sent soutenue.",
+   "pt": "O que aprendi em mais de vinte anos formando equipes em hotéis, cruzeiros e salas de aula: como treino, o que meço e por que acredito que uma equipe rende mais quando se sente cuidada."
+  },
+  {
+   "es": "Próximamente · Liderazgo",
+   "en": "Coming soon · Leadership",
+   "fr": "Bientôt · Leadership",
+   "pt": "Em breve · Liderança"
+  },
+  {
+   "es": "[Título de tu artículo]",
+   "en": "[Your article title]",
+   "fr": "[Titre de votre article]",
+   "pt": "[Título do seu artigo]"
+  },
+  {
+   "es": "[Resumen de dos líneas sobre cómo lideras y desarrollas personas]",
+   "en": "[Two-line summary on how you lead and develop people]",
+   "fr": "[Résumé en deux lignes sur votre façon de diriger et de faire grandir les gens]",
+   "pt": "[Resumo de duas linhas sobre como você lidera e desenvolve pessoas]"
+  },
+  {
+   "es": "Suscríbete para recibirlo →",
+   "en": "Subscribe to get it →",
+   "fr": "Abonnez-vous pour le recevoir →",
+   "pt": "Inscreva-se para receber →"
+  },
+  {
+   "es": "Próximamente · Servicio y resultados",
+   "en": "Coming soon · Service and results",
+   "fr": "Bientôt · Service et résultats",
+   "pt": "Em breve · Serviço e resultados"
+  },
+  {
+   "es": "[Resumen de dos líneas sobre cómo un equipo que sirve con alma mejora los números]",
+   "en": "[Two-line summary on how a team that serves with soul improves the numbers]",
+   "fr": "[Résumé en deux lignes sur la façon dont une équipe qui sert avec âme améliore les résultats]",
+   "pt": "[Resumo de duas linhas sobre como uma equipe que serve com alma melhora os números]"
+  },
+  {
+   "es": "11 / Testimonios",
+   "en": "11 / Testimonials",
+   "fr": "11 / Témoignages",
+   "pt": "11 / Depoimentos"
+  },
+  {
+   "es": "Lo que dicen quienes lo han vivido",
+   "en": "What people who've lived it say",
+   "fr": "Ce qu'en disent ceux qui l'ont vécu",
+   "pt": "O que dizem as pessoas que viveram isso"
+  },
+  {
+   "es": "¿Trabajaste conmigo? Deja tu testimonio →",
+   "en": "Worked with me? Leave a testimonial →",
+   "fr": "Vous avez travaillé avec moi ? Laissez votre témoignage →",
+   "pt": "Trabalhou comigo? Deixe seu depoimento →"
+  },
+  {
+   "es": "[Testimonio de un organizador o cliente]",
+   "en": "[Testimonial from an event organizer or client]",
+   "fr": "[Témoignage d'un organisateur ou d'un client]",
+   "pt": "[Depoimento de um organizador ou cliente]"
+  },
+  {
+   "es": "[Nombre] · [Cargo, empresa]",
+   "en": "[Name] · [Role, company]",
+   "fr": "[Nom] · [Poste, entreprise]",
+   "pt": "[Nome] · [Cargo, empresa]"
+  },
+  {
+   "es": "[Testimonio de un miembro de tu equipo]",
+   "en": "[Testimonial from a team member]",
+   "fr": "[Témoignage d'un membre de votre équipe]",
+   "pt": "[Depoimento de um membro da sua equipe]"
+  },
+  {
+   "es": "[Testimonio de un lector o alumno del curso]",
+   "en": "[Testimonial from a reader or course student]",
+   "fr": "[Témoignage d'un lecteur ou d'un élève du cours]",
+   "pt": "[Depoimento de um leitor ou aluno do curso]"
+  },
+  {
+   "es": "[Nombre] · [Ciudad]",
+   "en": "[Name] · [City]",
+   "fr": "[Nom] · [Ville]",
+   "pt": "[Nome] · [Cidade]"
+  },
+  {
+   "es": "12 / Contacto",
+   "en": "12 / Contact",
+   "fr": "12 / Contact",
+   "pt": "12 / Contato"
+  },
+  {
+   "es": "Hablemos de tu evento o tu equipo",
+   "en": "Let's talk about your event or your team",
+   "fr": "Parlons de votre événement ou de votre équipe",
+   "pt": "Vamos conversar sobre seu evento ou sua equipe"
+  },
+  {
+   "es": "No naciste para vivir a medias, y tu equipo tampoco.",
+   "en": "You weren't born to live halfway, and neither was your team.",
+   "fr": "Vous n'êtes pas né pour vivre à moitié, et votre équipe non plus.",
+   "pt": "Você não nasceu para viver pela metade, e sua equipe também não."
+  },
+  {
+   "es": "Empresas y organizadores",
+   "en": "Companies and event organizers",
+   "fr": "Entreprises et organisateurs",
+   "pt": "Empresas e organizadores"
+  },
+  {
+   "es": "Solicita una cotización",
+   "en": "Request a quote",
+   "fr": "Demandez un devis",
+   "pt": "Solicite um orçamento"
+  },
+  {
+   "es": "Cuéntame cuántas personas son, qué reto tienen y la fecha. Te respondo con una propuesta a medida.",
+   "en": "Tell me how many people, what challenge they face and the date. I'll reply with a tailored proposal.",
+   "fr": "Dites-moi combien de personnes, quel défi elles rencontrent et la date. Je vous réponds avec une proposition sur mesure.",
+   "pt": "Conte quantas pessoas são, qual é o desafio e a data. Respondo com uma proposta sob medida."
+  },
+  {
+   "es": "Cotizar por correo",
+   "en": "Quote by email",
+   "fr": "Devis par e-mail",
+   "pt": "Orçamento por e-mail"
+  },
+  {
+   "es": "Cotizar por WhatsApp",
+   "en": "Quote on WhatsApp",
+   "fr": "Devis par WhatsApp",
+   "pt": "Orçamento pelo WhatsApp"
+  },
+  {
+   "es": "Datos de contacto",
+   "en": "Contact details",
+   "fr": "Coordonnées",
+   "pt": "Dados de contato"
+  },
+  {
+   "es": "Correo",
+   "en": "Email",
+   "fr": "E-mail",
+   "pt": "E-mail"
+  },
+  {
+   "es": "Teléfono y WhatsApp",
+   "en": "Phone and WhatsApp",
+   "fr": "Téléphone et WhatsApp",
+   "pt": "Telefone e WhatsApp"
+  },
+  {
+   "es": "Base",
+   "en": "Based in",
+   "fr": "Basé à",
+   "pt": "Base"
+  },
+  {
+   "es": "Ávila, España · conferencias en España, Latinoamérica y online",
+   "en": "Ávila, Spain · keynotes in Spain, Latin America and online",
+   "fr": "Ávila, Espagne · conférences en Espagne, en Amérique latine et en ligne",
+   "pt": "Ávila, Espanha · palestras na Espanha, na América Latina e online"
+  },
+  {
+   "es": "Con alma, corazón y vida · Christian Colfer, conferencista y coach",
+   "en": "With soul, heart and life · Christian Colfer, speaker and coach",
+   "fr": "Avec âme, cœur et vie · Christian Colfer, conférencier et coach",
+   "pt": "Com alma, coração e vida · Christian Colfer, palestrante e coach"
+  },
+  {
+   "es": "Christian Colfer, conferencista, coach y autor de «Alma, corazón y vida». Conferencias y talleres para equipos que sirven con alma, curso gratuito y newsletter Teams with Soul.",
+   "en": "Christian Colfer, speaker, coach and author of “Soul, Heart and Life”. Keynotes and workshops for teams that serve with soul, a free course and the Teams with Soul newsletter.",
+   "fr": "Christian Colfer, conférencier, coach et auteur de « Alma, corazón y vida ». Conférences et ateliers pour des équipes qui servent avec âme, cours gratuit et newsletter Teams with Soul.",
+   "pt": "Christian Colfer, palestrante, coach e autor de “Alma, corazón y vida”. Palestras e workshops para equipes que servem com alma, curso gratuito e newsletter Teams with Soul."
+  },
+  {
+   "es": "Equipos que sirven con alma. Personas que viven con todo. Conferencias, talleres, curso gratuito y el libro «Alma, corazón y vida».",
+   "en": "Teams that serve with soul. People who live all in. Keynotes, workshops, a free course and the book “Soul, Heart and Life”.",
+   "fr": "Des équipes qui servent avec âme. Des personnes qui vivent pleinement. Conférences, ateliers, cours gratuit et le livre « Alma, corazón y vida ».",
+   "pt": "Equipes que servem com alma. Pessoas que vivem por inteiro. Palestras, workshops, curso gratuito e o livro “Alma, corazón y vida”."
+  },
+  {
+   "es": "Principal",
+   "en": "Main",
+   "fr": "Principale",
+   "pt": "Principal"
+  },
+  {
+   "es": "Christian Colfer sonriendo",
+   "en": "Christian Colfer smiling",
+   "fr": "Christian Colfer souriant",
+   "pt": "Christian Colfer sorrindo"
+  },
+  {
+   "es": "Conferencia Alma, corazón y vida",
+   "en": "Keynote Soul, Heart and Life",
+   "fr": "Conférence Alma, corazón y vida",
+   "pt": "Palestra Alma, corazón y vida"
+  },
+  {
+   "es": "Conferencia Servir con alma",
+   "en": "Keynote Serving with Soul",
+   "fr": "Conférence Servir avec âme",
+   "pt": "Palestra Servir com alma"
+  },
+  {
+   "es": "Conferencia Cuando la vida duele",
+   "en": "Keynote When Life Hurts",
+   "fr": "Conférence Quand la vie fait mal",
+   "pt": "Palestra Quando a vida dói"
+  },
+  {
+   "es": "Solicitud de dossier del conferencista",
+   "en": "Speaker kit request",
+   "fr": "Demande de dossier du conférencier",
+   "pt": "Solicitação de portfólio do palestrante"
+  },
+  {
+   "es": "Hola Christian:&#10;&#10;Organizo un evento y me gustaría recibir tu dossier.&#10;Evento:&#10;Fecha y ciudad:&#10;Público y número de asistentes:&#10;&#10;Gracias.",
+   "en": "Hi Christian,&#10;&#10;I'm organizing an event and would like to receive your speaker kit.&#10;Event:&#10;Date and city:&#10;Audience and number of attendees:&#10;&#10;Thank you.",
+   "fr": "Bonjour Christian,&#10;&#10;J'organise un événement et j'aimerais recevoir votre dossier.&#10;Événement :&#10;Date et ville :&#10;Public et nombre de participants :&#10;&#10;Merci.",
+   "pt": "Olá, Christian:&#10;&#10;Estou organizando um evento e gostaria de receber seu portfólio.&#10;Evento:&#10;Data e cidade:&#10;Público e número de participantes:&#10;&#10;Obrigado."
+  },
+  {
+   "es": "Taller La mesa larga",
+   "en": "Workshop The Long Table",
+   "fr": "Atelier La grande table",
+   "pt": "Workshop A mesa longa"
+  },
+  {
+   "es": "Coaching ejecutivo Plan de 30 días",
+   "en": "Executive coaching 30-Day Plan",
+   "fr": "Coaching de dirigeants Plan de 30 jours",
+   "pt": "Coaching executivo Plano de 30 dias"
+  },
+  {
+   "es": "Portada del libro Alma, corazón y vida",
+   "en": "Cover of the book Alma, corazón y vida",
+   "fr": "Couverture du livre Alma, corazón y vida",
+   "pt": "Capa do livro Alma, corazón y vida"
+  },
+  {
+   "es": "Ejemplares del libro para mi equipo",
+   "en": "Copies of the book for my team",
+   "fr": "Exemplaires du livre pour mon équipe",
+   "pt": "Exemplares do livro para minha equipe"
+  },
+  {
+   "es": "Conferencia, taller o coaching",
+   "en": "Keynote, workshop or coaching",
+   "fr": "Conférence, atelier ou coaching",
+   "pt": "Palestra, workshop ou coaching"
+  },
+  {
+   "es": "Hola Christian, quiero solicitar una cotización.",
+   "en": "Hi Christian, I'd like to request a quote.",
+   "fr": "Bonjour Christian, je souhaite demander un devis.",
+   "pt": "Olá, Christian, quero solicitar um orçamento."
+  },
+  {
+   "es": "Curso gratuito y reto de 30 días — Alma, corazón y vida",
+   "en": "Free course and 30-day challenge — Soul, Heart and Life",
+   "fr": "Cours gratuit et défi de 30 jours — Alma, corazón y vida",
+   "pt": "Curso gratuito e desafio de 30 dias — Alma, corazón y vida"
+  },
+  {
+   "es": "← Volver a la web",
+   "en": "← Back to the website",
+   "fr": "← Retour au site",
+   "pt": "← Voltar ao site"
+  },
+  {
+   "es": "Recursos gratuitos · basados en el libro",
+   "en": "Free resources · based on the book",
+   "fr": "Ressources gratuites · inspirées du livre",
+   "pt": "Recursos gratuitos · baseados no livro"
+  },
+  {
+   "es": "Vive con alma, corazón y vida",
+   "en": "Live with soul, heart and life",
+   "fr": "Vivez avec âme, cœur et vie",
+   "pt": "Viva com alma, coração e vida"
+  },
+  {
+   "es": "Un curso de 6 lecciones, un reto de 30 días y tu compromiso por escrito. Gratis y a tu ritmo: tu avance se guarda en este navegador.",
+   "en": "A 6-lesson course, a 30-day challenge and your written commitment. Free and at your own pace: your progress is saved in this browser.",
+   "fr": "Un cours de 6 leçons, un défi de 30 jours et votre engagement par écrit. Gratuit et à votre rythme : votre progression est enregistrée dans ce navigateur.",
+   "pt": "Um curso de 6 lições, um desafio de 30 dias e seu compromisso por escrito. Grátis e no seu ritmo: seu progresso fica salvo neste navegador."
+  },
+  {
+   "es": "Activa JavaScript para usar el curso interactivo.",
+   "en": "Turn on JavaScript to use the interactive course.",
+   "fr": "Activez JavaScript pour utiliser le cours interactif.",
+   "pt": "Ative o JavaScript para usar o curso interativo."
+  },
+  {
+   "es": "Basado en el libro «Alma, corazón y vida» · ©",
+   "en": "Based on the book “Soul, Heart and Life” · ©",
+   "fr": "Inspiré du livre « Alma, corazón y vida » · ©",
+   "pt": "Baseado no livro “Alma, corazón y vida” · ©"
+  },
+  {
+   "es": "Este curso no sustituye la atención de profesionales de la salud.",
+   "en": "This course is not a substitute for care from health professionals.",
+   "fr": "Ce cours ne remplace pas l'accompagnement de professionnels de santé.",
+   "pt": "Este curso não substitui o atendimento de profissionais de saúde."
+  },
+  {
+   "es": "Curso gratuito de 6 lecciones y reto de 30 días basados en el libro «Alma, corazón y vida» de Christian Colfer. A tu ritmo y sin registro.",
+   "en": "Free 6-lesson course and 30-day challenge based on the book “Soul, Heart and Life” by Christian Colfer. At your own pace, no sign-up.",
+   "fr": "Cours gratuit de 6 leçons et défi de 30 jours inspirés du livre « Alma, corazón y vida » de Christian Colfer. À votre rythme et sans inscription.",
+   "pt": "Curso gratuito de 6 lições e desafio de 30 dias baseados no livro “Alma, corazón y vida” de Christian Colfer. No seu ritmo e sem cadastro."
+  },
+  {
+   "es": "Explora el libro — Alma, corazón y vida",
+   "en": "Explore the book — Alma, corazón y vida",
+   "fr": "Explorer le livre — Alma, corazón y vida",
+   "pt": "Explore o livro — Alma, corazón y vida"
+  },
+  {
+   "es": "El método",
+   "en": "The method",
+   "fr": "La méthode",
+   "pt": "O método"
+  },
+  {
+   "es": "Autodiagnóstico",
+   "en": "Self-check",
+   "fr": "Autodiagnostic",
+   "pt": "Autodiagnóstico"
+  },
+  {
+   "es": "En 1949, Adrián Flores Albán, un joven albañil de Sullana, escribió el vals",
+   "en": "In 1949, Adrián Flores Albán, a young bricklayer from Sullana, Peru, wrote the waltz",
+   "fr": "En 1949, Adrián Flores Albán, un jeune maçon de Sullana, au Pérou, écrivit la valse",
+   "pt": "Em 1949, Adrián Flores Albán, um jovem pedreiro de Sullana, no Peru, escreveu a valsa"
+  },
+  {
+   "es": ". No estaba haciendo una lista: estaba diciendo «todo». El libro convierte esas tres palabras en una forma de vivir y de liderar.",
+   "en": " (“Soul, Heart and Life”). He wasn't making a list: he was saying “everything”. The book turns those three words into a way to live and to lead.",
+   "fr": " (« Âme, cœur et vie »). Il ne dressait pas une liste : il disait « tout ». Le livre transforme ces trois mots en une manière de vivre et de diriger.",
+   "pt": " (“Alma, coração e vida”). Ele não estava fazendo uma lista: estava dizendo “tudo”. O livro transforma essas três palavras em uma forma de viver e de liderar."
+  },
+  {
+   "es": "También en inglés:",
+   "en": "In English:",
+   "fr": "Aussi en anglais :",
+   "pt": "Também em inglês:"
+  },
+  {
+   "es": "Amazon EE. UU.",
+   "en": "Amazon USA",
+   "fr": "Amazon États-Unis",
+   "pt": "Amazon EUA"
+  },
+  {
+   "es": "El método · capítulo por capítulo",
+   "en": "The method · chapter by chapter",
+   "fr": "La méthode · chapitre par chapitre",
+   "pt": "O método · capítulo por capítulo"
+  },
+  {
+   "es": "Explora cada elemento",
+   "en": "Explore each element",
+   "fr": "Explorez chaque élément",
+   "pt": "Explore cada elemento"
+  },
+  {
+   "es": "Cada uno trae una idea, una herramienta, el ejercicio de la semana, un reto y una historia peruana.",
+   "en": "Each one brings an idea, a tool, the exercise of the week, a challenge and a Peruvian story.",
+   "fr": "Chacun apporte une idée, un outil, l'exercice de la semaine, un défi et une histoire péruvienne.",
+   "pt": "Cada um traz uma ideia, uma ferramenta, o exercício da semana, um desafio e uma história peruana."
+  },
+  {
+   "es": "Autodiagnóstico gratuito · 2 minutos",
+   "en": "Free self-check · 2 minutes",
+   "fr": "Autodiagnostic gratuit · 2 minutes",
+   "pt": "Autodiagnóstico gratuito · 2 minutos"
+  },
+  {
+   "es": "¿Estoy viviendo a medias?",
+   "en": "Am I living halfway?",
+   "fr": "Est-ce que je vis à moitié ?",
+   "pt": "Estou vivendo pela metade?"
+  },
+  {
+   "es": "Marca las señales en las que te reconoces. Si marcas dos o más en un elemento, no has fracasado: es la señal de que quieres más y de que estás listo para buscarlo.",
+   "en": "Tick the signs you recognize in yourself. If you tick two or more in one element, you haven't failed: it's a sign that you want more and that you're ready to go after it.",
+   "fr": "Cochez les signes dans lesquels vous vous reconnaissez. Si vous en cochez deux ou plus dans un élément, vous n'avez pas échoué : c'est le signe que vous voulez davantage et que vous êtes prêt à aller le chercher.",
+   "pt": "Marque os sinais em que você se reconhece. Se marcar dois ou mais em um elemento, você não fracassou: é o sinal de que quer mais e de que está pronto para buscar isso."
+  },
+  {
+   "es": "¿Quieres un plan para tu resultado?",
+   "en": "Want a plan for your result?",
+   "fr": "Vous voulez un plan pour votre résultat ?",
+   "pt": "Quer um plano para o seu resultado?"
+  },
+  {
+   "es": "Envíamelo por WhatsApp y te recomiendo por dónde empezar el reto de 30 días.",
+   "en": "Send it to me on WhatsApp and I'll suggest where to start the 30-day challenge.",
+   "fr": "Envoyez-le-moi sur WhatsApp et je vous dirai par où commencer le défi de 30 jours.",
+   "pt": "Envie pelo WhatsApp e eu recomendo por onde começar o desafio de 30 dias."
+  },
+  {
+   "es": "Enviar mi resultado",
+   "en": "Send my result",
+   "fr": "Envoyer mon résultat",
+   "pt": "Enviar meu resultado"
+  },
+  {
+   "es": "Los tres juntos · cuando la vida duele",
+   "en": "All three together · when life hurts",
+   "fr": "Les trois ensemble · quand la vie fait mal",
+   "pt": "Os três juntos · quando a vida dói"
+  },
+  {
+   "es": "Cinco pasos para volver a levantarte",
+   "en": "Five steps to get back up",
+   "fr": "Cinq étapes pour vous relever",
+   "pt": "Cinco passos para voltar a se levantar"
+  },
+  {
+   "es": "No son una carrera ni las etapas del duelo. Se va y se viene: si un día vuelves al primer paso, no has retrocedido. Toca cada paso.",
+   "en": "They're not a race or the stages of grief. You move back and forth: if one day you return to the first step, you haven't gone backwards. Tap each step.",
+   "fr": "Ce n'est ni une course ni les étapes du deuil. On va et on revient : si un jour vous revenez à la première étape, vous n'avez pas reculé. Touchez chaque étape.",
+   "pt": "Não são uma corrida nem as etapas do luto. A gente vai e volta: se um dia você voltar ao primeiro passo, não retrocedeu. Toque em cada passo."
+  },
+  {
+   "es": "«Sé que no tengo brazos, pero tengo el corazón de un campeón»",
+   "en": "“I know I have no arms, but I have the heart of a champion”",
+   "fr": "« Je sais que je n'ai pas de bras, mais j'ai le cœur d'un champion »",
+   "pt": "“Sei que não tenho braços, mas tenho o coração de um campeão”"
+  },
+  {
+   "es": "Efraín Sotacuro: primer peruano en correr una maratón paralímpica, Río 2016.",
+   "en": "Efraín Sotacuro: the first Peruvian to run a Paralympic marathon, Rio 2016.",
+   "fr": "Efraín Sotacuro : premier Péruvien à courir un marathon paralympique, Rio 2016.",
+   "pt": "Efraín Sotacuro: primeiro peruano a correr uma maratona paralímpica, Rio 2016."
+  },
+  {
+   "es": "El método del libro «Alma, corazón y vida» capítulo por capítulo, un autodiagnóstico gratuito y cinco pasos para levantarte cuando la vida duele.",
+   "en": "The method of the book “Soul, Heart and Life” chapter by chapter, a free self-check and five steps to get back up when life hurts.",
+   "fr": "La méthode du livre « Alma, corazón y vida » chapitre par chapitre, un autodiagnostic gratuit et cinq étapes pour vous relever quand la vie fait mal.",
+   "pt": "O método do livro “Alma, corazón y vida” capítulo por capítulo, um autodiagnóstico gratuito e cinco passos para se levantar quando a vida dói."
+  },
+  {
+   "es": "Deja tu testimonio — Christian Colfer",
+   "en": "Leave a testimonial — Christian Colfer",
+   "fr": "Laissez votre témoignage — Christian Colfer",
+   "pt": "Deixe seu depoimento — Christian Colfer"
+  },
+  {
+   "es": "Testimonios",
+   "en": "Testimonials",
+   "fr": "Témoignages",
+   "pt": "Depoimentos"
+  },
+  {
+   "es": "¿Trabajaste conmigo? Cuéntalo con tus palabras",
+   "en": "Worked with me? Tell it in your own words",
+   "fr": "Vous avez travaillé avec moi ? Racontez-le avec vos mots",
+   "pt": "Trabalhou comigo? Conte com suas palavras"
+  },
+  {
+   "es": "Tu experiencia ayuda a otros equipos a decidir. Toma unos cinco minutos. Al enviarlo se abre tu correo o tu WhatsApp con el texto listo: nada se guarda en esta página.",
+   "en": "Your experience helps other teams decide. It takes about five minutes. When you send it, your email or WhatsApp opens with the text ready: nothing is stored on this page.",
+   "fr": "Votre expérience aide d'autres équipes à se décider. Cela prend environ cinq minutes. À l'envoi, votre messagerie ou WhatsApp s'ouvre avec le texte prêt : rien n'est enregistré sur cette page.",
+   "pt": "Sua experiência ajuda outras equipes a decidir. Leva uns cinco minutos. Ao enviar, seu e-mail ou WhatsApp abre com o texto pronto: nada fica salvo nesta página."
+  },
+  {
+   "es": "Nombre y apellido",
+   "en": "Full name",
+   "fr": "Prénom et nom",
+   "pt": "Nome e sobrenome"
+  },
+  {
+   "es": "Cargo y empresa",
+   "en": "Role and company",
+   "fr": "Poste et entreprise",
+   "pt": "Cargo e empresa"
+  },
+  {
+   "es": "Ciudad y país",
+   "en": "City and country",
+   "fr": "Ville et pays",
+   "pt": "Cidade e país"
+  },
+  {
+   "es": "Tu frase en una línea",
+   "en": "Your one-line quote",
+   "fr": "Votre phrase en une ligne",
+   "pt": "Sua frase em uma linha"
+  },
+  {
+   "es": "¿Cómo me conociste?",
+   "en": "How do you know me?",
+   "fr": "Comment m'avez-vous connu ?",
+   "pt": "Como você me conheceu?"
+  },
+  {
+   "es": "Tu testimonio",
+   "en": "Your testimonial",
+   "fr": "Votre témoignage",
+   "pt": "Seu depoimento"
+  },
+  {
+   "es": "Antes, qué pasó y después.",
+   "en": "Before, what happened, and after.",
+   "fr": "Avant, ce qui s'est passé, et après.",
+   "pt": "Antes, o que aconteceu e depois."
+  },
+  {
+   "es": "¿Qué cambió en ti o en tu equipo?",
+   "en": "What changed in you or your team?",
+   "fr": "Qu'est-ce qui a changé pour vous ou votre équipe ?",
+   "pt": "O que mudou em você ou na sua equipe?"
+  },
+  {
+   "es": "Un resultado concreto, si lo tienes.",
+   "en": "A concrete result, if you have one.",
+   "fr": "Un résultat concret, si vous en avez un.",
+   "pt": "Um resultado concreto, se tiver."
+  },
+  {
+   "es": "¿Algo más que quieras contar? (opcional)",
+   "en": "Anything else you'd like to share? (optional)",
+   "fr": "Autre chose à raconter ? (facultatif)",
+   "pt": "Algo mais que queira contar? (opcional)"
+  },
+  {
+   "es": "Una anécdota, una frase que te quedó…",
+   "en": "An anecdote, a phrase that stayed with you…",
+   "fr": "Une anecdote, une phrase qui vous a marqué…",
+   "pt": "Uma história, uma frase que ficou com você…"
+  },
+  {
+   "es": "Autorizo a Christian Colfer a publicar este testimonio con mi nombre y cargo",
+   "en": "I authorize Christian Colfer to publish this testimonial with my name and role",
+   "fr": "J'autorise Christian Colfer à publier ce témoignage avec mon nom et mon poste",
+   "pt": "Autorizo Christian Colfer a publicar este depoimento com meu nome e cargo"
+  },
+  {
+   "es": "en su web, redes y materiales de conferencias. Puedo pedir que lo retire cuando quiera escribiendo a",
+   "en": "on his website, social media and keynote materials. I can ask him to remove it at any time by writing to",
+   "fr": "sur son site, ses réseaux et ses supports de conférence. Je peux demander son retrait à tout moment en écrivant à",
+   "pt": "em seu site, redes sociais e materiais de palestras. Posso pedir que seja retirado quando quiser escrevendo para"
+  },
+  {
+   "es": "Voy a adjuntar una foto o un video corto",
+   "en": "I'll attach a photo or a short video",
+   "fr": "Je vais joindre une photo ou une courte vidéo",
+   "pt": "Vou anexar uma foto ou um vídeo curto"
+  },
+  {
+   "es": "Enviar por correo",
+   "en": "Send by email",
+   "fr": "Envoyer par e-mail",
+   "pt": "Enviar por e-mail"
+  },
+  {
+   "es": "Enviar por WhatsApp",
+   "en": "Send on WhatsApp",
+   "fr": "Envoyer par WhatsApp",
+   "pt": "Enviar pelo WhatsApp"
+  },
+  {
+   "es": "Adjunta la foto o el video en el correo o el chat que se abre (horizontal, buena luz, menos de 1 minuto).",
+   "en": "Attach the photo or video in the email or chat that opens (landscape, good light, under 1 minute).",
+   "fr": "Joignez la photo ou la vidéo dans l'e-mail ou la conversation qui s'ouvre (à l'horizontale, bonne lumière, moins d'une minute).",
+   "pt": "Anexe a foto ou o vídeo no e-mail ou no chat que se abre (na horizontal, com boa luz, menos de 1 minuto)."
+  },
+  {
+   "es": "Así se ve un buen testimonio",
+   "en": "What a good testimonial looks like",
+   "fr": "À quoi ressemble un bon témoignage",
+   "pt": "Como é um bom depoimento"
+  },
+  {
+   "es": "Antes:",
+   "en": "Before:",
+   "fr": "Avant :",
+   "pt": "Antes:"
+  },
+  {
+   "es": "cómo estaban tú o tu equipo.",
+   "en": "how you or your team were doing.",
+   "fr": "comment vous ou votre équipe alliez.",
+   "pt": "como você ou sua equipe estavam."
+  },
+  {
+   "es": "Qué pasó:",
+   "en": "What happened:",
+   "fr": "Ce qui s'est passé :",
+   "pt": "O que aconteceu:"
+  },
+  {
+   "es": "una idea, una conversación o una práctica concreta.",
+   "en": "an idea, a conversation or a specific practice.",
+   "fr": "une idée, une conversation ou une pratique concrète.",
+   "pt": "uma ideia, uma conversa ou uma prática concreta."
+  },
+  {
+   "es": "Después:",
+   "en": "After:",
+   "fr": "Après :",
+   "pt": "Depois:"
+  },
+  {
+   "es": "qué cambió, con un dato si lo tienes.",
+   "en": "what changed, with a figure if you have one.",
+   "fr": "ce qui a changé, avec un chiffre si vous en avez un.",
+   "pt": "o que mudou, com um dado se tiver."
+  },
+  {
+   "es": "Escribe como hablas. Tres o cuatro frases bastan.",
+   "en": "Write the way you speak. Three or four sentences are enough.",
+   "fr": "Écrivez comme vous parlez. Trois ou quatre phrases suffisent.",
+   "pt": "Escreva como você fala. Três ou quatro frases bastam."
+  },
+  {
+   "es": "Vista previa",
+   "en": "Preview",
+   "fr": "Aperçu",
+   "pt": "Pré-visualização"
+  },
+  {
+   "es": "Solo publicaré testimonios con tu autorización. ©",
+   "en": "I'll only publish testimonials with your permission. ©",
+   "fr": "Je ne publierai les témoignages qu'avec votre autorisation. ©",
+   "pt": "Só publicarei depoimentos com a sua autorização. ©"
+  },
+  {
+   "es": "Christian A. Colfer Saavedra · Ávila, España",
+   "en": "Christian A. Colfer Saavedra · Ávila, Spain",
+   "fr": "Christian A. Colfer Saavedra · Ávila, Espagne",
+   "pt": "Christian A. Colfer Saavedra · Ávila, Espanha"
+  },
+  {
+   "es": "¿Trabajaste con Christian Colfer, asististe a una conferencia o leíste el libro? Deja tu testimonio.",
+   "en": "Have you worked with Christian Colfer, attended a keynote or read the book? Leave your testimonial.",
+   "fr": "Vous avez travaillé avec Christian Colfer, assisté à une conférence ou lu le livre ? Laissez votre témoignage.",
+   "pt": "Trabalhou com Christian Colfer, assistiu a uma palestra ou leu o livro? Deixe seu depoimento."
+  },
+  {
+   "es": "María López",
+   "en": "Mary Smith",
+   "fr": "Marie Dupont",
+   "pt": "Maria Souza"
+  },
+  {
+   "es": "Jefa de Sala · Hotel…",
+   "en": "Restaurant Manager · Hotel…",
+   "fr": "Maître d'hôtel · Hôtel…",
+   "pt": "Maître · Hotel…"
+  },
+  {
+   "es": "Lima, Perú",
+   "en": "Lima, Peru",
+   "fr": "Lima, Pérou",
+   "pt": "Lima, Peru"
+  },
+  {
+   "es": "Volví a disfrutar mi trabajo",
+   "en": "I enjoy my work again",
+   "fr": "J'ai retrouvé le plaisir de travailler",
+   "pt": "Voltei a gostar do meu trabalho"
+  },
+  {
+   "es": "Cuando empecé a trabajar con Christian…",
+   "en": "When I started working with Christian…",
+   "fr": "Quand j'ai commencé à travailler avec Christian…",
+   "pt": "Quando comecei a trabalhar com Christian…"
+  },
+  {
+   "es": "Bajamos la rotación, nos hablamos mejor…",
+   "en": "Turnover went down, we talk to each other better…",
+   "fr": "Le turnover a baissé, nous communiquons mieux…",
+   "pt": "A rotatividade caiu, nos comunicamos melhor…"
+  },
+  {
+   "es": "Portada del libro Soul, Heart and Life",
+   "en": "Cover of the book Soul, Heart and Life",
+   "fr": "Couverture du livre Soul, Heart and Life",
+   "pt": "Capa do livro Soul, Heart and Life"
+  },
+  {
+   "es": "Clientes que lo notan.",
+   "en": "Customers who feel it.",
+   "fr": "Des clients qui le ressentent.",
+   "pt": "Clientes que percebem."
+  },
+  {
+   "es": "Ayudo a hoteles, restaurantes, cruceros y empresas de servicio a formar equipos que cuidan al cliente porque primero se sienten cuidados. Soy Christian Colfer y llevo más de diez años liderando equipos en hotelería de lujo y cruceros.",
+   "en": "I help hotels, restaurants, cruise lines and service companies build teams that care for customers because they feel cared for first. I’m Christian Colfer, and I’ve spent more than ten years leading teams in luxury hospitality and cruises.",
+   "fr": "J’aide les hôtels, restaurants, croisiéristes et entreprises de service à former des équipes qui prennent soin du client parce qu’elles se sentent d’abord prises en charge. Je suis Christian Colfer et je dirige des équipes depuis plus de dix ans dans l’hôtellerie de luxe et les croisières.",
+   "pt": "Ajudo hotéis, restaurantes, cruzeiros e empresas de serviço a formar equipes que cuidam do cliente porque primeiro se sentem cuidadas. Sou Christian Colfer e há mais de dez anos lidero equipes na hotelaria de luxo e em cruzeiros."
+  },
+  {
+   "es": "Agenda una llamada →",
+   "en": "Book a call →",
+   "fr": "Réservez un appel →",
+   "pt": "Agende uma conversa →"
+  },
+  {
+   "es": "Haz el test gratis",
+   "en": "Take the free test",
+   "fr": "Faites le test gratuit",
+   "pt": "Faça o teste grátis"
+  },
+  {
+   "es": "Trayectoria en",
+   "en": "Career highlights",
+   "fr": "Parcours",
+   "pt": "Trajetória em"
+  },
+  {
+   "es": "01 / Cómo trabajamos",
+   "en": "01 / How we work",
+   "fr": "01 / Notre méthode",
+   "pt": "01 / Como trabalhamos"
+  },
+  {
+   "es": "Tres pasos, sin rodeos",
+   "en": "Three steps, no fuss",
+   "fr": "Trois étapes, sans détour",
+   "pt": "Três passos, sem rodeios"
+  },
+  {
+   "es": "Antes de proponerte nada, escucho a tu equipo. Así lo que hagamos responde a vuestro reto y no a un guion.",
+   "en": "Before I propose anything, I listen to your team. That way, what we do answers your challenge, not a script.",
+   "fr": "Avant de vous proposer quoi que ce soit, j’écoute votre équipe. Ainsi, ce que nous faisons répond à votre défi, et non à un script.",
+   "pt": "Antes de propor qualquer coisa, escuto sua equipe. Assim, o que fizermos responde ao desafio de vocês, e não a um roteiro."
+  },
+  {
+   "es": "Una llamada",
+   "en": "A call",
+   "fr": "Un appel",
+   "pt": "Uma conversa"
+  },
+  {
+   "es": "Me cuentas qué pasa en tu equipo y qué quieres que cambie. Sin compromiso.",
+   "en": "You tell me what’s happening in your team and what you want to change. No strings attached.",
+   "fr": "Vous me racontez ce qui se passe dans votre équipe et ce que vous voulez changer. Sans engagement.",
+   "pt": "Você me conta o que acontece na sua equipe e o que quer mudar. Sem compromisso."
+  },
+  {
+   "es": "Diagnóstico",
+   "en": "Diagnosis",
+   "fr": "Diagnostic",
+   "pt": "Diagnóstico"
+  },
+  {
+   "es": "Hablo con el líder y escucho al equipo. Te propongo un plan a medida, con fechas y precio claros.",
+   "en": "I talk with the leader and listen to the team. Then I propose a tailored plan, with clear dates and pricing.",
+   "fr": "Je parle avec le responsable et j’écoute l’équipe. Je vous propose un plan sur mesure, avec des dates et un prix clairs.",
+   "pt": "Converso com o líder e escuto a equipe. Proponho um plano sob medida, com datas e preço claros."
+  },
+  {
+   "es": "Manos a la obra",
+   "en": "Let’s get to work",
+   "fr": "Au travail",
+   "pt": "Mãos à obra"
+  },
+  {
+   "es": "Conferencia, taller o coaching, con seguimiento a los 30 días para que el cambio se quede.",
+   "en": "A keynote, workshop or coaching, with a 30-day follow-up so the change sticks.",
+   "fr": "Conférence, atelier ou coaching, avec un suivi à 30 jours pour que le changement dure.",
+   "pt": "Palestra, workshop ou coaching, com acompanhamento após 30 dias para que a mudança fique."
+  },
+  {
+   "es": "Agenda tu llamada por WhatsApp",
+   "en": "Book your call on WhatsApp",
+   "fr": "Réservez votre appel sur WhatsApp",
+   "pt": "Agende sua conversa pelo WhatsApp"
+  },
+  {
+   "es": "¿Aún no lo tienes claro? Haz el test →",
+   "en": "Not sure yet? Take the test →",
+   "fr": "Pas encore sûr ? Faites le test →",
+   "pt": "Ainda não tem certeza? Faça o teste →"
+  },
+  {
+   "es": "06 / Test gratuito · 3 minutos",
+   "en": "06 / Free test · 3 minutes",
+   "fr": "06 / Test gratuit · 3 minutes",
+   "pt": "06 / Teste gratuito · 3 minutos"
+  },
+  {
+   "es": "¿Tu equipo sirve con alma?",
+   "en": "Does your team serve with soul?",
+   "fr": "Votre équipe sert-elle avec âme ?",
+   "pt": "Sua equipe serve com alma?"
+  },
+  {
+   "es": "Ocho preguntas para líderes de equipos de servicio. Al terminar ves tu resultado y, si quieres, me lo envías y te respondo personalmente con una recomendación.",
+   "en": "Eight questions for leaders of service teams. When you finish you’ll see your result and, if you like, you can send it to me and I’ll reply personally with a recommendation.",
+   "fr": "Huit questions pour les responsables d’équipes de service. À la fin, vous voyez votre résultat et, si vous le souhaitez, vous me l’envoyez et je vous réponds personnellement avec une recommandation.",
+   "pt": "Oito perguntas para líderes de equipes de serviço. No final você vê seu resultado e, se quiser, me envia e eu respondo pessoalmente com uma recomendação."
+  },
+  {
+   "es": "09 / En el escenario",
+   "en": "09 / On stage",
+   "fr": "09 / Sur scène",
+   "pt": "09 / No palco"
+  },
+  {
+   "es": "Conferencias, entrevistas y medios",
+   "en": "Keynotes, interviews and media",
+   "fr": "Conférences, interviews et médias",
+   "pt": "Palestras, entrevistas e mídia"
+  },
+  {
+   "es": "Así suena y se ve una sesión conmigo. Si organizas un evento, pídeme el kit de prensa con biografía y fotos.",
+   "en": "This is what a session with me looks and sounds like. If you’re organizing an event, ask me for the press kit with bio and photos.",
+   "fr": "Voici à quoi ressemble une intervention avec moi. Si vous organisez un événement, demandez-moi le dossier de presse avec biographie et photos.",
+   "pt": "É assim que uma sessão comigo soa e se parece. Se você organiza um evento, peça o kit de imprensa com biografia e fotos."
+  },
+  {
+   "es": "Pedir kit de prensa",
+   "en": "Request press kit",
+   "fr": "Demander le dossier de presse",
+   "pt": "Pedir kit de imprensa"
+  },
+  {
+   "es": "Vídeo: fragmento de una conferencia",
+   "en": "Video: keynote excerpt",
+   "fr": "Vidéo : extrait d’une conférence",
+   "pt": "Vídeo: trecho de uma palestra"
+  },
+  {
+   "es": "Fotos en el escenario",
+   "en": "Photos on stage",
+   "fr": "Photos sur scène",
+   "pt": "Fotos no palco"
+  },
+  {
+   "es": "Entrevistas y podcasts",
+   "en": "Interviews and podcasts",
+   "fr": "Interviews et podcasts",
+   "pt": "Entrevistas e podcasts"
+  },
+  {
+   "es": "Redes",
+   "en": "Social",
+   "fr": "Réseaux",
+   "pt": "Redes"
+  },
+  {
+   "es": "Deja tu testimonio",
+   "en": "Leave a testimonial",
+   "fr": "Laissez un témoignage",
+   "pt": "Deixe seu depoimento"
+  },
+  {
+   "es": "Hola Christian, vengo de tu web y me gustaría agendar una llamada para hablar de mi equipo.",
+   "en": "Hi Christian, I found you through your website and I’d like to book a call to talk about my team.",
+   "fr": "Bonjour Christian, je viens de votre site et j’aimerais réserver un appel pour parler de mon équipe.",
+   "pt": "Olá, Christian! Vim pelo seu site e gostaria de agendar uma conversa sobre minha equipe."
+  },
+  {
+   "es": "Kit de prensa de Christian Colfer",
+   "en": "Christian Colfer press kit",
+   "fr": "Dossier de presse de Christian Colfer",
+   "pt": "Kit de imprensa de Christian Colfer"
+  },
+  {
+   "es": "Hola Christian:&#10;&#10;Me gustaría recibir tu kit de prensa (biografía y fotos).&#10;Medio o evento:&#10;Fecha:&#10;&#10;Gracias.",
+   "en": "Hi Christian,&#10;&#10;I’d like to receive your press kit (bio and photos).&#10;Media outlet or event:&#10;Date:&#10;&#10;Thank you.",
+   "fr": "Bonjour Christian,&#10;&#10;J’aimerais recevoir votre dossier de presse (biographie et photos).&#10;Média ou événement :&#10;Date :&#10;&#10;Merci.",
+   "pt": "Olá, Christian!&#10;&#10;Gostaria de receber seu kit de imprensa (biografia e fotos).&#10;Veículo ou evento:&#10;Data:&#10;&#10;Obrigado."
+  }
+ ]
+}

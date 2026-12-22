@@ -25,5 +25,24 @@ window.SITE_CONFIG = {
 
   // Enlaces del libro en Amazon.
   libroAmazonEsUrl: 'https://amzn.eu/d/04kxYvPh',            // España
-  libroAmazonUsUrl: 'https://www.amazon.com/dp/B0HWVYCPC4'   // Perú y Estados Unidos
+  libroAmazonUsUrl: 'https://www.amazon.com/dp/B0HWVYCPC4',  // Perú y Estados Unidos
+
+  // Edición en inglés: «Soul, Heart and Life».
+  libroEnAmazonEsUrl: 'https://www.amazon.es/dp/B0HWZ6RXK3',  // España
+  libroEnAmazonUsUrl: 'https://www.amazon.com/dp/B0HWZ6RXK3', // Estados Unidos y resto del mundo
+
+  // Redes sociales. Pega el enlace de cada perfil; las vacías no se muestran.
+  redes: {
+    linkedin: 'https://www.linkedin.com/in/christian-colfer-003137bb/',
+    instagram: 'https://www.instagram.com/christian_colfer/',
+    youtube: '',     // PENDIENTE
+    tiktok: '',      // PENDIENTE
+    threads: 'https://www.threads.com/@christian_colfer',
+    facebook: 'https://www.facebook.com/share/198RsJwVXr/'
+  },
+
+  // PENDIENTE: testimonios reales. Cuando haya al menos uno, aparecen junto a los botones
+  // de Conferencias, Coaching y Contacto, y en la sección de testimonios.
+  // Formato: { texto: '...', nombre: 'Nombre Apellido', cargo: 'Cargo, empresa' }
+  testimonios: []
 };

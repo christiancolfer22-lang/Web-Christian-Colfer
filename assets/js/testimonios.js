@@ -1,6 +1,7 @@
-/* Formulario de testimonios: arma el texto y lo abre en el correo o WhatsApp. No guarda nada. */
+/* Formulario de testimonios: arma el texto y lo abre en el correo o WhatsApp. No guarda nada. Textos en assets/js/i18n/<idioma>.js. */
 (function () {
-  var REL = ['Trabajé en su equipo', 'Fui su alumno', 'Asistí a una conferencia', 'Leí el libro', 'Otro'];
+  var U = window.I18N.testimonios;
+  var REL = U.rel;
   var rel = '';
   var $ = function (id) { return document.getElementById(id); };
   var val = function (id) { return ($(id).value || '').trim(); };
@@ -14,26 +15,27 @@
 
   function update() {
     var photo = $('photo').checked, consent = $('consent').checked;
-    $('photoText').textContent = photo ? ', y la foto o el video que adjunto,' : '';
+    var L = U.body;
+    $('photoText').textContent = photo ? U.photoText : '';
     $('photoHelp').hidden = !photo;
     var need = [];
-    if (!val('nombre')) need.push('tu nombre');
-    if (!val('testimonio')) need.push('el testimonio');
-    if (!consent) need.push('marcar la autorización');
+    if (!val('nombre')) need.push(U.needName);
+    if (!val('testimonio')) need.push(U.needText);
+    if (!consent) need.push(U.needConsent);
     var ok = need.length === 0;
-    $('missing').textContent = ok ? '' : 'Para enviar falta: ' + need.join(', ') + '.';
-    var body = 'Nombre: ' + val('nombre') + '\nCargo y empresa: ' + val('cargo') + '\nCiudad y país: ' + val('ciudad') + '\nRelación: ' + rel +
-      '\nFrase: ' + val('frase') + '\n\nTestimonio:\n' + val('testimonio') + '\n\nQué cambió:\n' + val('cambio') +
-      (val('extra') ? '\n\nAlgo más:\n' + val('extra') : '') +
-      '\n\nAutorizo la publicación con mi nombre y cargo' + (photo ? ' y foto o video (adjunto)' : '') + '.';
+    $('missing').textContent = ok ? '' : U.missing + need.join(', ') + '.';
+    var body = L.name + ': ' + val('nombre') + '\n' + L.role + ': ' + val('cargo') + '\n' + L.city + ': ' + val('ciudad') + '\n' + L.rel + ': ' + rel +
+      '\n' + L.phrase + ': ' + val('frase') + '\n\n' + L.text + ':\n' + val('testimonio') + '\n\n' + L.change + ':\n' + val('cambio') +
+      (val('extra') ? '\n\n' + L.extra + ':\n' + val('extra') : '') +
+      '\n\n' + (photo ? L.consentPhoto : L.consent);
     ['sendMail', 'sendWa'].forEach(function (id) { $(id).setAttribute('aria-disabled', ok ? 'false' : 'true'); });
-    $('sendMail').href = ok ? SITE.mail('Testimonio — ' + val('nombre'), body) : '#';
-    $('sendWa').href = ok ? SITE.wa('Hola Christian, te dejo mi testimonio.\n\n' + body) : '#';
-    $('pvFrase').textContent = val('frase') || 'Tu frase aparecerá aquí';
-    $('pvTexto').textContent = val('testimonio') || 'Y aquí tu testimonio, tal como lo escribas.';
-    $('pvNombre').textContent = val('nombre') || 'Tu nombre';
-    $('pvCargo').textContent = val('cargo') || 'Cargo y empresa';
-    $('pvRel').textContent = rel || 'Relación';
+    $('sendMail').href = ok ? SITE.mail(U.subject + val('nombre'), body) : '#';
+    $('sendWa').href = ok ? SITE.wa(U.waIntro + '\n\n' + body) : '#';
+    $('pvFrase').textContent = val('frase') || U.pv.phrase;
+    $('pvTexto').textContent = val('testimonio') || U.pv.text;
+    $('pvNombre').textContent = val('nombre') || U.pv.name;
+    $('pvCargo').textContent = val('cargo') || U.pv.role;
+    $('pvRel').textContent = rel || U.pv.rel;
   }
 
   document.addEventListener('DOMContentLoaded', function () {

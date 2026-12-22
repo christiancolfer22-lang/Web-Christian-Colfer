@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leave a testimonial — Christian Colfer</title>
+<meta name="description" content="Have you worked with Christian Colfer, attended a keynote or read the book? Leave your testimonial.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://christiancolfer.com/en/testimonios.html">
+<link rel="alternate" hreflang="es" href="https://christiancolfer.com/testimonios.html">
+<link rel="alternate" hreflang="en" href="https://christiancolfer.com/en/testimonios.html">
+<link rel="alternate" hreflang="fr" href="https://christiancolfer.com/fr/testimonios.html">
+<link rel="alternate" hreflang="pt" href="https://christiancolfer.com/pt/testimonios.html">
+<link rel="alternate" hreflang="x-default" href="https://christiancolfer.com/testimonios.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/i18n/en.js"></script>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/testimonios.js" defer></script>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+<div class="wrap" style="max-width:1100px">
+<a href="index.html" class="brand"><span class="brand-mark">CC</span>Christian Colfer</a>
+<a href="index.html" style="color:var(--tinta);font-weight:700;padding:10px 0">← Back to the website</a>
+</div>
+</nav>
+
+<header class="page-head">
+<div class="wrap stack g14" style="max-width:1100px">
+<p class="eyebrow">Testimonials</p>
+<h1>Worked with me? Tell it in your own words</h1>
+<p class="lead" style="max-width:720px">Your experience helps other teams decide. It takes about five minutes. When you send it, your email or WhatsApp opens with the text ready: nothing is stored on this page.</p>
+</div>
+</header>
+
+<section style="padding:8px 24px 88px">
+<div class="wrap row" style="max-width:1100px;gap:28px;align-items:flex-start">
+<form id="form" class="box" style="flex:999 1 520px;min-width:0;padding:32px;gap:18px" novalidate>
+<div class="row g16">
+<div class="field" style="flex:1 1 240px"><label for="nombre">Full name</label><input class="input" id="nombre" type="text" placeholder="Mary Smith" autocomplete="name"></div>
+<div class="field" style="flex:1 1 240px"><label for="cargo">Role and company</label><input class="input" id="cargo" type="text" placeholder="Restaurant Manager · Hotel…"></div>
+<div class="field" style="flex:1 1 240px"><label for="ciudad">City and country</label><input class="input" id="ciudad" type="text" placeholder="Lima, Peru"></div>
+<div class="field" style="flex:1 1 240px"><label for="frase">Your one-line quote</label><input class="input" id="frase" type="text" placeholder="I enjoy my work again"></div>
+</div>
+<fieldset style="border:none;padding:0;margin:0" class="stack g8">
+<legend style="font-weight:700;padding:0;margin-bottom:8px">How do you know me?</legend>
+<div class="row g8" id="rel"></div>
+</fieldset>
+<div class="field"><label for="testimonio">Your testimonial</label><p class="muted" style="font-size:14px">Before, what happened, and after.</p><textarea class="input" id="testimonio" rows="6" placeholder="When I started working with Christian…"></textarea></div>
+<div class="field"><label for="cambio">What changed in you or your team?</label><p class="muted" style="font-size:14px">A concrete result, if you have one.</p><textarea class="input" id="cambio" rows="3" placeholder="Turnover went down, we talk to each other better…"></textarea></div>
+<div class="field"><label for="extra">Anything else you'd like to share? (optional)</label><p class="muted" style="font-size:14px">An anecdote, a phrase that stayed with you…</p><textarea class="input" id="extra" rows="2"></textarea></div>
+<label style="display:flex;gap:12px;align-items:flex-start;background:var(--ambar-suave);border-radius:14px;padding:16px;cursor:pointer">
+<input type="checkbox" id="consent" style="width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--azul)">
+<span>I authorize Christian Colfer to publish this testimonial with my name and role<span id="photoText"></span> on his website, social media and keynote materials. I can ask him to remove it at any time by writing to <span data-email-plain>christian.colfer22@gmail.com</span>.</span>
+</label>
+<label style="display:flex;gap:12px;align-items:center;cursor:pointer">
+<input type="checkbox" id="photo" style="width:22px;height:22px;flex:none;accent-color:var(--azul)">
+<span>I'll attach a photo or a short video</span>
+</label>
+<p id="missing" role="status" style="font-size:15px;color:#9A3412;font-weight:700"></p>
+<div class="row g12">
+<a class="btn btn-primary" id="sendMail" href="#">Send by email</a>
+<a class="btn btn-wa" id="sendWa" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+</div>
+<p id="photoHelp" class="small muted" hidden>Attach the photo or video in the email or chat that opens (landscape, good light, under 1 minute).</p>
+</form>
+
+<aside class="stack" style="flex:1 1 320px;min-width:0;gap:20px">
+<div class="box" style="background:var(--azul-suave);gap:12px">
+<h2 style="font-size:26px;color:var(--azul)">What a good testimonial looks like</h2>
+<ul style="padding-left:20px" class="stack g8">
+<li><strong>Before:</strong> how you or your team were doing.</li>
+<li><strong>What happened:</strong> an idea, a conversation or a specific practice.</li>
+<li><strong>After:</strong> what changed, with a figure if you have one.</li>
+<li>Write the way you speak. Three or four sentences are enough.</li>
+</ul>
+</div>
+<div class="box" style="gap:12px;border-top:6px solid var(--oro)">
+<p class="label" style="color:var(--ambar)">Preview</p>
+<p style="font-family:var(--display);font-style:italic;font-size:22px;line-height:1.35">«<span id="pvFrase"></span>»</p>
+<p class="muted" id="pvTexto" style="white-space:pre-line"></p>
+<p style="font-weight:700" id="pvNombre"></p>
+<p class="small muted"><span id="pvCargo"></span> · <span id="pvRel"></span></p>
+</div>
+</aside>
+</div>
+</section>
+
+<footer class="footer">
+<div class="wrap" style="max-width:1100px">
+<p>I'll only publish testimonials with your permission. © <span id="year">2026</span> Christian A. Colfer Saavedra · Ávila, Spain</p>
+</div>
+</footer>
+</body>
+</html>
