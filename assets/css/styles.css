@@ -304,3 +304,8 @@ textarea.input { line-height: 1.5; resize: vertical; }
 .brands div { align-items: center; }
 .brand-logo { height: 30px; width: auto; filter: grayscale(1); opacity: .55; }
 .brand-logo-tall { height: 50px; }
+
+.photo-cover { display: block; object-fit: cover; height: auto; }
+.media-photo { margin: 0; border-radius: 16px; overflow: hidden; position: relative; background: var(--gris-panel); }
+.media-photo img { display: block; width: 100%; height: 100%; min-height: 200px; object-fit: cover; }
+.media-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px; font-size: 14px; font-weight: 600; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.55)); }
