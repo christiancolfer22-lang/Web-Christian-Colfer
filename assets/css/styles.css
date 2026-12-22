@@ -51,8 +51,6 @@ button { cursor: pointer; }
 .mt-auto { margin-top: auto; }
 .grid-bg {
   background-color: var(--blanco);
-  background-image: linear-gradient(#EEF1F6 1px, transparent 1px), linear-gradient(90deg, #EEF1F6 1px, transparent 1px);
-  background-size: 40px 40px;
 }
 .tag { font-family: var(--mono); font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
 .tag.azul { color: var(--azul); }
@@ -215,6 +213,10 @@ a.card:hover { border-color: var(--azul-borde); box-shadow: 0 10px 30px rgba(17,
 .book-cover { width: 100%; max-width: 260px; aspect-ratio: 1186 / 1850; object-fit: cover; border-radius: 4px; box-shadow: 0 24px 48px rgba(17, 24, 39, 0.22); }
 .mini { border: 1px solid var(--borde); border-radius: 12px; padding: 12px 14px; }
 .mini p:last-child { font-size: 15px; color: var(--gris); }
+.panel.book-en { flex-direction: row; flex-wrap: wrap; gap: 16px; align-items: center; }
+.book-en-body { flex: 1 1 240px; }
+.book-en-cover { flex: none; width: 84px; height: auto; border-radius: 4px; box-shadow: 0 6px 16px rgba(17, 24, 39, 0.18); }
+.book-en-body { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .panel { background: var(--fondo); border: 1px solid var(--borde); border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; }
 
 /* Sobre mí */
