@@ -1,6 +1,6 @@
 # Web personal · Christian Colfer
 
-Sitio estático en español (HTML, CSS y JavaScript, sin dependencias ni compilación) basado en el diseño «Christian Colfer — Conferencista y coach».
+Sitio estático (HTML, CSS y JavaScript, sin dependencias) basado en el diseño «Christian Colfer — Conferencista y coach». Publicado en https://christiancolfer.com en cuatro idiomas: español (raíz), inglés (`en/`), francés (`fr/`) y portugués de Brasil (`pt/`).
 
 ## Páginas
 
@@ -11,15 +11,30 @@ Sitio estático en español (HTML, CSS y JavaScript, sin dependencias ni compila
 | `libro.html` | El método capítulo por capítulo, autodiagnóstico y cinco pasos cuando la vida duele |
 | `testimonios.html` | Formulario que arma el testimonio y lo abre en el correo o WhatsApp |
 
-Todas las páginas tienen un botón flotante de WhatsApp.
+Todas las páginas tienen un botón flotante de WhatsApp y un selector de idioma (ES · EN · FR · PT) que lleva a la misma página en el otro idioma.
 
 ## Cambiar datos de contacto y enlaces
 
-Todo está en **`assets/js/config.js`**: número de WhatsApp, correo, enlace de la newsletter, enlace de pago del libro y enlaces de Amazon (España, y Perú y EE. UU.). Cambias un valor y se actualiza en todas las páginas.
+Todo está en **`assets/js/config.js`**: número de WhatsApp, correo, enlace de la newsletter, enlace de pago del libro y enlaces de Amazon del libro en español (España, y Perú y EE. UU.) y de la edición en inglés *Soul, Heart and Life*. Cambias un valor y se actualiza en todas las páginas.
 
 - `libroPagoUrl`: si lo dejas vacío, «Pedir ejemplar firmado» abre WhatsApp con un mensaje listo. Si pegas un enlace de pago (Stripe Payment Link, PayPal, Hotmart, Gumroad…), el botón lleva directamente al pago.
 
 Lo que falta por completar está marcado en el HTML con comentarios `PENDIENTE` (video de conferencia, foto dando una conferencia, próximos artículos y testimonios reales).
+
+## Idiomas
+
+El **español es el original**. Las carpetas `en/`, `fr/` y `pt/` se generan a partir de él; no se editan a mano.
+
+- Textos de las páginas HTML: `tools/i18n/pages.json` (cada texto en español con su traducción).
+- Textos del curso, el libro interactivo, los testimonios y los mensajes de WhatsApp y correo: `assets/js/i18n/es.js`, `en.js`, `fr.js` y `pt.js` (misma estructura en los cuatro).
+
+Después de cambiar un texto en español:
+
+```bash
+python3 tools/i18n/build.py --check   # lista los textos que aún no tienen traducción
+# añade la traducción en tools/i18n/pages.json
+python3 tools/i18n/build.py           # regenera en/, fr/ y pt/
+```
 
 ## Ver en local
 

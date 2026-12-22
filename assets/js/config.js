@@ -25,5 +25,9 @@ window.SITE_CONFIG = {
 
   // Enlaces del libro en Amazon.
   libroAmazonEsUrl: 'https://amzn.eu/d/04kxYvPh',            // España
-  libroAmazonUsUrl: 'https://www.amazon.com/dp/B0HWVYCPC4'   // Perú y Estados Unidos
+  libroAmazonUsUrl: 'https://www.amazon.com/dp/B0HWVYCPC4',  // Perú y Estados Unidos
+
+  // Edición en inglés: «Soul, Heart and Life».
+  libroEnAmazonEsUrl: 'https://www.amazon.es/dp/B0HWZ6RXK3',  // España
+  libroEnAmazonUsUrl: 'https://www.amazon.com/dp/B0HWZ6RXK3'  // Estados Unidos y resto del mundo
 };
