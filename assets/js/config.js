@@ -34,7 +34,7 @@ window.SITE_CONFIG = {
   // Redes sociales. Pega el enlace de cada perfil; las vacías no se muestran.
   redes: {
     linkedin: 'https://www.linkedin.com/in/christian-colfer-003137bb/',
-    instagram: '',   // PENDIENTE
+    instagram: 'https://www.instagram.com/christian_colfer/',
     youtube: '',     // PENDIENTE
     tiktok: '',      // PENDIENTE
     facebook: ''     // PENDIENTE
