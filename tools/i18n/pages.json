@@ -22,7 +22,8 @@
   "website",
   "es_ES",
   "noindex",
-  "60 + 15 min"
+  "60 + 15 min",
+  "D’gracia"
  ],
  "strings": [
   {
@@ -338,10 +339,10 @@
    "pt": "Servir com alma"
   },
   {
-   "es": "Lo que aprendí de mesero a gerente en hoteles y cruceros de lujo: el huésped siente lo que el equipo vive por dentro.",
-   "en": "What I learned, from waiter to manager, in luxury hotels and cruises: guests feel what the team lives on the inside.",
-   "fr": "Ce que j'ai appris, de serveur à directeur, dans l'hôtellerie de luxe et les croisières : le client ressent ce que l'équipe vit de l'intérieur.",
-   "pt": "O que aprendi, de garçom a gerente, em hotéis e cruzeiros de luxo: o hóspede sente o que a equipe vive por dentro."
+   "es": "Lo que aprendí de mesero a líder de equipos en hoteles y cruceros de lujo: el huésped siente lo que el equipo vive por dentro.",
+   "en": "What I learned, from waiter to team leader, in luxury hotels and cruises: guests feel what the team lives on the inside.",
+   "fr": "Ce que j'ai appris, de serveur à leader d'équipe, dans l'hôtellerie de luxe et les croisières : le client ressent ce que l'équipe vit de l'intérieur.",
+   "pt": "O que aprendi, de garçom a líder de equipes, em hotéis e cruzeiros de luxo: o hóspede sente o que a equipe vive por dentro."
   },
   {
    "es": "Pasar de atender a servir",
@@ -926,10 +927,10 @@
    "pt": "Liderança"
   },
   {
-   "es": "Hilton, Aqua Expeditions y la fundación de HACEDORES en pandemia",
-   "en": "Hilton, Aqua Expeditions and founding HACEDORES during the pandemic",
-   "fr": "Hilton, Aqua Expeditions et la création de HACEDORES pendant la pandémie",
-   "pt": "Hilton, Aqua Expeditions e a fundação da HACEDORES na pandemia"
+   "es": "Hilton, Aqua Expeditions, D’gracia y HACEDORES en pandemia",
+   "en": "Hilton, Aqua Expeditions, D’gracia and HACEDORES during the pandemic",
+   "fr": "Hilton, Aqua Expeditions, D’gracia et HACEDORES pendant la pandémie",
+   "pt": "Hilton, Aqua Expeditions, D’gracia e HACEDORES na pandemia"
   },
   {
    "es": "Hoy",
@@ -1854,6 +1855,48 @@
    "en": "Hi Christian,&#10;&#10;I’d like to receive your press kit (bio and photos).&#10;Media outlet or event:&#10;Date:&#10;&#10;Thank you.",
    "fr": "Bonjour Christian,&#10;&#10;J’aimerais recevoir votre dossier de presse (biographie et photos).&#10;Média ou événement :&#10;Date :&#10;&#10;Merci.",
    "pt": "Olá, Christian!&#10;&#10;Gostaria de receber seu kit de imprensa (biografia e fotos).&#10;Veículo ou evento:&#10;Data:&#10;&#10;Obrigado."
+  },
+  {
+   "es": "Hola, soy Christian. Llevo más de diez años liderando equipos en hoteles y cruceros, y aprendí algo sencillo: un equipo que se siente cuidado, cuida al cliente. Comparto lo que he vivido con hoteles, restaurantes, cruceros y empresas de servicio.",
+   "en": "Hi, I’m Christian. I’ve spent more than ten years leading teams in hotels and cruises, and I learned something simple: a team that feels cared for takes care of the customer. I share what I’ve lived with hotels, restaurants, cruise lines and service companies.",
+   "fr": "Bonjour, je suis Christian. Je dirige des équipes depuis plus de dix ans dans l’hôtellerie et les croisières, et j’ai appris une chose simple : une équipe qui se sent prise en charge prend soin du client. Je partage ce que j’ai vécu avec des hôtels, des restaurants, des croisiéristes et des entreprises de service.",
+   "pt": "Olá, sou o Christian. Há mais de dez anos lidero equipes em hotéis e cruzeiros, e aprendi algo simples: uma equipe que se sente cuidada cuida do cliente. Compartilho o que vivi com hotéis, restaurantes, cruzeiros e empresas de serviço."
+  },
+  {
+   "es": "Hola, soy Christian",
+   "en": "Hi, I’m Christian",
+   "fr": "Bonjour, je suis Christian",
+   "pt": "Olá, sou o Christian"
+  },
+  {
+   "es": "Soy peruano, con raíces afroperuanas, y empecé poniendo mesas. Fui mesero en eventos antes de liderar equipos, y ahí aprendí lo más importante de este oficio: la gente no recuerda el plato, recuerda cómo la hiciste sentir.",
+   "en": "I’m Peruvian, with Afro-Peruvian roots, and I started out setting tables. I was an events waiter before I led teams, and that’s where I learned the most important thing in this trade: people don’t remember the dish, they remember how you made them feel.",
+   "fr": "Je suis péruvien, avec des racines afro-péruviennes, et j’ai commencé en dressant des tables. J’ai été serveur en événementiel avant de diriger des équipes, et c’est là que j’ai appris l’essentiel de ce métier : les gens ne se souviennent pas du plat, ils se souviennent de ce que vous leur avez fait ressentir.",
+   "pt": "Sou peruano, com raízes afro-peruanas, e comecei arrumando mesas. Fui garçom de eventos antes de liderar equipes, e foi aí que aprendi o mais importante deste ofício: as pessoas não lembram do prato, lembram de como você as fez sentir."
+  },
+  {
+   "es": "Después vinieron Hilton y los cruceros de lujo con Aqua Expeditions. En plena pandemia (sí, en plena pandemia) abrí mi restaurante, D’gracia, y a los pocos meses fundé HACEDORES con unos amigos. Me equivoqué mucho y aprendí más.",
+   "en": "Then came Hilton and luxury cruises with Aqua Expeditions. In the middle of the pandemic (yes, in the middle of the pandemic) I opened my restaurant, D’gracia, and a few months later I founded HACEDORES with some friends. I made plenty of mistakes and learned even more.",
+   "fr": "Puis sont venus Hilton et les croisières de luxe avec Aqua Expeditions. En pleine pandémie (oui, en pleine pandémie), j’ai ouvert mon restaurant, D’gracia, et quelques mois plus tard j’ai fondé HACEDORES avec des amis. Je me suis souvent trompé et j’ai appris encore plus.",
+   "pt": "Depois vieram a Hilton e os cruzeiros de luxo com a Aqua Expeditions. Em plena pandemia (sim, em plena pandemia) abri meu restaurante, o D’gracia, e poucos meses depois fundei a HACEDORES com alguns amigos. Errei muito e aprendi ainda mais."
+  },
+  {
+   "es": "No creo que yo pueda cambiar a nadie. Soy un simple mensajero de buenas noticias: comparto lo que he vivido, dejo la semilla y confío en Quien da el crecimiento.",
+   "en": "I don’t believe I can change anyone. I’m simply a messenger of good news: I share what I’ve lived, I plant the seed and I trust the One who gives the growth.",
+   "fr": "Je ne crois pas pouvoir changer qui que ce soit. Je suis un simple messager de bonnes nouvelles : je partage ce que j’ai vécu, je sème la graine et je fais confiance à Celui qui donne la croissance.",
+   "pt": "Não acredito que eu possa mudar ninguém. Sou um simples mensageiro de boas notícias: compartilho o que vivi, deixo a semente e confio em Quem dá o crescimento."
+  },
+  {
+   "es": "«Los líderes tocan el corazón antes de pedir una mano.»",
+   "en": "“Leaders touch a heart before they ask for a hand.”",
+   "fr": "« Les leaders touchent le cœur avant de demander une main. »",
+   "pt": "“Os líderes tocam o coração antes de pedir uma mão.”"
+  },
+  {
+   "es": "John C. Maxwell, «Las 21 leyes irrefutables del liderazgo»",
+   "en": "John C. Maxwell, The 21 Irrefutable Laws of Leadership",
+   "fr": "John C. Maxwell, Les 21 lois irréfutables du leadership",
+   "pt": "John C. Maxwell, As 21 irrefutáveis leis da liderança"
   }
  ]
 }
