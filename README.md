@@ -49,3 +49,9 @@ python3 -m http.server 8000
 2. En «Build and deployment», elige **Source: Deploy from a branch**, rama **main** y carpeta **/ (root)**. Guarda.
 3. En un par de minutos la web estará en `https://christiancolfer22-lang.github.io/Web-Christian-Colfer/`.
 4. Opcional: en la misma pantalla, «Custom domain» permite usar un dominio propio (p. ej. `christiancolfer.com`).
+
+## Redes, testimonios y test
+
+- **Redes sociales**: en `assets/js/config.js` → `redes`. Pega el enlace de cada perfil; los iconos salen en Contacto y en el pie de página. Las redes vacías no se muestran.
+- **Testimonios**: en `assets/js/config.js` → `testimonios`. Con al menos uno, aparecen junto a los botones de Cómo trabajamos, Conferencias, Coaching y Contacto, y en la sección de testimonios (oculta mientras no haya ninguno).
+- **Test «¿Tu equipo sirve con alma?»**: preguntas y resultados en `assets/js/i18n/<idioma>.js` → `test`. El visitante puede enviarte su resultado por correo o WhatsApp.

@@ -155,3 +155,53 @@ window.I18N = {
     pv: { phrase: 'Votre phrase apparaîtra ici', text: 'Et ici votre témoignage, tel que vous l’écrirez.', name: 'Votre nom', role: 'Poste et entreprise', rel: 'Relation' }
   }
 };
+
+// Test de la portada «¿Tu equipo sirve con alma?» (assets/js/test-equipo.js).
+window.I18N.test = {
+  "items": [
+    "Mon équipe sait pourquoi son travail compte, au-delà des tâches.",
+    "Les gens s’entraident entre services sans qu’on le leur demande.",
+    "Quand quelque chose se passe mal avec un client, l’équipe le résout sans chercher de coupable.",
+    "Les personnes se sentent écoutées par leur responsable direct.",
+    "Nous célébrons les réussites, même petites.",
+    "Les nouveaux apprennent vite parce que quelqu’un les accompagne.",
+    "Les clients citent des membres de l’équipe par leur prénom dans leurs avis.",
+    "Les gens restent : le turnover ne nous inquiète pas."
+  ],
+  "scale": [
+    "Oui",
+    "Parfois",
+    "Non"
+  ],
+  "levels": [
+    {
+      "min": 13,
+      "color": "#0F766E",
+      "title": "Votre équipe sert déjà avec âme",
+      "text": "Vous avez une base solide. Le défi maintenant : qu’elle ne dépende pas de quelques personnes et qu’elle tienne face à la pression ou aux changements."
+    },
+    {
+      "min": 7,
+      "color": "#B45309",
+      "title": "L’âme est là, mais elle ne se voit pas toujours",
+      "text": "L’équipe a de la bonne volonté, mais l’ambiance dépend du jour et de qui est aux commandes. Quelques habitudes partagées font toute la différence."
+    },
+    {
+      "min": 0,
+      "color": "#C2410C",
+      "title": "Votre équipe doit se retrouver",
+      "text": "Vos clients le remarquent sans doute déjà. Ce n’est la faute de personne : c’est le signe qu’il faut d’abord prendre soin de l’équipe pour qu’elle prenne soin du client."
+    }
+  ],
+  "ui": {
+    "progress": "{done} sur {total} répondues",
+    "score": "Votre résultat : {score} sur {max}",
+    "focus": "Par où commencer :",
+    "next": "Envoyez-moi votre résultat et je vous réponds personnellement avec une recommandation pour votre équipe.",
+    "mailBtn": "Recevoir ma recommandation par e-mail",
+    "waBtn": "En parler sur WhatsApp",
+    "mailSubject": "Test « Votre équipe sert-elle avec âme ? » : {score}/{max}",
+    "mailBody": "Bonjour Christian,\n\nJ’ai fait le test de votre site. Résultat : {score}/{max} ({level}).\n\n{lines}\n\nMon nom :\nEntreprise et poste :\nTaille de l’équipe :\n\nQue me recommandez-vous ?",
+    "waMsg": "Bonjour Christian, j’ai fait le test « Votre équipe sert-elle avec âme ? » : {score}/{max} ({level}). On en parle ?"
+  }
+};

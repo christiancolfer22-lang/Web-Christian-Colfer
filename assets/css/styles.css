@@ -264,3 +264,35 @@ textarea.input { line-height: 1.5; resize: vertical; }
 .btn[aria-disabled="true"] { background: var(--gris-panel); color: var(--gris-claro); pointer-events: none; border-color: transparent; }
 .page-head { padding: 48px 24px 24px; }
 .page-head h1 { font-size: clamp(36px, 5vw, 64px); line-height: 1.05; }
+
+/* ---- Cómo trabajamos ---- */
+.card.how { gap: 10px; }
+.card.how h3 { font-size: 22px; }
+
+/* ---- Testimonio junto a un botón (se muestra solo si hay testimonios en config.js) ---- */
+.proof { border-left: 4px solid var(--ambar); background: var(--fondo); border-radius: 0 12px 12px 0; padding: 14px 18px; max-width: 760px; }
+.proof[hidden] { display: none; }
+.proof-text { font-size: 17px; font-style: italic; }
+.proof-who { font-size: 14px; color: var(--gris); font-weight: 600; margin-top: 6px; }
+
+/* ---- Test «¿Tu equipo sirve con alma?» ---- */
+.tt { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; }
+.tt-item { background: var(--blanco); border: 1px solid var(--borde); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+.tt-q { display: flex; gap: 12px; font-weight: 600; line-height: 1.4; }
+.tt-n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--azul-suave); color: var(--azul); font-family: var(--mono); font-size: 13px; display: inline-flex; align-items: center; justify-content: center; }
+.tt-opts { display: flex; flex-wrap: wrap; gap: 8px; padding-left: 38px; }
+.tt-opt { min-height: 40px; padding: 8px 16px; border-radius: 999px; border: 1.5px solid var(--borde-fuerte); background: var(--blanco); color: var(--tinta); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.tt-opt:hover { border-color: var(--azul); }
+.tt-opt[aria-pressed="true"] { background: var(--azul); border-color: var(--azul); color: var(--blanco); }
+.tt-result { padding: 28px; gap: 12px; max-width: 860px; box-shadow: 0 8px 30px rgba(17, 24, 39, .08); }
+.tt-result[hidden] { display: none; }
+
+/* ---- En el escenario ---- */
+.media-slot { min-height: 200px; }
+
+/* ---- Redes sociales ---- */
+.social { display: flex; flex-wrap: wrap; gap: 8px; }
+.social[hidden] { display: none; }
+.social a { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--borde); display: inline-flex; align-items: center; justify-content: center; color: var(--tinta); background: var(--blanco); }
+.social a:hover { border-color: var(--azul); color: var(--azul); }
+@media (max-width: 480px) { .tt-opts { padding-left: 0; } }

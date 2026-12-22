@@ -155,3 +155,53 @@ window.I18N = {
     pv: { phrase: 'Your quote will appear here', text: 'And your testimonial here, just as you write it.', name: 'Your name', role: 'Role and company', rel: 'Relationship' }
   }
 };
+
+// Test de la portada «¿Tu equipo sirve con alma?» (assets/js/test-equipo.js).
+window.I18N.test = {
+  "items": [
+    "My team knows why their work matters, beyond the tasks.",
+    "People help each other across departments without being asked.",
+    "When something goes wrong with a guest, the team fixes it without looking for someone to blame.",
+    "People feel listened to by their direct manager.",
+    "We celebrate wins, even small ones.",
+    "New people learn fast because someone walks alongside them.",
+    "Guests mention team members by name in their reviews.",
+    "People stay: turnover is not a worry for us."
+  ],
+  "scale": [
+    "Yes",
+    "Sometimes",
+    "No"
+  ],
+  "levels": [
+    {
+      "min": 13,
+      "color": "#0F766E",
+      "title": "Your team already serves with soul",
+      "text": "You have a solid foundation. The challenge now is making sure it doesn't depend on a few people and holds up under pressure or change."
+    },
+    {
+      "min": 7,
+      "color": "#B45309",
+      "title": "The soul is there, but it doesn't always show",
+      "text": "The team means well, but the atmosphere depends on the day and on who is in charge. A few shared habits make all the difference."
+    },
+    {
+      "min": 0,
+      "color": "#C2410C",
+      "title": "Your team needs to find itself again",
+      "text": "Your customers are probably noticing already. It's nobody's fault: it's the sign that you need to care for the team first, so the team can care for the customer."
+    }
+  ],
+  "ui": {
+    "progress": "{done} of {total} answered",
+    "score": "Your score: {score} out of {max}",
+    "focus": "Where to start:",
+    "next": "Send me your result and I'll reply personally with a recommendation for your team.",
+    "mailBtn": "Get my recommendation by email",
+    "waBtn": "Talk it over on WhatsApp",
+    "mailSubject": "“Does your team serve with soul?” test: {score}/{max}",
+    "mailBody": "Hi Christian,\n\nI took the test on your website. Score: {score}/{max} ({level}).\n\n{lines}\n\nMy name:\nCompany and role:\nTeam size:\n\nWhat would you recommend?",
+    "waMsg": "Hi Christian, I took the “Does your team serve with soul?” test: {score}/{max} ({level}). Can we talk about it?"
+  }
+};

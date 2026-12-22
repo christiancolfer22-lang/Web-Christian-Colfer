@@ -103,8 +103,49 @@
     });
   }
 
+  // Redes sociales: iconos en los elementos [data-social]. Solo salen las redes con enlace en config.js.
+  var SOCIAL = {
+    linkedin: ['LinkedIn', '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>'],
+    instagram: ['Instagram', '<rect width="20" height="20" x="2" y="2" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>'],
+    youtube: ['YouTube', '<path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 50 50 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 50 50 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/>'],
+    tiktok: ['TikTok', '<path d="M9 12a4 4 0 1 0 4 4V2h3a5 5 0 0 0 5 5"/>'],
+    facebook: ['Facebook', '<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>']
+  };
+  function socialLinks() {
+    var R = C.redes || {};
+    var html = Object.keys(SOCIAL).filter(function (k) { return R[k]; }).map(function (k) {
+      return '<a href="' + R[k] + '" target="_blank" rel="noopener" aria-label="' + SOCIAL[k][0] + '" title="' + SOCIAL[k][0] + '">' +
+        '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + SOCIAL[k][1] + '</svg></a>';
+    }).join('');
+    document.querySelectorAll('[data-social]').forEach(function (el) {
+      el.innerHTML = html;
+      el.hidden = !html;
+    });
+  }
+
+  // Testimonios reales (config.js). Sin testimonios, sus huecos quedan ocultos.
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function testimonials() {
+    var list = (C.testimonios || []).filter(function (t) { return t && t.texto; });
+    document.querySelectorAll('[data-proof]').forEach(function (el) {
+      if (!list.length) { el.hidden = true; return; }
+      var t = list[(parseInt(el.getAttribute('data-proof'), 10) || 0) % list.length];
+      el.innerHTML = '<p class="proof-text">“' + esc(t.texto) + '”</p><p class="proof-who">' + esc(t.nombre) + (t.cargo ? ' · ' + esc(t.cargo) : '') + '</p>';
+      el.hidden = false;
+    });
+    document.querySelectorAll('[data-testimonios]').forEach(function (box) {
+      var section = box.closest('section');
+      if (!list.length) { if (section) section.hidden = true; return; }
+      box.innerHTML = list.map(function (t) {
+        return '<div class="card soft" style="padding:24px"><p class="quote-mark">“</p><p style="font-size:18px">' + esc(t.texto) + '</p><p class="small muted" style="font-weight:600">' + esc(t.nombre) + (t.cargo ? ' · ' + esc(t.cargo) : '') + '</p></div>';
+      }).join('');
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     apply(document);
+    socialLinks();
+    testimonials();
     langSwitch();
     floatingWhatsApp();
     mobileNav();

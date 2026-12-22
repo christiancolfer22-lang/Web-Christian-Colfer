@@ -155,3 +155,53 @@ window.I18N = {
     pv: { phrase: 'Tu frase aparecerá aquí', text: 'Y aquí tu testimonio, tal como lo escribas.', name: 'Tu nombre', role: 'Cargo y empresa', rel: 'Relación' }
   }
 };
+
+// Test de la portada «¿Tu equipo sirve con alma?» (assets/js/test-equipo.js).
+window.I18N.test = {
+  "items": [
+    "Mi equipo sabe para qué hace su trabajo, más allá de las tareas.",
+    "La gente se ayuda entre áreas sin que nadie lo pida.",
+    "Cuando algo sale mal con un cliente, el equipo lo resuelve sin buscar culpables.",
+    "Las personas se sienten escuchadas por su jefe directo.",
+    "Celebramos los logros, aunque sean pequeños.",
+    "Quien llega nuevo aprende rápido porque alguien lo acompaña.",
+    "Los clientes nombran a personas del equipo en sus reseñas.",
+    "La gente se queda: la rotación no nos preocupa."
+  ],
+  "scale": [
+    "Sí",
+    "A veces",
+    "No"
+  ],
+  "levels": [
+    {
+      "min": 13,
+      "color": "#0F766E",
+      "title": "Tu equipo ya sirve con alma",
+      "text": "Tenéis una base sólida. El reto ahora es que no dependa de unas pocas personas y que se mantenga cuando llegan la presión o los cambios."
+    },
+    {
+      "min": 7,
+      "color": "#B45309",
+      "title": "Hay alma, pero no siempre se nota",
+      "text": "El equipo tiene buena voluntad, pero el clima depende del día y de quién esté al mando. Unos pocos hábitos compartidos marcan la diferencia."
+    },
+    {
+      "min": 0,
+      "color": "#C2410C",
+      "title": "El equipo necesita volver a encontrarse",
+      "text": "Es probable que el cliente ya lo esté notando. No es culpa de nadie: es la señal de que toca cuidar primero al equipo para que el equipo cuide al cliente."
+    }
+  ],
+  "ui": {
+    "progress": "{done} de {total} respondidas",
+    "score": "Tu resultado: {score} de {max}",
+    "focus": "Por dónde empezar:",
+    "next": "Envíame tu resultado y te respondo personalmente con una recomendación para tu equipo.",
+    "mailBtn": "Recibir mi recomendación por correo",
+    "waBtn": "Comentarlo por WhatsApp",
+    "mailSubject": "Test «¿Tu equipo sirve con alma?»: {score}/{max}",
+    "mailBody": "Hola Christian:\n\nHice el test de tu web. Resultado: {score}/{max} ({level}).\n\n{lines}\n\nMi nombre:\nEmpresa y cargo:\nTamaño del equipo:\n\n¿Qué me recomiendas?",
+    "waMsg": "Hola Christian, hice el test «¿Tu equipo sirve con alma?»: {score}/{max} ({level}). ¿Lo comentamos?"
+  }
+};
