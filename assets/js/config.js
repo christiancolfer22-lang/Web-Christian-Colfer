@@ -37,7 +37,8 @@ window.SITE_CONFIG = {
     instagram: 'https://www.instagram.com/christian_colfer/',
     youtube: '',     // PENDIENTE
     tiktok: '',      // PENDIENTE
-    facebook: ''     // PENDIENTE
+    threads: 'https://www.threads.com/@christian_colfer',
+    facebook: ''     // PENDIENTE: pega aquí el enlace de tu perfil de Facebook
   },
 
   // PENDIENTE: testimonios reales. Cuando haya al menos uno, aparecen junto a los botones
