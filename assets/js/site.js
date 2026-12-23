@@ -157,7 +157,8 @@
   // Muestra u oculta elementos según haya o no un valor en config.js.
   function conditional() {
     document.querySelectorAll('[data-show-if]').forEach(function (el) { el.hidden = !C[el.getAttribute('data-show-if')]; });
-    document.querySelectorAll('[data-hide-if]').forEach(function (el) { el.hidden = !!C[el.getAttribute('data-hide-if')]; });
+    // data-hide-if admite varias claves separadas por espacios: se oculta si alguna tiene valor.
+    document.querySelectorAll('[data-hide-if]').forEach(function (el) { el.hidden = el.getAttribute('data-hide-if').split(' ').some(function (k) { return !!C[k]; }); });
   }
 
   // Formulario de contacto: envío directo si hay formularioUrl; si no, prepara el mensaje para WhatsApp o correo.

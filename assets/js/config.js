@@ -36,6 +36,12 @@ window.SITE_CONFIG = {
   // Con dirección: aparece «Enviar solicitud» y el mensaje te llega sin abrir otra aplicación.
   formularioUrl: '',
 
+  // PENDIENTE: formulario del capítulo gratis en Brevo (https://xxxx.sibforms.com/serve/...), página audiolibro.html.
+  // Vacío: el botón abre la página de Muse. Con dirección: el correo se guarda en Brevo y el audio
+  // se abre en la misma página (hace falta subir también assets/audio/antes-de-empezar.mp3).
+  capituloUrl: '',
+  capituloCampoNombre: 'NOMBRE',  // nombre del campo en Brevo: NOMBRE o FIRSTNAME, según el idioma de la cuenta
+
   // PENDIENTE: token de Cloudflare Web Analytics (visitas, sin cookies). Vacío: no se mide nada.
   analiticaToken: '',
 

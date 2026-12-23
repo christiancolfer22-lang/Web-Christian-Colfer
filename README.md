@@ -9,6 +9,7 @@ Sitio estático (HTML, CSS y JavaScript, sin dependencias) basado en el diseño 
 | `index.html` | Portada: conferencias, coaching y talleres, curso gratis, el libro, sobre mí, newsletter de LinkedIn, testimonios y contacto |
 | `curso.html` | Curso gratuito de 6 lecciones, reto de 30 días y «Mi compromiso» (el avance se guarda en el navegador) |
 | `libro.html` | El método capítulo por capítulo, autodiagnóstico y cinco pasos cuando la vida duele |
+| `audiolibro.html` | Página del audiolibro (`/audiolibro`): capítulo gratis, pistas y compra en Payhip |
 | `legal.html` | Aviso legal y privacidad. El NIF y el domicilio se escriben en `config.js` → `legal`; vacíos no se muestran |
 | `conferencia-*.html` | Una página por conferencia, con su formulario |
 | `testimonios.html` | Formulario que arma el testimonio y lo abre en el correo o WhatsApp |
@@ -28,6 +29,7 @@ Lo que falta por completar está marcado en el HTML con comentarios `PENDIENTE` 
 En `assets/js/config.js`; mientras estén vacíos, la web funciona sin ellos:
 
 - `formularioUrl`: dirección del servicio de formularios (p. ej. Formspree). Vacío, el formulario abre WhatsApp o el correo con el mensaje listo.
+- `capituloUrl`: formulario de Brevo que guarda los correos del capítulo gratis (`audiolibro.html`). Vacío, el botón abre la página de Muse. Al activarlo, sube también `assets/audio/antes-de-empezar.mp3`; nunca otras pistas del audiolibro, que son de pago.
 - `analiticaToken`: token de Cloudflare Web Analytics.
 - `videoConferencia`: enlace de YouTube del video de conferencia.
 

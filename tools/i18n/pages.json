@@ -23,7 +23,20 @@
   "es_ES",
   "noindex",
   "60 + 15 min",
-  "D’gracia"
+  "D’gracia",
+  "Portada",
+  "Dedicatoria",
+  "Introducción. Con alma, corazón y vida",
+  "Capítulo 1. El Alma: encontrar tu para qué",
+  "Capítulo 2. El Corazón: volver a sentir",
+  "Capítulo 3. La Vida: actuar hoy",
+  "Capítulo 4. Los tres juntos: cuando la vida duele",
+  "Capítulo 5. Las manos que nos sostienen",
+  "Agradecimientos",
+  "Sobre el autor",
+  "Créditos",
+  "Primero las personas",
+  "Antes&nbsp;de empezar"
  ],
  "strings": [
   {
@@ -2437,6 +2450,222 @@
    "en": "Buy the audiobook · €9.99",
    "fr": "Acheter le livre audio · 9,99 €",
    "pt": "Comprar o audiolivro · 9,99 €"
+  },
+  {
+   "es": "Audiolibro «Alma, corazón y vida» — Christian Colfer",
+   "en": "“Alma, corazón y vida” audiobook — Christian Colfer",
+   "fr": "Livre audio « Alma, corazón y vida » — Christian Colfer",
+   "pt": "Audiolivro «Alma, corazón y vida» — Christian Colfer"
+  },
+  {
+   "es": "Escucha gratis «Antes de empezar» (3 min 26 s) y llévate el audiolibro completo de «Alma, corazón y vida»: 12 pistas, 2 h 38 min, por 9,99 €.",
+   "en": "Listen free to “Antes de empezar” (3 min 26 s) and get the full “Alma, corazón y vida” audiobook: 12 tracks, 2 h 38 min, €9.99. Audio in Spanish.",
+   "fr": "Écoutez gratuitement « Antes de empezar » (3 min 26 s) et offrez-vous le livre audio complet « Alma, corazón y vida » : 12 pistes, 2 h 38 min, 9,99 €. Audio en espagnol.",
+   "pt": "Ouça grátis «Antes de empezar» (3 min 26 s) e leve o audiolivro completo «Alma, corazón y vida»: 12 faixas, 2 h 38 min, por 9,99 €. Áudio em espanhol."
+  },
+  {
+   "es": "Si tu vida terminara hoy, ¿podrías decir que la viviste con todo?",
+   "en": "If your life ended today, could you say you gave it everything?",
+   "fr": "Si votre vie s’arrêtait aujourd’hui, pourriez-vous dire que vous l’avez vécue à fond ?",
+   "pt": "Se a sua vida terminasse hoje, você poderia dizer que a viveu com tudo?"
+  },
+  {
+   "es": "Escuchar gratis",
+   "en": "Listen free",
+   "fr": "Écouter gratuitement",
+   "pt": "Ouvir grátis"
+  },
+  {
+   "es": "El audiolibro",
+   "en": "The audiobook",
+   "fr": "Le livre audio",
+   "pt": "O audiolivro"
+  },
+  {
+   "es": "Christian A. Colfer Saavedra · Audiolibro",
+   "en": "Christian A. Colfer Saavedra · Audiobook",
+   "fr": "Christian A. Colfer Saavedra · Livre audio",
+   "pt": "Christian A. Colfer Saavedra · Audiolivro"
+  },
+  {
+   "es": "Con esa pregunta empieza mi libro. Te regalo «Antes de empezar», el capítulo que lo abre: 3 min 26 s para parar un momento y escucharte.",
+   "en": "My book begins with that question. “Antes de empezar” (Before you begin), its opening chapter, is my gift to you: 3 min 26 s to pause and listen to yourself. The audio is in Spanish.",
+   "fr": "Mon livre commence par cette question. Je vous offre « Antes de empezar » (Avant de commencer), le chapitre qui l’ouvre : 3 min 26 s pour faire une pause et vous écouter. L’audio est en espagnol.",
+   "pt": "Meu livro começa com essa pergunta. Dou de presente a você «Antes de empezar» (Antes de começar), o capítulo de abertura: 3 min 26 s para parar um momento e se escutar. O áudio está em espanhol."
+  },
+  {
+   "es": "Escúchalo gratis ahora",
+   "en": "Listen free now",
+   "fr": "Écoutez-le gratuitement maintenant",
+   "pt": "Ouça grátis agora"
+  },
+  {
+   "es": "Déjame tu correo y el audio se abre aquí mismo.",
+   "en": "Leave me your email and the audio opens right here.",
+   "fr": "Laissez-moi votre e-mail et l’audio s’ouvre ici même.",
+   "pt": "Deixe seu e-mail e o áudio abre aqui mesmo."
+  },
+  {
+   "es": "Nombre (opcional)",
+   "en": "Name (optional)",
+   "fr": "Prénom (facultatif)",
+   "pt": "Nome (opcional)"
+  },
+  {
+   "es": "Quiero recibir en mi correo «Primero las personas», la newsletter semanal de Christian. Puedo darme de baja cuando quiera.",
+   "en": "I want to receive “Primero las personas” (People first), Christian’s weekly newsletter in Spanish, by email. I can unsubscribe whenever I want.",
+   "fr": "Je souhaite recevoir par e-mail « Primero las personas » (Les personnes d’abord), la newsletter hebdomadaire de Christian, en espagnol. Je peux me désinscrire quand je veux.",
+   "pt": "Quero receber por e-mail «Primero las personas» (Primeiro as pessoas), a newsletter semanal do Christian, em espanhol. Posso cancelar quando quiser."
+  },
+  {
+   "es": "Escribe un correo válido, por favor.",
+   "en": "Please enter a valid email.",
+   "fr": "Indiquez un e-mail valide, s’il vous plaît.",
+   "pt": "Escreva um e-mail válido, por favor."
+  },
+  {
+   "es": "Marca la casilla de la newsletter para abrir el audio.",
+   "en": "Tick the newsletter box to open the audio.",
+   "fr": "Cochez la case de la newsletter pour ouvrir l’audio.",
+   "pt": "Marque a caixa da newsletter para abrir o áudio."
+  },
+  {
+   "es": "No se pudo guardar tu correo. Inténtalo otra vez en un momento.",
+   "en": "Your email could not be saved. Please try again in a moment.",
+   "fr": "Votre e-mail n’a pas pu être enregistré. Réessayez dans un instant.",
+   "pt": "Não foi possível salvar seu e-mail. Tente de novo em um momento."
+  },
+  {
+   "es": "Quiero escucharlo gratis",
+   "en": "I want to listen for free",
+   "fr": "Je veux l’écouter gratuitement",
+   "pt": "Quero ouvir grátis"
+  },
+  {
+   "es": "¡Gracias! Ya puedes escucharlo.",
+   "en": "Thank you! You can listen now.",
+   "fr": "Merci ! Vous pouvez l’écouter maintenant.",
+   "pt": "Obrigado! Você já pode ouvir."
+  },
+  {
+   "es": "«Antes de empezar»",
+   "en": "“Antes de empezar”",
+   "fr": "« Antes de empezar »",
+   "pt": "«Antes de empezar»"
+  },
+  {
+   "es": "Se abre en una página aparte: dejas tu correo y lo escuchas al momento.",
+   "en": "It opens on a separate page: leave your email and listen right away.",
+   "fr": "Il s’ouvre sur une page à part : laissez votre e-mail et écoutez-le aussitôt.",
+   "pt": "Abre em uma página à parte: você deixa seu e-mail e ouve na hora."
+  },
+  {
+   "es": "¿Lo quieres entero?",
+   "en": "Want all of it?",
+   "fr": "Vous le voulez en entier ?",
+   "pt": "Quer ele inteiro?"
+  },
+  {
+   "es": "Comprar el audiolibro completo",
+   "en": "Buy the full audiobook",
+   "fr": "Acheter le livre audio complet",
+   "pt": "Comprar o audiolivro completo"
+  },
+  {
+   "es": "Tres palabras que lo cambian todo",
+   "en": "Three words that change everything",
+   "fr": "Trois mots qui changent tout",
+   "pt": "Três palavras que mudam tudo"
+  },
+  {
+   "es": "Saber para qué haces lo que haces, y para quién.",
+   "en": "Knowing what you do it for, and for whom.",
+   "fr": "Savoir pourquoi vous faites ce que vous faites, et pour qui.",
+   "pt": "Saber para que você faz o que faz, e para quem."
+  },
+  {
+   "es": "Pasión",
+   "en": "Passion",
+   "fr": "La passion",
+   "pt": "Paixão"
+  },
+  {
+   "es": "El cariño que pones en lo que haces y en las personas.",
+   "en": "The care you put into what you do and into people.",
+   "fr": "L’affection que vous mettez dans ce que vous faites et envers les gens.",
+   "pt": "O carinho que você coloca no que faz e nas pessoas."
+  },
+  {
+   "es": "Acción hoy",
+   "en": "Action today",
+   "fr": "L’action, aujourd’hui",
+   "pt": "Ação hoje"
+  },
+  {
+   "es": "Dar el primer paso ahora, aunque sea pequeño.",
+   "en": "Taking the first step now, even a small one.",
+   "fr": "Faire le premier pas maintenant, même petit.",
+   "pt": "Dar o primeiro passo agora, mesmo que pequeno."
+  },
+  {
+   "es": "El audiolibro completo, directo de mí para ti",
+   "en": "The full audiobook, straight from me to you",
+   "fr": "Le livre audio complet, directement de moi à vous",
+   "pt": "O audiolivro completo, direto de mim para você"
+  },
+  {
+   "es": "12 pistas en MP3, 2 h 38 min en total.",
+   "en": "12 MP3 tracks, 2 h 38 min in total. The audio is in Spanish.",
+   "fr": "12 pistes MP3, 2 h 38 min au total. L’audio est en espagnol.",
+   "pt": "12 faixas em MP3, 2 h 38 min no total. O áudio está em espanhol."
+  },
+  {
+   "es": "Comprar ahora · 9,99 €",
+   "en": "Buy now · €9.99",
+   "fr": "Acheter maintenant · 9,99 €",
+   "pt": "Comprar agora · 9,99 €"
+  },
+  {
+   "es": "IVA incluido. Descarga inmediata. En tu extracto verás el cargo como PAYHIP*CHRISTIAN.",
+   "en": "VAT included. Instant download. The charge will appear on your statement as PAYHIP*CHRISTIAN.",
+   "fr": "TVA incluse. Téléchargement immédiat. Le débit apparaîtra sur votre relevé sous le nom PAYHIP*CHRISTIAN.",
+   "pt": "IVA incluído. Download imediato. Na sua fatura, a cobrança aparecerá como PAYHIP*CHRISTIAN."
+  },
+  {
+   "es": "Newsletter semanal en español",
+   "en": "Weekly newsletter in Spanish",
+   "fr": "Newsletter hebdomadaire en espagnol",
+   "pt": "Newsletter semanal em espanhol"
+  },
+  {
+   "es": "Cada semana te escribo sobre lo que aprendo liderando equipos y cuidando a las personas, en el trabajo y fuera de él.",
+   "en": "Every week I write to you, in Spanish, about what I learn leading teams and caring for people, at work and beyond.",
+   "fr": "Chaque semaine, je vous écris, en espagnol, sur ce que j’apprends en dirigeant des équipes et en prenant soin des gens, au travail et en dehors.",
+   "pt": "Toda semana escrevo a você, em espanhol, sobre o que aprendo liderando equipes e cuidando das pessoas, no trabalho e fora dele."
+  },
+  {
+   "es": "Quiero recibirla",
+   "en": "I want to receive it",
+   "fr": "Je veux la recevoir",
+   "pt": "Quero receber"
+  },
+  {
+   "es": "Empecé poniendo mesas y llevo más de 10 años liderando equipos en hoteles y cruceros. Este libro reúne lo que he vivido y aprendido. Dejo la semilla, por si a ti también te sirve.",
+   "en": "I started out setting tables, and I’ve spent more than 10 years leading teams in hotels and cruises. This book gathers what I’ve lived and learned. I leave the seed, in case it helps you too.",
+   "fr": "J’ai commencé en dressant des tables et je dirige des équipes depuis plus de 10 ans dans l’hôtellerie et les croisières. Ce livre réunit ce que j’ai vécu et appris. Je laisse la graine, au cas où elle vous serait utile aussi.",
+   "pt": "Comecei pondo mesas e há mais de 10 anos lidero equipes em hotéis e cruzeiros. Este livro reúne o que vivi e aprendi. Deixo a semente, caso também sirva para você."
+  },
+  {
+   "es": "Mi web",
+   "en": "My website",
+   "fr": "Mon site",
+   "pt": "Meu site"
+  },
+  {
+   "es": "Si dejas tu correo para escuchar el capítulo gratis, soy el responsable de esos datos: tu correo, tu nombre si lo escribes y tu consentimiento. Los uso para enviarte la newsletter semanal «Primero las personas», porque tú lo aceptas, y los guardo hasta que te des de baja con el enlace de cada correo o escribiéndome. La lista la gestiona Brevo por encargo mío. También recibo lo que decides enviarme por correo, teléfono o WhatsApp.",
+   "en": "If you leave your email to listen to the free chapter, I am responsible for that data: your email, your name if you write it, and your consent. I use it to send you the weekly newsletter “Primero las personas”, because you agree to it, and I keep it until you unsubscribe through the link in each email or by writing to me. The list is managed by Brevo on my behalf. I also receive what you choose to send me by email, phone or WhatsApp.",
+   "fr": "Si vous laissez votre e-mail pour écouter le chapitre gratuit, je suis responsable de ces données : votre e-mail, votre prénom si vous l’indiquez et votre consentement. Je les utilise pour vous envoyer la newsletter hebdomadaire « Primero las personas », parce que vous l’acceptez, et je les conserve jusqu’à votre désinscription, par le lien de chaque e-mail ou en m’écrivant. La liste est gérée par Brevo pour mon compte. Je reçois aussi ce que vous choisissez de m’envoyer par e-mail, téléphone ou WhatsApp.",
+   "pt": "Se você deixar seu e-mail para ouvir o capítulo grátis, sou o responsável por esses dados: seu e-mail, seu nome se você o escrever e seu consentimento. Uso-os para enviar a newsletter semanal «Primero las personas», porque você aceita, e os guardo até você cancelar pelo link de cada e-mail ou me escrevendo. A lista é gerenciada pela Brevo em meu nome. Também recebo o que você decide me enviar por e-mail, telefone ou WhatsApp."
   }
  ]
 }

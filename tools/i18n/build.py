@@ -19,9 +19,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PAGES = ['index.html', 'curso.html', 'libro.html', 'testimonios.html', 'legal.html',
+PAGES = ['index.html', 'curso.html', 'libro.html', 'audiolibro.html', 'testimonios.html', 'legal.html',
          'conferencia-alma-corazon-y-vida.html', 'conferencia-servir-con-alma.html', 'conferencia-cuando-la-vida-duele.html']
 NOINDEX = ['testimonios.html', 'legal.html']
+URL_PATHS = {'index.html': '', 'audiolibro.html': 'audiolibro'}  # direcciones públicas sin .html
 LANGS = {'en': 'en_US', 'fr': 'fr_FR', 'pt': 'pt_BR'}
 SITE = 'https://christiancolfer.com/'
 ATTRS = ('alt', 'content', 'aria-label', 'placeholder', 'title', 'data-quote', 'data-subject', 'data-body', 'data-wa')
@@ -89,7 +90,7 @@ def localize(src, lang, page):
     src = src.replace('content="es_ES"', 'content="' + LANGS[lang] + '"')
     src = src.replace('assets/js/i18n/es.js', 'assets/js/i18n/' + lang + '.js')
     src = re.sub(r'(href|src|content)="assets/', r'\1="../assets/', src)
-    path = '' if page == 'index.html' else page
+    path = URL_PATHS.get(page, page)
     if path:
         src = src.replace('"url": "' + SITE + path + '"', '"url": "' + SITE + lang + '/' + path + '"')
     src = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="' + SITE + lang + '/' + path + '">', src)
@@ -103,7 +104,7 @@ def sitemap():
     for page in PAGES:
         if page in NOINDEX:
             continue
-        path = '' if page == 'index.html' else page
+        path = URL_PATHS.get(page, page)
         urls = {'es': SITE + path}
         urls.update((l, SITE + l + '/' + path) for l in LANGS)
         alts = ''.join('<xhtml:link rel="alternate" hreflang="' + l + '" href="' + u + '"/>' for l, u in urls.items())
