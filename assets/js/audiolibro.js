@@ -40,9 +40,8 @@
       var data = new FormData();
       data.append('EMAIL', el.correo.value.trim());
       if (el.nombre.value.trim()) data.append(C.capituloCampoNombre || 'NOMBRE', el.nombre.value.trim());
-      data.append('OPT_IN', '1');
       data.append('email_address_check', el.trampa.value);
-      data.append('locale', (document.documentElement.lang || 'es').slice(0, 2));
+      data.append('locale', 'es');
 
       var btn = form.querySelector('[type="submit"]');
       btn.disabled = true;
@@ -50,6 +49,7 @@
         .then(function (r) { return r.json(); })
         .then(function (r) {
           // El audio solo se abre cuando Brevo confirma que ha guardado el correo.
+          if (r && r.errors && r.errors.EMAIL) { el.correo.setAttribute('aria-invalid', 'true'); show('correo'); el.correo.focus(); return; }
           if (!r || r.success !== true) throw new Error('rechazado');
           remember();
           unlock(true);
