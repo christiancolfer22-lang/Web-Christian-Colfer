@@ -29,7 +29,7 @@ Lo que falta por completar está marcado en el HTML con comentarios `PENDIENTE` 
 En `assets/js/config.js`; mientras estén vacíos, la web funciona sin ellos:
 
 - `formularioUrl`: dirección del servicio de formularios (p. ej. Formspree). Vacío, el formulario abre WhatsApp o el correo con el mensaje listo.
-- `capituloUrl`: formulario de Brevo que guarda los correos del capítulo gratis (`audiolibro.html`). Vacío, el botón abre la página de Muse. Al activarlo, sube también `assets/audio/antes-de-empezar.mp3`; nunca otras pistas del audiolibro, que son de pago.
+- `capituloUrl`: formulario de Brevo que guarda los correos del capítulo gratis (`audiolibro.html`). Vacío, el botón abre la página de Muse. El audio es `assets/audio/antes-de-empezar.mp3`; nunca subas otras pistas del audiolibro, que son de pago.
 - `analiticaToken`: token de Cloudflare Web Analytics.
 - `videoConferencia`: enlace de YouTube del video de conferencia.
 
