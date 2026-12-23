@@ -25,7 +25,13 @@
     });
     root.querySelectorAll('[data-quote]').forEach(function (a) {
       var what = a.getAttribute('data-quote');
-      a.href = mail(T.quoteSubject + what, quoteBody(what));
+      // Si la página tiene formulario, lleva a él con el tema ya elegido; si no, abre el correo.
+      if (!document.querySelector('[data-lead-form]')) { a.href = mail(T.quoteSubject + what, quoteBody(what)); return; }
+      a.href = '#contacto';
+      a.addEventListener('click', function () {
+        var sel = document.getElementById('lf-interes');
+        Array.prototype.forEach.call(sel.options, function (o) { if (o.value === what) sel.value = what; });
+      });
     });
     root.querySelectorAll('[data-newsletter]').forEach(function (a) { a.href = C.newsletterUrl; });
     root.querySelectorAll('[data-comprar]').forEach(function (a) {
@@ -37,6 +43,11 @@
     root.querySelectorAll('[data-amazon="en-es"]').forEach(function (a) { a.href = C.libroEnAmazonEsUrl; });
     root.querySelectorAll('[data-amazon="en-us"]').forEach(function (a) { a.href = C.libroEnAmazonUsUrl; });
     root.querySelectorAll('[data-email-text]').forEach(function (a) { a.textContent = C.email; a.href = 'mailto:' + C.email; });
+    root.querySelectorAll('[data-legal]').forEach(function (el) {
+      var v = (C.legal || {})[el.getAttribute('data-legal')];
+      el.hidden = !v;
+      if (v) el.querySelector('span').textContent = v;
+    });
     root.querySelectorAll('[data-tel]').forEach(function (a) { a.textContent = C.telefonoVisible; a.href = 'tel:+' + C.whatsapp; });
     root.querySelectorAll('a[href^="https://wa.me"], a[href^="https://www.linkedin"], a[href^="https://www.amazon"], a[href^="https://amzn"]').forEach(function (a) {
       a.target = '_blank'; a.rel = 'noopener';
@@ -143,7 +154,78 @@
     });
   }
 
+  // Muestra u oculta elementos según haya o no un valor en config.js.
+  function conditional() {
+    document.querySelectorAll('[data-show-if]').forEach(function (el) { el.hidden = !C[el.getAttribute('data-show-if')]; });
+    document.querySelectorAll('[data-hide-if]').forEach(function (el) { el.hidden = !!C[el.getAttribute('data-hide-if')]; });
+  }
+
+  // Formulario de contacto: envío directo si hay formularioUrl; si no, prepara el mensaje para WhatsApp o correo.
+  function leadForms() {
+    document.querySelectorAll('[data-lead-form]').forEach(function (form) {
+      var el = form.elements;
+      function show(name) {
+        form.querySelectorAll('[data-msg]').forEach(function (m) { m.hidden = m.getAttribute('data-msg') !== name; });
+      }
+      function valid() {
+        var bad = [el.nombre, el.contacto].filter(function (i) {
+          var empty = !i.value.trim();
+          i.setAttribute('aria-invalid', empty ? 'true' : 'false');
+          return empty;
+        });
+        show(bad.length ? 'falta' : '');
+        if (bad.length) bad[0].focus();
+        return !bad.length;
+      }
+      function text() {
+        return ['nombre', 'contacto', 'interes', 'mensaje'].filter(function (n) { return el[n].value.trim(); }).map(function (n) {
+          return form.querySelector('label[for="' + el[n].id + '"]').textContent + ': ' + el[n].value.trim();
+        }).join('\n');
+      }
+      form.querySelectorAll('[data-send]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          if (!valid()) return;
+          if (b.getAttribute('data-send') === 'wa') window.open(wa(text()), '_blank', 'noopener');
+          else location.href = mail(T.quoteSubject + el.interes.value, text());
+        });
+      });
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!C.formularioUrl || !valid()) return;
+        var btn = form.querySelector('[type="submit"]');
+        btn.disabled = true;
+        fetch(C.formularioUrl, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); show('ok'); })
+          .catch(function () { show('error'); })
+          .then(function () { btn.disabled = false; });
+      });
+    });
+  }
+
+  // Video de conferencia (config.js → videoConferencia).
+  function talkVideo() {
+    var m = /(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/.exec(C.videoConferencia || '');
+    document.querySelectorAll('[data-video]').forEach(function (box) {
+      box.hidden = !m;
+      if (m) box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + m[1] + '" title="Christian Colfer" loading="lazy" allowfullscreen></iframe>';
+    });
+  }
+
+  // Medición de visitas sin cookies (config.js → analiticaToken).
+  function analytics() {
+    if (!C.analiticaToken) return;
+    var s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', JSON.stringify({ token: C.analiticaToken }));
+    document.head.appendChild(s);
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    conditional();
+    leadForms();
+    talkVideo();
+    analytics();
     apply(document);
     socialLinks();
     testimonials();

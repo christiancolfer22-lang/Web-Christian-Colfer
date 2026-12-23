@@ -19,7 +19,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PAGES = ['index.html', 'curso.html', 'libro.html', 'testimonios.html']
+PAGES = ['index.html', 'curso.html', 'libro.html', 'testimonios.html', 'legal.html',
+         'conferencia-alma-corazon-y-vida.html', 'conferencia-servir-con-alma.html', 'conferencia-cuando-la-vida-duele.html']
+NOINDEX = ['testimonios.html', 'legal.html']
 LANGS = {'en': 'en_US', 'fr': 'fr_FR', 'pt': 'pt_BR'}
 SITE = 'https://christiancolfer.com/'
 ATTRS = ('alt', 'content', 'aria-label', 'placeholder', 'title', 'data-quote', 'data-subject', 'data-body', 'data-wa')
@@ -28,6 +30,7 @@ TEXT_RE = re.compile(r'>([^<>]+)<')
 ATTR_RE = re.compile(r'\b(' + '|'.join(ATTRS) + r')="([^"]*)"')
 SKIP_BLOCK_RE = re.compile(r'<(script|style|svg)\b.*?</\1>', re.S)
 NOT_TEXT = ('assets/', '../assets/', 'http', 'width=')
+LD_RE = re.compile(r'("(?:name|description)": ")([^"]*)(")')
 HAS_WORD = re.compile(r'[A-Za-zÁÉÍÓÚÑáéíóúñ]{2,}')
 
 
@@ -74,6 +77,10 @@ def translate(src, lang, table, keep, missing):
         seg = TEXT_RE.sub(lambda m: '>' + tr(m.group(1)) + '<', seg)
         seg = ATTR_RE.sub(lambda m: m.group(1) + '="' + (m.group(2) if m.group(2).startswith(NOT_TEXT) else tr(m.group(2))) + '"', seg)
         parts[i] = seg
+    # Datos para Google (JSON-LD): traduce nombre y descripción cuando hay traducción.
+    for i in range(1, len(parts), 2):
+        if 'application/ld+json' in parts[i]:
+            parts[i] = LD_RE.sub(lambda m: m.group(1) + table.get(m.group(2), {}).get(lang, m.group(2)) + m.group(3), parts[i])
     return ''.join(parts)
 
 
@@ -83,8 +90,25 @@ def localize(src, lang, page):
     src = src.replace('assets/js/i18n/es.js', 'assets/js/i18n/' + lang + '.js')
     src = re.sub(r'(href|src|content)="assets/', r'\1="../assets/', src)
     path = '' if page == 'index.html' else page
+    if path:
+        src = src.replace('"url": "' + SITE + path + '"', '"url": "' + SITE + lang + '/' + path + '"')
     src = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="' + SITE + lang + '/' + path + '">', src)
     return src
+
+
+def sitemap():
+    """Escribe sitemap.xml con las páginas que Google debe mostrar, en los cuatro idiomas."""
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for page in PAGES:
+        if page in NOINDEX:
+            continue
+        path = '' if page == 'index.html' else page
+        urls = {'es': SITE + path}
+        urls.update((l, SITE + l + '/' + path) for l in LANGS)
+        alts = ''.join('<xhtml:link rel="alternate" hreflang="' + l + '" href="' + u + '"/>' for l, u in urls.items())
+        out += ['<url><loc>' + u + '</loc>' + alts + '</url>' for u in urls.values()]
+    (ROOT / 'sitemap.xml').write_text('\n'.join(out + ['</urlset>', '']), encoding='utf-8')
 
 
 def main():
@@ -109,6 +133,7 @@ def main():
             src = (ROOT / page).read_text(encoding='utf-8')
             out = localize(translate(src, lang, table, keep, missing), lang, page)
             (ROOT / lang / page).write_text(out, encoding='utf-8')
+    sitemap()
     if missing:
         print('AVISO: textos sin traducir (se dejaron en español):', file=sys.stderr)
         for m in sorted(missing):
