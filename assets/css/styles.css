@@ -145,6 +145,16 @@ button { cursor: pointer; }
 .brands { margin-top: 56px; display: flex; flex-wrap: wrap; gap: 10px 32px; align-items: center; justify-content: space-between; }
 .brands div { display: flex; flex-wrap: wrap; gap: 8px 32px; font-family: var(--display); font-size: 19px; font-weight: 600; color: var(--gris-claro); }
 
+.hero-lead { font-size: 20px; max-width: 580px; }
+/* Móvil: el botón principal debe verse sin desplazarse */
+@media (max-width: 640px) {
+  .hero { padding: 20px 24px 48px; }
+  .hero-text.g22 { gap: 14px; }
+  .hero h1 { font-size: 32px; line-height: 1.08; }
+  .hero-lead { font-size: 16px; line-height: 1.5; }
+  .hero .pill-tag { font-size: 12px; padding: 4px 10px; }
+}
+
 /* Tarjetas */
 .cards { display: grid; gap: 16px; }
 .cards.c250 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
@@ -289,6 +299,14 @@ textarea.input { line-height: 1.5; resize: vertical; }
 
 /* ---- En el escenario ---- */
 .media-slot { min-height: 200px; }
+.media-row { display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: center; }
+.media-text { flex: 1 1 340px; min-width: 0; }
+.media-row .media-photo { flex: 1.3 1 340px; min-width: 0; aspect-ratio: 4 / 3; }
+
+/* ---- Aviso legal ---- */
+.legal { max-width: 800px; }
+.legal h2 { font-size: 28px; margin-top: 24px; }
+.legal h3 { font-size: 20px; margin-top: 8px; }
 
 /* ---- Redes sociales ---- */
 .social { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -309,3 +327,13 @@ textarea.input { line-height: 1.5; resize: vertical; }
 .media-photo { margin: 0; border-radius: 16px; overflow: hidden; position: relative; background: var(--gris-panel); }
 .media-photo img { display: block; width: 100%; height: 100%; min-height: 200px; object-fit: cover; }
 .media-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px 14px; font-size: 14px; font-weight: 600; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.55)); }
+
+/* ---- Formulario de contacto y páginas de conferencia ---- */
+[hidden] { display: none !important; }
+.lead-form { padding: 28px; gap: 14px; max-width: 760px; }
+.lead-form .input[aria-invalid="true"] { border-color: var(--naranja); }
+.lf-trap { position: absolute; left: -9999px; }
+.lf-msg { font-weight: 600; }
+.lf-error { color: var(--naranja); }
+.lf-ok { color: var(--verde); }
+.talk-take { flex: 1 1 340px; min-width: 0; }

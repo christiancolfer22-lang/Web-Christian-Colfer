@@ -31,6 +31,23 @@ window.SITE_CONFIG = {
   libroEnAmazonEsUrl: 'https://www.amazon.es/dp/B0HWZ6RXK3',  // España
   libroEnAmazonUsUrl: 'https://www.amazon.com/dp/B0HWZ6RXK3', // Estados Unidos y resto del mundo
 
+  // PENDIENTE: dirección del servicio de formularios (p. ej. Formspree: https://formspree.io/f/xxxxxxx).
+  // Vacío: el formulario prepara el mensaje y lo abre en WhatsApp o en el correo.
+  // Con dirección: aparece «Enviar solicitud» y el mensaje te llega sin abrir otra aplicación.
+  formularioUrl: '',
+
+  // PENDIENTE: token de Cloudflare Web Analytics (visitas, sin cookies). Vacío: no se mide nada.
+  analiticaToken: '',
+
+  // PENDIENTE: enlace de YouTube del video de conferencia. Vacío: el hueco no se muestra.
+  videoConferencia: '',
+
+  // Aviso legal (legal.html). Lo que esté vacío no se muestra. Ojo: lo que escribas aquí es público.
+  legal: {
+    nif: '',        // PENDIENTE: NIF o NIE
+    domicilio: ''   // PENDIENTE: domicilio profesional
+  },
+
   // Redes sociales. Pega el enlace de cada perfil; las vacías no se muestran.
   redes: {
     linkedin: 'https://www.linkedin.com/in/christian-colfer-003137bb/',
