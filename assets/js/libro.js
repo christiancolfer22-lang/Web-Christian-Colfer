@@ -2,8 +2,8 @@
 (function () {
   var T = window.I18N.libro;
   var U = T.ui;
-  var PILLAR_STYLE = [{ num: '01', dark: '#B45309', tint: '#FEF3E2' }, { num: '02', dark: '#C2410C', tint: '#FDEDE6' }, { num: '03', dark: '#2F5BEA', tint: '#EEF3FF' }];
-  var STEP_COLORS = ['#4B5563', '#111827', '#B45309', '#C2410C', '#2F5BEA'];
+  var PILLAR_STYLE = [{ num: '01', dark: '#B45309', tint: '#FEF3E2' }, { num: '02', dark: '#C2410C', tint: '#FDEDE6' }, { num: '03', dark: '#1F2F5C', tint: '#F6EFE2' }];
+  var STEP_COLORS = ['#4B5563', '#172038', '#B45309', '#C2410C', '#1F2F5C'];
   function merge(list, styles) { return list.map(function (x, i) { var o = {}, k; for (k in styles[i]) o[k] = styles[i][k]; for (k in x) o[k] = x[k]; return o; }); }
   var DATA = merge(T.pillars, PILLAR_STYLE);
   var STEPS = T.steps.map(function (x, i) { var o = { color: STEP_COLORS[i] }; for (var k in x) o[k] = x[k]; return o; });
@@ -59,7 +59,7 @@
   function renderSteps() {
     $('steps').innerHTML = STEPS.map(function (s, i) {
       var on = i === st.step;
-      return '<button data-step="' + i + '" aria-pressed="' + on + '" style="display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;min-height:96px;padding:14px 16px;border-radius:16px;font-size:15px;border:2px solid ' + s.color + ';' + (on ? 'background:' + s.color + ';color:#fff' : 'background:#fff;color:#111827') + '">' +
+      return '<button data-step="' + i + '" aria-pressed="' + on + '" style="display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;min-height:96px;padding:14px 16px;border-radius:16px;font-size:15px;border:2px solid ' + s.color + ';' + (on ? 'background:' + s.color + ';color:#fff' : 'background:#fff;color:#172038') + '">' +
         '<span style="font-family:var(--display);font-size:32px;font-weight:700;line-height:1">' + (i + 1) + '</span><span style="font-weight:700">' + s.name + '</span></button>';
     }).join('');
     var s = STEPS[st.step];

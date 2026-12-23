@@ -5,12 +5,12 @@
   var T = window.I18N.curso;
   var LESSON_STYLE = [
     { min: 8, color: '#4B5563', tint: '#EEF2F7' }, { min: 10, color: '#B45309', tint: '#FEF3E2' },
-    { min: 10, color: '#C2410C', tint: '#FDEDE6' }, { min: 10, color: '#2F5BEA', tint: '#EEF3FF' },
-    { min: 12, color: '#111827', tint: '#EEF2F7' }, { min: 8, color: '#B45309', tint: '#FEF3E2' }
+    { min: 10, color: '#C2410C', tint: '#FDEDE6' }, { min: 10, color: '#1F2F5C', tint: '#F6EFE2' },
+    { min: 12, color: '#172038', tint: '#EEF2F7' }, { min: 8, color: '#B45309', tint: '#FEF3E2' }
   ];
   var WEEK_STYLE = [
-    { color: '#B45309', tint: '#FEF3E2' }, { color: '#C2410C', tint: '#FDEDE6' }, { color: '#2F5BEA', tint: '#EEF3FF' },
-    { color: '#111827', tint: '#EEF2F7' }, { color: '#0F766E', tint: '#E6F6F4' }
+    { color: '#B45309', tint: '#FEF3E2' }, { color: '#C2410C', tint: '#FDEDE6' }, { color: '#1F2F5C', tint: '#F6EFE2' },
+    { color: '#172038', tint: '#EEF2F7' }, { color: '#0F766E', tint: '#E6F6F4' }
   ];
   function merge(list, styles) { return list.map(function (x, i) { var o = {}, k; for (k in styles[i]) o[k] = styles[i][k]; for (k in x) o[k] = x[k]; return o; }); }
   var LESSONS = merge(T.lessons, LESSON_STYLE);
@@ -67,7 +67,7 @@
         '<div class="row g16">' +
           '<div class="stack g8" style="flex:1 1 260px;background:' + l.tint + ';border-radius:16px;padding:20px"><p class="label" style="color:var(--tinta)">' + U.notebook + '</p><ul style="padding-left:20px" class="stack g8">' +
             l.questions.map(function (q) { return '<li>' + q + '</li>'; }).join('') + '</ul></div>' +
-          '<div class="stack g8" style="flex:1 1 260px;background:#F7F8FA;border:2px solid ' + l.color + ';border-radius:16px;padding:20px"><p class="label" style="color:' + l.color + '">' + U.practice + '</p><p style="font-weight:700">' + l.practiceTitle + '</p><p class="muted">' + l.practice + '</p>' +
+          '<div class="stack g8" style="flex:1 1 260px;background:#FAF6EE;border:2px solid ' + l.color + ';border-radius:16px;padding:20px"><p class="label" style="color:' + l.color + '">' + U.practice + '</p><p style="font-weight:700">' + l.practiceTitle + '</p><p class="muted">' + l.practice + '</p>' +
             (l.link ? '<a class="link-strong" href="' + l.link.href + '">' + l.link.text + '</a>' : '') + '</div>' +
         '</div>' +
         '<div class="row g12" style="justify-content:space-between;align-items:center;border-top:1px solid var(--borde);padding-top:18px">' +
@@ -90,7 +90,7 @@
     return '<div class="wrap stack g28" style="gap:24px">' +
       '<div class="box row" style="padding:24px 28px;gap:16px 32px;align-items:center;flex-direction:row">' +
         '<div class="stack g8" style="flex:999 1 420px"><p style="font-weight:700">' + fmt(U.daysDone, { n: daysDone }) + '</p>' +
-        '<div class="bar" style="height:12px;background:#EEF3FF"><div style="width:' + Math.round(daysDone / 30 * 100) + '%"></div></div>' +
+        '<div class="bar" style="height:12px;background:#F6EFE2"><div style="width:' + Math.round(daysDone / 30 * 100) + '%"></div></div>' +
         '<p class="small muted">' + U.challengeNote + '</p></div>' +
         '<a class="btn btn-wa" target="_blank" rel="noopener" href="' + SITE.wa(U.challengeWaMsg) + '">' + U.challengeWa + '</a>' +
       '</div>' +
@@ -108,7 +108,7 @@
     return '<p style="font-family:var(--display);font-size:26px;font-weight:700">' + C.title + '</p>' +
       '<p><strong style="color:#B45309">' + C.soulL + '</strong> ' + fmt(C.soul, e) + '</p>' +
       '<p><strong style="color:#C2410C">' + C.heartL + '</strong> ' + fmt(C.heart, e) + '</p>' +
-      '<p><strong style="color:#2F5BEA">' + C.lifeL + '</strong> ' + fmt(C.life, e) + '</p>' +
+      '<p><strong style="color:#1F2F5C">' + C.lifeL + '</strong> ' + fmt(C.life, e) + '</p>' +
       '<p><strong>' + C.hurtL + '</strong> ' + C.hurt + '</p>' +
       '<p><strong>' + C.strengthL + '</strong> ' + C.strength + '</p>' +
       '<p class="small muted" style="border-top:1px solid #E3CFA8;padding-top:14px">' + C.sign + '</p>' +

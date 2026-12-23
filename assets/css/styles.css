@@ -1,17 +1,17 @@
 /* Christian Colfer · estilos del sitio */
 :root {
-  --azul: #2F5BEA;
-  --azul-oscuro: #1E40AF;
-  --azul-suave: #EEF3FF;
-  --azul-borde: #D6E0FF;
-  --tinta: #111827;
+  --azul: #1F2F5C;
+  --azul-oscuro: #141F40;
+  --azul-suave: #F6EFE2;
+  --azul-borde: #E6D8BE;
+  --tinta: #172038;
   --texto: #374151;
   --gris: #4B5563;
   --gris-claro: #6B7280;
-  --fondo: #F7F8FA;
+  --fondo: #FAF6EE;
   --blanco: #FFFFFF;
-  --borde: #E2E6EE;
-  --borde-fuerte: #CBD3E1;
+  --borde: #E9E2D5;
+  --borde-fuerte: #CFC6B5;
   --gris-panel: #EEF2F7;
   --ambar: #B45309;
   --ambar-suave: #FEF3E2;
@@ -19,7 +19,9 @@
   --naranja-suave: #FDEDE6;
   --verde: #0F766E;
   --verde-suave: #E6F6F4;
-  --oro: #F2A93B;
+  --oro: #DCA440;
+  --oro-hover: #CB9233;
+  --oro-texto: #B07A1E;
   --whatsapp: #25D366;
   --display: 'Space Grotesk', system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
@@ -136,7 +138,9 @@ button { cursor: pointer; }
 .hero-grid { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
 .hero-text { flex: 999 1 520px; min-width: 0; }
 .hero h1 { font-size: clamp(40px, 5.4vw, 76px); line-height: 1.03; font-weight: 700; }
-.hero h1 span { color: var(--azul); }
+.hero h1 span { color: var(--oro-texto); }
+.hero .btn-primary { background: var(--oro); color: var(--tinta); }
+.hero .btn-primary:hover { background: var(--oro-hover); color: var(--tinta); }
 .hero-photo { flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; }
 .hero-photo img { width: 100%; max-width: 440px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 20px; border: 1px solid var(--borde); box-shadow: 0 24px 60px rgba(17, 24, 39, 0.12); }
 .stat { background: var(--blanco); border: 1px solid var(--borde); border-radius: 12px; padding: 12px 16px; }
