@@ -17,7 +17,11 @@
       audio.src = audio.getAttribute('data-src');
       form.hidden = true;
       box.hidden = false;
-      if (focus) box.querySelector('[role="status"]').focus();
+      if (!focus) return;
+      box.querySelector('[role="status"]').focus();
+      // Si el navegador no deja que suene solo, quedan los controles para pulsar reproducir.
+      var playing = audio.play();
+      if (playing && playing.catch) playing.catch(function () {});
     }
     function show(name) {
       form.querySelectorAll('[data-msg]').forEach(function (m) { m.hidden = m.getAttribute('data-msg') !== name; });
