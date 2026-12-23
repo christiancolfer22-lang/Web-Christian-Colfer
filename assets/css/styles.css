@@ -345,3 +345,24 @@ textarea.input { line-height: 1.5; resize: vertical; }
 .btn-oro:hover { background: var(--oro-hover); color: var(--tinta); }
 .audiobook { border-left: 4px solid var(--oro); }
 .audiobook-title { font-size: 20px; }
+
+/* ---- Página del audiolibro ---- */
+.hero h1.ab-title { font-size: clamp(32px, 4.6vw, 60px); line-height: 1.08; }
+.ab-cover { flex: 1 1 260px; min-width: 0; display: flex; justify-content: center; }
+.ab-card { max-width: 680px; margin: 0 auto; padding: clamp(24px, 4vw, 40px); gap: 16px; }
+.ab-card .input[aria-invalid="true"] { border-color: var(--naranja); }
+.ab-check { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; cursor: pointer; }
+.ab-check input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--azul); }
+.ab-audio { width: 100%; }
+.ab-second { border-top: 1px solid var(--borde); padding-top: 16px; }
+.ab-full { display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center; }
+.ab-full-text { flex: 1 1 360px; min-width: 0; }
+.tracks { flex: 1 1 420px; min-width: 0; margin: 0; padding: 12px 24px; gap: 0; list-style: none; counter-reset: pista; }
+.tracks li { counter-increment: pista; display: flex; gap: 14px; align-items: baseline; padding: 11px 0; border-bottom: 1px solid var(--borde); font-size: 16px; line-height: 1.4; }
+.tracks li:last-child { border-bottom: none; }
+.tracks li::before { content: counter(pista, decimal-leading-zero); font-family: var(--mono); font-size: 13px; font-weight: 700; color: var(--oro-texto); }
+.track-time { margin-left: auto; font-family: var(--mono); font-size: 14px; color: var(--gris); }
+.ab-about { display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: center; }
+.ab-photo { flex: none; width: 220px; height: 220px; object-fit: cover; border-radius: 20px; border: 1px solid var(--borde); }
+.ab-about-text { flex: 1 1 420px; min-width: 0; }
+@media (max-width: 480px) { .ab-about-text { flex-basis: 100%; } }
