@@ -341,8 +341,6 @@ textarea.input { line-height: 1.5; resize: vertical; }
 .lf-error { color: var(--naranja); }
 .lf-ok { color: var(--verde); }
 .talk-take { flex: 1 1 340px; min-width: 0; }
-.free-chapter { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; border-left: 4px solid var(--ambar); }
-.free-audio { flex: 1 1 280px; width: 100%; max-width: 420px; }
 .btn-oro { background: var(--oro); color: var(--tinta); }
 .btn-oro:hover { background: var(--oro-hover); color: var(--tinta); }
 .audiobook { border-left: 4px solid var(--oro); }
