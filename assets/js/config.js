@@ -40,6 +40,7 @@ window.SITE_CONFIG = {
   // «Audiolibro» y el audio se abre en la misma página. Vacío: el botón abre la página de Muse.
   capituloUrl: 'https://b714476b.sibforms.com/serve/MUIFAEtza9JK7guDSgK0HpDD4Etw07M7fN5UfgaKrqYfr0OleEGnk7v4VHXS6b8r_d_dYuO7X-EqT1uFLTqF8E4x2PBGNJkL5C0QIt2Tz8ylwDG__-_1wVKC-JmJf6NRW_UNx1FBkZKjQWfjeIcb0SdAwS-0hJC_DP-O5mbUAz1s8prvLFCknZvMRByhWYCL9pGW_mK7WWXwMZ9tWg==',
   capituloCampoNombre: 'NOMBRE',  // nombre del campo en Brevo
+  capituloCampoNewsletter: 'NEWSLETTER',  // campo de Brevo con SI o NO, según acepte la newsletter
 
   // PENDIENTE: token de Cloudflare Web Analytics (visitas, sin cookies). Vacío: no se mide nada.
   analiticaToken: '',
