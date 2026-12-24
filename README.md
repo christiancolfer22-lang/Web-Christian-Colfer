@@ -6,7 +6,7 @@ Sitio estático (HTML, CSS y JavaScript, sin dependencias) basado en el diseño 
 
 | Archivo | Contenido |
 |---|---|
-| `index.html` | Portada: conferencias, coaching y talleres, curso gratis, el libro, sobre mí, newsletter de LinkedIn, testimonios y contacto |
+| `index.html` | Portada: conferencias, coaching y talleres, curso gratis, el libro, sobre mí, newsletter de Substack, testimonios y contacto |
 | `curso.html` | Curso gratuito de 6 lecciones, reto de 30 días y «Mi compromiso» (el avance se guarda en el navegador) |
 | `libro.html` | El método capítulo por capítulo, autodiagnóstico y cinco pasos cuando la vida duele |
 | `audiolibro.html` | Página del audiolibro (`/audiolibro`): capítulo gratis, pistas y compra en Payhip |
@@ -18,7 +18,7 @@ Todas las páginas tienen un botón flotante de WhatsApp y un selector de idioma
 
 ## Cambiar datos de contacto y enlaces
 
-Todo está en **`assets/js/config.js`**: número de WhatsApp, correo, enlace de la newsletter, enlace de pago del libro y enlaces de Amazon del libro en español (España, y Perú y EE. UU.) y de la edición en inglés *Soul, Heart and Life*. Cambias un valor y se actualiza en todas las páginas.
+Todo está en **`assets/js/config.js`**: número de WhatsApp, correo, enlace de la newsletter de LinkedIn, enlace de pago del libro y enlaces de Amazon del libro en español (España, y Perú y EE. UU.) y de la edición en inglés *Soul, Heart and Life*. Cambias un valor y se actualiza en todas las páginas.
 
 - `libroPagoUrl`: si lo dejas vacío, «Pedir ejemplar firmado» abre WhatsApp con un mensaje listo. Si pegas un enlace de pago (Stripe Payment Link, PayPal, Hotmart, Gumroad…), el botón lleva directamente al pago.
 
