@@ -2512,22 +2512,16 @@
    "pt": "Nome (opcional)"
   },
   {
-   "es": "Quiero recibir en mi correo «Primero las personas», la newsletter semanal de Christian. Puedo darme de baja cuando quiera.",
-   "en": "I want to receive “Primero las personas” (People first), Christian’s weekly newsletter in Spanish, by email. I can unsubscribe whenever I want.",
-   "fr": "Je souhaite recevoir par e-mail « Primero las personas » (Les personnes d’abord), la newsletter hebdomadaire de Christian, en espagnol. Je peux me désinscrire quand je veux.",
-   "pt": "Quero receber por e-mail «Primero las personas» (Primeiro as pessoas), a newsletter semanal do Christian, em espanhol. Posso cancelar quando quiser."
+   "es": "Quiero recibir también «Primero las personas», la newsletter semanal de Christian (opcional). Puedo darme de baja cuando quiera.",
+   "en": "I also want to receive “Primero las personas” (People first), Christian’s weekly newsletter in Spanish (optional). I can unsubscribe whenever I want.",
+   "fr": "Je souhaite aussi recevoir « Primero las personas » (Les personnes d’abord), la newsletter hebdomadaire de Christian, en espagnol (facultatif). Je peux me désinscrire quand je veux.",
+   "pt": "Também quero receber «Primero las personas» (Primeiro as pessoas), a newsletter semanal do Christian, em espanhol (opcional). Posso cancelar quando quiser."
   },
   {
    "es": "Escribe un correo válido, por favor.",
    "en": "Please enter a valid email.",
    "fr": "Indiquez un e-mail valide, s’il vous plaît.",
    "pt": "Escreva um e-mail válido, por favor."
-  },
-  {
-   "es": "Marca la casilla de la newsletter para abrir el audio.",
-   "en": "Tick the newsletter box to open the audio.",
-   "fr": "Cochez la case de la newsletter pour ouvrir l’audio.",
-   "pt": "Marque a caixa da newsletter para abrir o áudio."
   },
   {
    "es": "No se pudo guardar tu correo. Inténtalo otra vez en un momento.",
@@ -2662,10 +2656,10 @@
    "pt": "Meu site"
   },
   {
-   "es": "Si dejas tu correo para escuchar el capítulo gratis, soy el responsable de esos datos: tu correo, tu nombre si lo escribes y tu consentimiento. Los uso para enviarte la newsletter semanal «Primero las personas», porque tú lo aceptas, y los guardo hasta que te des de baja con el enlace de cada correo o escribiéndome. La lista la gestiona Brevo por encargo mío. También recibo lo que decides enviarme por correo, teléfono o WhatsApp.",
-   "en": "If you leave your email to listen to the free chapter, I am responsible for that data: your email, your name if you write it, and your consent. I use it to send you the weekly newsletter “Primero las personas”, because you agree to it, and I keep it until you unsubscribe through the link in each email or by writing to me. The list is managed by Brevo on my behalf. I also receive what you choose to send me by email, phone or WhatsApp.",
-   "fr": "Si vous laissez votre e-mail pour écouter le chapitre gratuit, je suis responsable de ces données : votre e-mail, votre prénom si vous l’indiquez et votre consentement. Je les utilise pour vous envoyer la newsletter hebdomadaire « Primero las personas », parce que vous l’acceptez, et je les conserve jusqu’à votre désinscription, par le lien de chaque e-mail ou en m’écrivant. La liste est gérée par Brevo pour mon compte. Je reçois aussi ce que vous choisissez de m’envoyer par e-mail, téléphone ou WhatsApp.",
-   "pt": "Se você deixar seu e-mail para ouvir o capítulo grátis, sou o responsável por esses dados: seu e-mail, seu nome se você o escrever e seu consentimento. Uso-os para enviar a newsletter semanal «Primero las personas», porque você aceita, e os guardo até você cancelar pelo link de cada e-mail ou me escrevendo. A lista é gerenciada pela Brevo em meu nome. Também recebo o que você decide me enviar por e-mail, telefone ou WhatsApp."
+   "es": "Si dejas tu correo para escuchar el capítulo gratis, soy el responsable de esos datos: tu correo, tu nombre si lo escribes y si aceptas o no la newsletter. Solo te envío la newsletter semanal «Primero las personas» si marcas su casilla, que es opcional, y puedes darte de baja con el enlace de cada correo o escribiéndome. Guardo los datos hasta que te des de baja o me pidas borrarlos. La lista la gestiona Brevo por encargo mío. También recibo lo que decides enviarme por correo, teléfono o WhatsApp.",
+   "en": "If you leave your email to listen to the free chapter, I am responsible for that data: your email, your name if you write it, and whether or not you accept the newsletter. I only send you the weekly newsletter “Primero las personas” if you tick its box, which is optional, and you can unsubscribe through the link in each email or by writing to me. I keep the data until you unsubscribe or ask me to delete it. The list is managed by Brevo on my behalf. I also receive what you choose to send me by email, phone or WhatsApp.",
+   "fr": "Si vous laissez votre e-mail pour écouter le chapitre gratuit, je suis responsable de ces données : votre e-mail, votre prénom si vous l’indiquez et votre choix d’accepter ou non la newsletter. Je ne vous envoie la newsletter hebdomadaire « Primero las personas » que si vous cochez sa case, qui est facultative, et vous pouvez vous désinscrire par le lien de chaque e-mail ou en m’écrivant. Je conserve les données jusqu’à votre désinscription ou jusqu’à ce que vous me demandiez de les supprimer. La liste est gérée par Brevo pour mon compte. Je reçois aussi ce que vous choisissez de m’envoyer par e-mail, téléphone ou WhatsApp.",
+   "pt": "Se você deixar seu e-mail para ouvir o capítulo grátis, sou o responsável por esses dados: seu e-mail, seu nome se você o escrever e se aceita ou não a newsletter. Só envio a newsletter semanal «Primero las personas» se você marcar a caixa, que é opcional, e você pode cancelar pelo link de cada e-mail ou me escrevendo. Guardo os dados até você cancelar ou me pedir para apagá-los. A lista é gerenciada pela Brevo em meu nome. Também recebo o que você decide me enviar por e-mail, telefone ou WhatsApp."
   },
   {
    "es": "Narrado en español con voz digital.",

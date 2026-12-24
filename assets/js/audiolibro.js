@@ -34,12 +34,13 @@
       var okMail = el.correo.value.trim() !== '' && el.correo.checkValidity();
       el.correo.setAttribute('aria-invalid', okMail ? 'false' : 'true');
       if (!okMail) { show('correo'); el.correo.focus(); return; }
-      if (!el.acepto.checked) { show('acepto'); el.acepto.focus(); return; }
       show('');
 
       var data = new FormData();
       data.append('EMAIL', el.correo.value.trim());
       if (el.nombre.value.trim()) data.append(C.capituloCampoNombre || 'NOMBRE', el.nombre.value.trim());
+      // SI o NO: solo se puede escribir a quien aceptó la newsletter.
+      data.append(C.capituloCampoNewsletter || 'NEWSLETTER', el.acepto.checked ? 'SI' : 'NO');
       data.append('email_address_check', el.trampa.value);
       data.append('locale', 'es');
 
