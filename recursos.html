@@ -26,7 +26,7 @@ article{display:flex;flex-direction:column}img{width:100%;height:auto;border-rad
 </main>
 <script>
 // Pega aquí los enlaces de venta de Hotmart cuando publiques cada cuaderno
-const LINKS={gift:"assets/regalo-7-dias.pdf",quincena:"https://pay.hotmart.com/M109232217A",habitos:"",deudas:""};
+const LINKS={gift:"assets/regalo-7-dias.pdf",quincena:"https://pay.hotmart.com/M109232217A",habitos:"https://pay.hotmart.com/Y109232622M",deudas:"https://pay.hotmart.com/E109232765B"};
 document.querySelectorAll("[data-link]").forEach(a=>{const u=LINKS[a.dataset.link];
 if(u){a.href=u;a.target="_blank";a.rel="noopener"}else{a.classList.add("off");a.textContent="Próximamente"}});
 </script></body></html>
