@@ -19,6 +19,7 @@
 <link rel="stylesheet" href="../assets/css/styles.css">
 <script src="../assets/js/config.js"></script>
 <script src="../assets/js/i18n/fr.js"></script>
+<script src="../assets/js/medicion.js" defer></script>
 <script src="../assets/js/site.js" defer></script>
 </head>
 <body>
@@ -60,9 +61,13 @@
 <p>Le temps nécessaire pour traiter votre demande ou le service convenu, puis seulement ce que la loi exige.</p>
 <h3>Services de tiers</h3>
 <p>Le site est hébergé sur GitHub Pages et utilise les polices Google Fonts : tous deux reçoivent donc votre adresse IP au chargement de la page. L’e-mail est géré par Google (Gmail) et les messages par WhatsApp. Ces entreprises peuvent traiter des données hors de l’Union européenne selon leurs propres politiques.</p>
-<h3>Cookies</h3>
-<p data-hide-if="analiticaToken">Ce site n’utilise ni cookies propres, ni publicité, ni outils d’analyse. Le cours enregistre votre progression et votre engagement uniquement dans votre navigateur, et vous pouvez les effacer dans ses réglages.</p>
-<p data-show-if="analiticaToken" hidden>Ce site n’utilise ni cookies propres ni publicité. Il mesure les visites avec Cloudflare Web Analytics, qui n’utilise pas de cookies. Le cours enregistre votre progression et votre engagement uniquement dans votre navigateur, et vous pouvez les effacer dans ses réglages.</p>
+<h3 id="cookies">Cookies</h3>
+<p data-hide-if="analiticaToken gtmId">Ce site n’utilise ni cookies propres, ni publicité, ni outils d’analyse. Le cours enregistre votre progression et votre engagement uniquement dans votre navigateur, et vous pouvez les effacer dans ses réglages.</p>
+<p data-show-if="analiticaToken" data-hide-if="gtmId" hidden>Ce site n’utilise ni cookies propres ni publicité. Il mesure les visites avec Cloudflare Web Analytics, qui n’utilise pas de cookies. Le cours enregistre votre progression et votre engagement uniquement dans votre navigateur, et vous pouvez les effacer dans ses réglages.</p>
+<p data-show-if="gtmId" hidden>Avec votre accord, ce site utilise Google Tag Manager et Google Analytics pour savoir combien de personnes le visitent, quelles pages elles lisent et quels boutons elles utilisent. Il n’utilise pas de cookies publicitaires. Si vous refusez, rien de ces outils n’est chargé.</p>
+<p data-show-if="gtmId" hidden>Si vous acceptez, Google Analytics enregistre dans votre navigateur les cookies _ga et _ga_ suivi d’un code, qui durent jusqu’à 2 ans. Google reçoit ces données et peut les traiter hors de l’Union européenne. Votre choix est conservé dans votre navigateur pendant 12 mois et vous pouvez le modifier quand vous voulez.</p>
+<p data-show-if="gtmId" hidden>Le cours enregistre votre progression et votre engagement uniquement dans votre navigateur, et vous pouvez les effacer dans ses réglages.</p>
+<p data-show-if="gtmId" data-cookies hidden></p>
 <h3>Vos droits</h3>
 <p>Vous pouvez me demander d’accéder à vos données, de les corriger, de les effacer, de les transférer, d’en limiter l’usage ou de vous y opposer en écrivant à l’e-mail ci-dessus. Si vous pensez que je ne les traite pas correctement, vous pouvez saisir l’Agence espagnole de protection des données (aepd.es).</p>
 <p>Dernière mise à jour : décembre 2026.</p>

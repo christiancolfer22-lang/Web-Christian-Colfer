@@ -12,6 +12,7 @@ Sitio estático (HTML, CSS y JavaScript, sin dependencias) basado en el diseño 
 | `audiolibro.html` | Página del audiolibro (`/audiolibro`): capítulo gratis, pistas y compra en Payhip |
 | `legal.html` | Aviso legal y privacidad. El NIF y el domicilio se escriben en `config.js` → `legal`; vacíos no se muestran |
 | `conferencia-*.html` | Una página por conferencia, con su formulario |
+| `talleres-liderazgo-equipos.html` | Taller «La mesa larga» y coaching ejecutivo, con formulario |
 | `testimonios.html` | Formulario que arma el testimonio y lo abre en el correo o WhatsApp |
 
 Todas las páginas tienen un botón flotante de WhatsApp y un selector de idioma (ES · EN · FR · PT) que lleva a la misma página en el otro idioma.
@@ -30,6 +31,7 @@ En `assets/js/config.js`; mientras estén vacíos, la web funciona sin ellos:
 
 - `formularioUrl`: dirección del servicio de formularios (p. ej. Formspree). Vacío, el formulario abre WhatsApp o el correo con el mensaje listo.
 - `capituloUrl`: formulario de Brevo que guarda los correos del capítulo gratis (`audiolibro.html`). Vacío, el botón abre la página de Muse. El audio es `assets/audio/antes-de-empezar.mp3`; nunca subas otras pistas del audiolibro, que son de pago.
+- `gtmId`: código del contenedor de Google Tag Manager (`GTM-XXXXXXX`). Vacío, no hay medición ni aviso de cookies. Con código, `assets/js/medicion.js` muestra el aviso y solo carga Google si la persona acepta. Avisos (eventos personalizados) que recibe Tag Manager: `clic_whatsapp`, `clic_correo`, `clic_telefono`, `clic_comprar`, `clic_newsletter`, `clic_cotizacion`, `solicitud_enviada` y `capitulo_gratis`; el dato `detalle` dice la tienda o el canal. **En Google Analytics, desactiva «Clics de salida» en la medición mejorada**: los enlaces de WhatsApp llevan dentro el mensaje de la persona.
 - `analiticaToken`: token de Cloudflare Web Analytics.
 - `videoConferencia`: enlace de YouTube del video de conferencia.
 

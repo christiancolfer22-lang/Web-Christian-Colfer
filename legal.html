@@ -19,6 +19,7 @@
 <link rel="stylesheet" href="assets/css/styles.css">
 <script src="assets/js/config.js"></script>
 <script src="assets/js/i18n/es.js"></script>
+<script src="assets/js/medicion.js" defer></script>
 <script src="assets/js/site.js" defer></script>
 </head>
 <body>
@@ -60,9 +61,13 @@
 <p>El necesario para atender tu consulta o el servicio contratado, y después solo lo que exija la ley.</p>
 <h3>Servicios de terceros</h3>
 <p>La web se aloja en GitHub Pages y usa tipografías de Google Fonts, así que ambos reciben tu dirección IP al cargar la página. El correo lo gestiona Google (Gmail) y los mensajes, WhatsApp. Estas empresas pueden tratar datos fuera de la Unión Europea según sus propias políticas.</p>
-<h3>Cookies</h3>
-<p data-hide-if="analiticaToken">Esta web no usa cookies propias, publicidad ni herramientas de analítica. El curso guarda tu avance y tu compromiso solo en tu navegador, y puedes borrarlos desde sus ajustes.</p>
-<p data-show-if="analiticaToken" hidden>Esta web no usa cookies propias ni publicidad. Mide las visitas con Cloudflare Web Analytics, que no usa cookies. El curso guarda tu avance y tu compromiso solo en tu navegador, y puedes borrarlos desde sus ajustes.</p>
+<h3 id="cookies">Cookies</h3>
+<p data-hide-if="analiticaToken gtmId">Esta web no usa cookies propias, publicidad ni herramientas de analítica. El curso guarda tu avance y tu compromiso solo en tu navegador, y puedes borrarlos desde sus ajustes.</p>
+<p data-show-if="analiticaToken" data-hide-if="gtmId" hidden>Esta web no usa cookies propias ni publicidad. Mide las visitas con Cloudflare Web Analytics, que no usa cookies. El curso guarda tu avance y tu compromiso solo en tu navegador, y puedes borrarlos desde sus ajustes.</p>
+<p data-show-if="gtmId" hidden>Con tu permiso, esta web usa Google Tag Manager y Google Analytics para saber cuántas personas la visitan, qué páginas leen y qué botones usan. No usa cookies de publicidad. Si rechazas, no se carga nada de esas herramientas.</p>
+<p data-show-if="gtmId" hidden>Si aceptas, Google Analytics guarda en tu navegador las cookies _ga y _ga_ seguida de un código, que duran hasta 2 años. Google recibe esos datos y puede tratarlos fuera de la Unión Europea. Tu elección se guarda en tu navegador durante 12 meses y puedes cambiarla cuando quieras.</p>
+<p data-show-if="gtmId" hidden>El curso guarda tu avance y tu compromiso solo en tu navegador, y puedes borrarlos desde sus ajustes.</p>
+<p data-show-if="gtmId" data-cookies hidden></p>
 <h3>Tus derechos</h3>
 <p>Puedes pedirme acceder a tus datos, corregirlos, borrarlos, llevártelos, limitar su uso u oponerte a él escribiendo al correo de arriba. Si crees que no los trato bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
 <p>Última actualización: diciembre de 2026.</p>

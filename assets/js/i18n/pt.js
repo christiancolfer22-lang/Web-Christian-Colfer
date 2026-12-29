@@ -1,5 +1,13 @@
 /* Textos do site em PORTUGUÊS (Brasil). Mesma estrutura de es.js (o original em espanhol). */
 window.I18N = {
+  cookies: {
+    titulo: 'Aviso de cookies',
+    texto: 'Posso contar as visitas? Com sua permissão, uso cookies do Google Analytics para saber quais páginas são lidas e melhorar o site. Sem publicidade.',
+    mas: 'Mais informações',
+    rechazar: 'Recusar',
+    aceptar: 'Aceitar',
+    cambiar: 'Alterar cookies'
+  },
   site: {
     langLabel: 'Idioma',
     quoteSubject: 'Pedido de orçamento: ',

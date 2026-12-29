@@ -1,5 +1,13 @@
 /* Textos de la web en ESPAÑOL. Las demás versiones (en.js, fr.js, pt.js) siguen la misma estructura. */
 window.I18N = {
+  cookies: {
+    titulo: 'Aviso de cookies',
+    texto: '¿Me dejas contar las visitas? Con tu permiso uso cookies de Google Analytics para saber qué páginas se leen y mejorar la web. Sin publicidad.',
+    mas: 'Más información',
+    rechazar: 'Rechazar',
+    aceptar: 'Aceptar',
+    cambiar: 'Cambiar cookies'
+  },
   site: {
     langLabel: 'Idioma',
     quoteSubject: 'Solicitud de cotización: ',
