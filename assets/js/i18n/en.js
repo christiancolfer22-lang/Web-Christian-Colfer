@@ -1,5 +1,13 @@
 /* Website copy in ENGLISH. Same structure as es.js (the Spanish original). */
 window.I18N = {
+  cookies: {
+    titulo: 'Cookie notice',
+    texto: 'May I count visits? With your permission I use Google Analytics cookies to see which pages are read and improve the website. No advertising.',
+    mas: 'More information',
+    rechazar: 'Reject',
+    aceptar: 'Accept',
+    cambiar: 'Change cookies'
+  },
   site: {
     langLabel: 'Language',
     quoteSubject: 'Quote request: ',

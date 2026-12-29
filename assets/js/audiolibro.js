@@ -52,6 +52,7 @@
           if (!r || r.success !== true) throw new Error('rechazado');
           remember();
           unlock(true);
+          if (window.MEDICION) window.MEDICION.evento('capitulo_gratis');
         })
         .catch(function () { show('error'); })
         .then(function () { btn.disabled = false; });

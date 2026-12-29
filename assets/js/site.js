@@ -69,7 +69,8 @@
   // El español vive en la raíz y los demás idiomas en /en/, /fr/ y /pt/.
   function langSwitch() {
     var wrap = document.querySelector('.nav .wrap');
-    if (!wrap) return;
+    // Sin etiquetas hreflang, la página solo existe en español (p. ej. comprar.html).
+    if (!wrap || !document.querySelector('link[hreflang]')) return;
     var cur = (document.documentElement.lang || 'es').slice(0, 2);
     var page = location.pathname.split('/').pop() || 'index.html';
     var toRoot = cur === 'es' ? '' : '../';
@@ -155,10 +156,13 @@
   }
 
   // Muestra u oculta elementos según haya o no un valor en config.js.
+  // data-hide-if admite varias claves separadas por espacios: se oculta si alguna tiene valor. Los dos atributos se pueden combinar.
   function conditional() {
-    document.querySelectorAll('[data-show-if]').forEach(function (el) { el.hidden = !C[el.getAttribute('data-show-if')]; });
-    // data-hide-if admite varias claves separadas por espacios: se oculta si alguna tiene valor.
-    document.querySelectorAll('[data-hide-if]').forEach(function (el) { el.hidden = el.getAttribute('data-hide-if').split(' ').some(function (k) { return !!C[k]; }); });
+    document.querySelectorAll('[data-show-if], [data-hide-if]').forEach(function (el) {
+      var show = el.getAttribute('data-show-if');
+      var hide = (el.getAttribute('data-hide-if') || '').split(' ');
+      el.hidden = !!(show && !C[show]) || hide.some(function (k) { return !!C[k]; });
+    });
   }
 
   // Formulario de contacto: envío directo si hay formularioUrl; si no, prepara el mensaje para WhatsApp o correo.
@@ -196,7 +200,7 @@
         var btn = form.querySelector('[type="submit"]');
         btn.disabled = true;
         fetch(C.formularioUrl, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-          .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); show('ok'); })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); show('ok'); if (window.MEDICION) window.MEDICION.evento('solicitud_enviada'); })
           .catch(function () { show('error'); })
           .then(function () { btn.disabled = false; });
       });

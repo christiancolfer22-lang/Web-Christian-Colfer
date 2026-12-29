@@ -41,6 +41,10 @@ window.SITE_CONFIG = {
   capituloUrl: 'https://b714476b.sibforms.com/serve/MUIFAEtza9JK7guDSgK0HpDD4Etw07M7fN5UfgaKrqYfr0OleEGnk7v4VHXS6b8r_d_dYuO7X-EqT1uFLTqF8E4x2PBGNJkL5C0QIt2Tz8ylwDG__-_1wVKC-JmJf6NRW_UNx1FBkZKjQWfjeIcb0SdAwS-0hJC_DP-O5mbUAz1s8prvLFCknZvMRByhWYCL9pGW_mK7WWXwMZ9tWg==',
   capituloCampoNombre: 'NOMBRE',  // nombre del campo en Brevo
 
+  // PENDIENTE: código del contenedor de Google Tag Manager (GTM-XXXXXXX).
+  // Vacío: no hay medición ni aviso de cookies. Con código: sale el aviso y Google solo se carga si la persona acepta.
+  gtmId: '',
+
   // PENDIENTE: token de Cloudflare Web Analytics (visitas, sin cookies). Vacío: no se mide nada.
   analiticaToken: '',
 
